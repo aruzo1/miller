@@ -1,0 +1,1890 @@
+[STRONA 81]
+6. Analiza i przegląd wybranych grup mechanizmów
+
+Omówione w rozdziałach 3, 4 i 5 ogólne metody analizy kinematycznej umożli-
+wiają badanie praktycznie dowolnego układu kinematycznego. Należy jednak podkre-
+ślić, że podczas analizy pewnych grup mechanizmów preferuje się często również
+inne metody specjalnie dla danej grupy opracowane. Zwróćmy na to uwagę przy oka-
+zji dokonywania przeglądu najbardziej znanych i powszechnie we współczesnej tech-
+nice stosowanych grup mechanizmów. Do nich należy zaliczyć: mechanizmy dźwi-
+gniowe oraz niektóre grupy mechanizmów z parami wyższymi.
+
+6.1. Mechanizmy dźwigniowe
+
+Mechanizmy dźwigniowe są to mechanizmy, w których występują tylko pary niż-
+sze, tj . pary o styku powierzchniowym (rys. 80). Liczne walory tego typu ruchowych
+połączeń sprawiły, że mechanizmy dźwigniowe odgrywają w budowie maszyn zasad-
+niczą rolę. Spotkać je można w podstawowych podzespołach maszyn i urządzeń. Wy-
+stępują w układach przenoszenia i transformacji ruchu, w układach napędowych i
+regulacyjnych, w układach wykonawczych i sterowania. Kilka przykładów mechani-
+zmów dźwigniowych zestawiono na rys. 81.
+
+Jako pierwszy (nie bez powodu) przytoczono czteroczłonowy mechanizm płaski,
+zwany czworobokiem przegubowym (rys. 81a), oraz jego odmianę – powszechnie
+stosowany układ korbowo-wodzikowy (rys. 81b). Przykładami bardziej złożonych me-
+chanizmów dźwigniowych są układ wytrząsacza do słomy (rys. 81c) oraz układ wy-
+sięgnika ładowarki hydraulicznej (rys. 81d). Były to tzw. mechanizmy płaskie, w
+których wszystkie punkty należące do członów ruchomych wykreślają trajektorie w
+płaszczyznach równoległych. Jako przykłady mechanizmów dźwigniowych przestrzen-
+
+Rys. 80. Przykłady par kinematycznych niższych
+
+[STRONA 82]
+Rys. 81. Przykłady mechanizmów dźwigniowych
+
+[STRONA 83]
+nych załączono tu powszechnie stosowany układ kinematyczny sprzęgła Cardana (rys.
+81c) oraz manipulator robota (rys. 81f).
+
+6.1.1. Płaski czworobok przegubowy
+Płaski czworobok przegubowy tworzą cztery człony obrotowe wchodzące z sobą
+w cztery pary obrotowe. Należy do najprostszych, a jednocześnie do najczęściej w
+praktyce spotykanych mechanizmów (rys. 82). Występuje w trzech odmianach róż-
+niących się stosunkami wymiarów poszczególnych członów oraz wynikającymi stąd
+ruchami. Będziemy więc mówić o odmianie korbowo-wahaczowej wtedy, gdy ru-
+chowi obrotowemu członu (2), zwanego korbą, towarzyszy ruch wahadłowy napędza-
+nego członu (4) (rys. 82a). Przy innej proporcji wymiarów obydwa ramiona (2) i (4)
+mogą wykonywać względem podstawy (1) tylko ruchy obrotowo-zwrotne (rys. 82c).
+taką odmianę nazywa sie dwuwahaczową. Jest możliwa odmiana, w której ruch obro-
+towy członu (2) wywołuje ruch obrotowy członu (4) (rys. 82b). Mówimy wtedy o
+czworoboku dwukorbowym. Przynależność badanego układu do jednej z wymienio-
+nych odmian można ustalić opierając się na tzw. nierównościach Grashofa, które można
+bez trudu wyprowadzić na podstawie rys. 83. Naniesione tu dwa położenia szczegól-
+ne, jakie muszą zająć względem siebie człony czworoboku przy pełnym obrocie korby
+(2), prowadzą wprost do nierówności:
+
+l2 + l3  <  l1 + l4,
+
+l4  <  l3 – l2 + l1,
+
+l1  <  l3 – l2 + l4,
+
+z których po przekształceniu otrzymamy:
+
+l2 + l3  <  l1 + l4,
+
+l2 + l4  <  l1 + l3,
+(76)
+
+l2 + l1  <  l3 + l4.
+
+Rys. 82. Podstawowe rodzaje czworoboku przegubowego: a) korbowo-wahaczowy,
+
+b) dwuwahaczowy, c) dwukorbowy
+
+[STRONA 84]
+Z nierówności tych, zwanych często postulatem Grashofa, wynika, że w czworo-
+boku korbowo-wahaczowym suma długości korby (2) i każdego innego członu jest
+mniejsza od sumy długości dwóch członów pozostałych. Innymi słowy, w czworobo-
+ku korbowo-wahaczowym najkrótszym członem jest korba – człon tworzący parę obro-
+tową z podstawą. Jeszcze inaczej:
+
+– jeżeli są spełnione związki (76) oraz człon najkrótszy jest przy podstawie, czwo-
+robok jest korbowo-wahaczowy;
+
+– jeżeli przy spełnionych nierównościach (76) człon najkrótszy jest łącznikiem,
+mamy do czynienia z układem dwuwahaczowym;
+
+– jeżeli postulat Grashofa jest spełniony i człon najkrótszy jest podstawą, wystę-
+puje czworobok dwukorbowy.
+
+Jeżeli związki (76) nie są spełnione, to czworobok jest dwuwahaczowy.
+Z czworoboku, w wyniku zmiany wymiarów geometrycznych członów i par kine-
+matycznych, można otrzymać wiele różnych modyfikacji mechanizmów pochodnych,
+jak np. mechanizm korbowo-wodzikowy, jarzmowy itd. (rys. 84).
+
+Z czworoboku przegubowego można wywieść wiele prostych i powszechnie stoso-
+wanych mechanizmów czteroczłonowych, w wielu zaś bardziej złożonych mechaniz-
+mach daje się ten charakterystyczny układ często wydzielić i wyróżnić jako część istotną.
+
+W analizie czworoboku przegubowego można stosować skutecznie każdą z metod
+omówionych w rozdziałach 3, 4 i 5. Czworobok przegubowy wykorzystano zresztą
+jako przykład przy omawianiu metody analitycznej (p. 4.1.1). Jak wynika z wyprowa-
+dzonych tam zależności (53), (55) i (57), wartości kąta obrotu  ψ4 członu napędzane-
+go (4) (rys. 85) względem podstawy (1) jego prędkości kątowej  ω4 i przyspieszenia
+kątowego  ε4 są wyrażone złożonymi funkcjami czterech długości członów mechani-
+zmu i kąta obrotu  φ2 członu napędzającego (2).Przykładowe przebiegi tych funkcji
+dla czworoboku korbowo-wahaczowego o założonej geometrii  (l2/l1 = 0,325,  l3/l1 =
+1,125,  l4/l1 = 1,025)  przedstawiono na rys. 86. Przez dobór odpowiednich wartości  li
+można za pomocą tego mechanizmu realizować nawet bardzo złożone wymagania
+dotyczące ruchu względnego różnych jego członów.
+
+Rys. 83. Położenie zwrotne czworoboku przegubowego
+
+[STRONA 85]
+Rys. 84. Czworobok przegubowy i jego pochodne
+
+Dowolny punkt M (rys. 85) związany na sztywno z łącznikiem (3) (załóżmy, że
+jego położenie na łączniku jest opisane współrzędnymi u i v) zakreśla w układzie
+podstawy (1) trajektorię  kM , zwaną powszechnie krzywą łącznikową. Trajektoria ta
+
+[STRONA 86]
+Rys. 86. Charakterystyki ruchu czworoboku z rys. 85
+
+jest opisana równaniem 6. stopnia o sześciu parametrach  (l1,  l2,  l3,  l4,  u,  v). Dlatego
+też, jak łatwo się domyśleć, krzywe łącznikowe czworoboku charakteryzują się dużą
+róznorodnością kształtu odmian i postaci. Kilka przykładów takich krzywych wykre-
+ślonych przez punkty łącznika tego samego czworoboku przedstawiono na rys. 87.
+Duża możliwość w zakresie realizacji różnorakich kształtów krzywych łącznikowych
+leży u podstaw budowy i działania wielu podzespołów maszyn i urządzeń. Dla przy-
+kładu przytoczymy tu jedynie układ prowadzenia piły poprzecznej przedstawionej na
+
+Rys. 85. Czworobok przegubowy w ruchu
+
+[STRONA 87]
+rys. 88. Wykorzystuje się tu, w zakresie ruchu roboczego M1–M2, zbliżony do prosto-
+liniowego poziomy odcinek trajektorii kM zakreślonej przez punkt M specjalnie do-
+branego czworoboku przegubowego  ABCD.  Tego typu mechanizmy, zwane potocz-
+nie prostowodami są stosowane w układach napędowych (np. w układzie napędowym
+listwy nożowej kosiarki) w układach wodzenia (np. w żurawiach portowych) itd.
+
+Równie często stosuje się w budowie maszyn fragmenty krzywych łącznikowych
+zbliżone do łuku koła. Przykładem (rys. 89) może być układ realizujący zamianę cią-
+głego ruchu obrotowego członu (2) na ruch przerywany (z przystankami) suwaka (6).
+Przerwa w ruchu suwaka (6) występuje wtedy, gdy punkt łącznikowy  (M)  czworobo-
+ku  ABCD  wędruje po odcinku  M1M2  zbliżonym do łuku o środku krzywizny
+w punkcie E.
+
+Rys. 88. Piła poprzeczna jako przykład wykorzystania prostoliniowego odcinka
+
+krzywej łącznikowej czworoboku ABCD
+
+Rys. 87. Przykłady krzywych łącznikowych czworoboku przegubowego ABCD
+
+[STRONA 88]
+Nie przytaczając już dalszych przykładów można stwierdzić, że różnorakie możli-
+wości czworoboku przegubowego (zarówno w zakresie realizacji prawa ruchu, jak
+i kreślenia trajektorii) zdecydowały o niezwykle powszechnym jego stosowaniu we
+współczesnej technice.
+
+6.1.2. Sprzęgło Cardana
+Do przenoszenia ruchu między wałami o osiach przecinających się pod zmiennym
+w czasie pracy kątem δ stosuje się wiele rozwiązań sprzęgieł wychylnych synchro-
+nicznych (homokinetycznych).
+
+Jednocześnie występuje powszechnie w budowie maszyn znane niesynchroniczne
+sprzęgło Cardana.  Jest to zdwojony czworobok przestrzenny ABCD (rys. 90), który
+w klasycznym rozwiązaniu składa się z dwóch osadzonych na wałach (1) i (2) widełek
+połączonych ze sobą za pomocą czteroramiennego krzyżulca. Jak już zasugerowano,
+to niesynchroniczne sprzęgło przenosi obroty z wału czynnego na bierny, z pewnym
+przełożeniem  ω2/ω1 ≠ 1. Przystępując do jego określenia zauważymy, że w czasie
+ruchu mechanizmu punkt B opisuje okrąg koła w płaszczyźnie prostopadłej do osi
+wału (1), punkt  C  zaś w płaszczyźnie prostopadłej do osi wału (2). Kąt między tymi
+płaszczyznami jest oczywiście równy kątowi  δ  zawartemu między osiami wałów (1)
+i (2).
+
+Zrzutujmy drugi z tych okręgów na płaszczyznę okręgu pierwszego (rys. 90b):
+Wychodząc z położenia początkowego ramion OB0 i OC0 dokonajmy korbą OB
+wału (1) obrotu o kąt φ1. Wtedy ramię OC jako prostopadłe do OB zajmie położe-
+nie OC1, przy czym  <)C0OC1 = φ1. Rzeczywistą wartość kąta obrotu φ2 tego ra-
+mienia otrzymamy wykonując kład koła γ na płaszczyznę koła β, przez obrót koła
+γ, wokół osi C0O. Punkt C1 przechodzi wtedy w C1' i otrzymujemy  <)C0OC1' = φ2.
+Napiszemy teraz
+
+Rys. 89. Przykład wykorzystania kształtu krzywej łącznikowej do zamiany
+
+ciągłego ruchu obrotowego korby AB na ruch przerywany członu (6)
+
+[STRONA 89]
+EC1 =   OE tg φ1,   EC'1  =  OE tg φ2   oraz
+
+EC
+
+EC
+
+EC
+
+OC
+
+1
+
+1
+
+1
+′ =
+=
+cosδ
+
+i po podstawieniu
+
+tg φ2  cos δ  =  tg φ1
+(77)
+
+Jest to zwiazek między kątami obrotu obu wałów.
+Po zróżniczkowaniu równania (77) stronami względem czasu otrzymujemy po prze-
+kształceniach zależność określającą przełożenie
+
+ω
+
+ω
+
+δ
+
+ϕ
+ϕ
+δ
+
+2
+
+1
+2
+1
+2
+1
+2
+=
+
++
+
+cos
+
+sin
+cos
+cos
+
+.
+(78)
+
+Jak widać, przełożenie to zależy od kąta nachylenia osi δ i kąta obrotu φ1, przy
+czym:
+
+Rys. 90. Sprzęgło Cardana: a) schemat kinematyczny, b) rzuty torów β i γ punktów B i C,
+
+c) kąt δ pomiędzy płaszczyznami ruchu punktów B i C
+
+[STRONA 90]
+dla
+
+ϕ
+π
+ω
+
+ω
+δ
+1
+2
+
+1
+0
+1
+=
+=
+,
+,...,
+cos
+,
+
+dla
+
+ϕ
+π
+π
+ω
+ω
+δ
+1
+1
+
+2
+2
+3
+2
+=
+=
+,
+,...,
+cos .
+
+Innymi słowy
+
+cos
+cos
+.
+δ
+ω
+
+ω
+δ
+≤
+≤
+2
+
+1
+
+1
+(79)
+
+Przyspieszenie kątowe  ε2 wału biernego otrzymamy po zróżniczkowaniu równa-
+nia (78). Po wykonaniu różniczkowania i uporządkowaniu otrzymamy, zakładając że
+ω1 = const
+
+ε
+ω
+ϕ
+δ
+δ
+
+ϕ
+ϕ
+δ
+2
+1
+2
+1
+2
+
+2
+1
+2
+1
+2
+2
+= −
+
++
+
+sin
+sin
+cos
+
+(sin
+cos
+cos
+)
+
+.
+(80)
+
+Charakter zmian ω2 i ε2 w funkcji kąta obrotu  φ1  i kąta wychylania  δ  można
+prześledzić z wykresów (rys. 91a i b). Jak wynika z ich analizy, zmiany prędkości
+kątowej członu biernego dwukrotnie powtarzające się w ramach jednego obrotu są
+bardzo wyraźne, zwłaszcza przy większych kątach. Szczególnie niekorzystnie przed-
+stawiają się zmiany przyspieszeń kątowych, które są przyczyną kłopotliwych zjawisk
+dynamicznych. W celu ich uniknięcia, przy większych kątach nachylenia  δ  korzyst-
+ne jest stosowanie zestawu podwójnych sprzęgieł (rys. 92). Jeżeli osie wałów (1), (2)
+i (3) leżą w jednej płaszczyźnie oraz widełki wału pośredniczącego (2) są ustawione
+w jednej płaszczyźnie, to zachodzą wtedy, zgodnie z (77), zależności:
+
+tg φ1  =  tg φ2 cos δ12,
+
+tg φ3  =  tg φ2 cos δ23,
+
+czyli
+
+tg
+tg
+
+cos
+cos
+.
+ϕ
+ϕ
+
+δ
+δ
+
+1
+
+2
+
+12
+
+23
+=
+(81)
+
+Jak nietrudno zauważyć, gdy δ12  =  ±δ23, mamy
+
+φ3  =  φ1
+i
+
+ω3  =  ω1.
+
+[STRONA 91]
+Jest to niezwykle korzystne zjawisko, trzeba jednak z naciskiem podkreślić, że
+występuje tylko wtedy, gdy widełki wału pośredniczącego (2) leżą w jednej płaszczy-
+źnie.Przy ustawieniu tych widełek w stosunku do siebie pod kątem prostym (co często
+można spotkać w wadliwie zmontowanych układach) zachodzi
+
+tg
+tg
+
+ϕ
+ϕ
+δ
+δ
+1
+
+3
+12
+23
+= cos
+cos
+,
+
+co oznacza istnienie, wtedy już niebezpiecznie zwielokrotnionego, przyspieszenia ką-
+towego członu napędzanego.
+
+Rys. 91. Charakterystyki ruchu wału biernego sprzęgła Cardana: a) przebiegi zmian
+ω2/ω1 = f(φ12) dla różnych kątów wychylenia osi wałów, b) przebiegi zmian ε2/ω1 = f(φ1)
+
+dla różnych kątów wychylenia osi wałów
+
+[STRONA 92]
+6.1.3. Manipulatory
+
+Wprowadzenie
+Pojęciem „manipulator” będziemy określać układ mechaniczny przeznaczony do
+realizacji niektórych funkcji kończyny górnej człowieka. Urządzenia te pojawiły się
+w I połowie XX wieku i są stosowane dziś coraz powszechniej, zwłaszcza tam, gdzie
+bezpośrednia obecność człowieka jest niemożliwa lub niewskazana, np. ze względu
+na:
+– radioaktywność,
+– ciśnienie (wysokie i niskie),
+– temperaturę (wysoką i niską),
+– toksyczność,
+– inne (kosmos, głębie oceanu ...).
+
+Początkowo tworzono je na wzór ręki ludzkiej, w podobne wyposażano je części
+(rys. 93) i od łacińskiego słowa „manus” nadano mu nazwę. Dziś przyjmują formy już
+
+Rys. 92. Schemat podwójnego sprzęgła Cardana
+
+Rys. 93. Manipulator antropomorficzny
+
+[STRONA 93]
+zwykle nie antropomorficzne i znajdują różnorakie zastosowania. Cykl rozwojowy
+ich zastosowań zademonstrowano pogłądowo na rys. 94.
+
+W pierwszych okresach rozwoju manipulatorów (początek 1947 r.), służyły one do
+powielania ruchów ręki ludzkiej w odizolowanej od człowieka przestrzeni (rys. 94a).
+Te pierwsze rozwiązania były jeszcze mało doskonałe – mechaniczne zwykle sprzęże-
+nie obu manipulatorów nie zapewniało potrzebnej dokładności i nie pozwalało na
+wieksze obciążenia. Z tego powodu następne manipulatory wyposażano w napędy
+zasilane z oddzielnych źródeł (rys. 94b) – te znów nie dawały obsługującemu poczu-
+cia obciążenia.
+
+Wady tej nie miały już rozwiązania manipulatorów obsługiwanych za pomocą ser-
+womechanizmów (rys. 94c) zapewniających odpowiednie proporcjonalne wspomaga-
+nie wysiłku ludzkiego.
+
+Całkowita eliminacja udziału człowieka w tym procesie była możliwa dopiero przez
+ROBOTA (rys. 94d).
+
+Urządzenia te, przystosowane dziś do realizacji różnych czynności manipulacyj-
+nych i lokomocyjnych, charakteryzują się określonym poziomem energetycznym i
+informacyjnym. Przechodzą obecnie gwałtowny rozwój poprzez ich kolejne genera-
+cje. Jeden z przykładów podziału na generacje podano w tab. 4.
+
+Pozostawiając złożony problem robotów i ich rozwoju, zajmiemy się dalej tylko
+zagadnieniem budowy ich mechanicznych ramion, tzn. manipulatorów.
+
+Struktura manipulatorów
+Zadaniem manipulatora jest sterowanie ruchem części chwytnej, zwanej kiścią lub
+chwytakiem [9]. Najogólniej punkt P tego chwytaka (rys. 95) powinien osiągać do-
+wolny punkt określonej przestrzeni przy dowolnym zorientowaniu osi a. Oznacza to,
+
+Tabela 4
+
+[STRONA 94]
+Rys. 94. Ilustracja rozwoju manipulatorów: a) sterowany ręcznie, b) z napędem mechanicznym,
+
+c) z napędem serwomechaniczym, d) sterowany wg programu komputerowego
+
+[STRONA 95]
+że na ogół chwytak powinien dysponować możliwością przemieszczeń wzdłuż trzech
+osi współrzędnych oraz obrotu wokół trzech osi. Dodatkowo niezbędny jest też jeden
+ruch chwytny palca [8].
+
+W sumie liczba stopni swobody  F  chwytaka, zapewniająca ogólną możliwość
+czynności manipulacyjnych, wynosi siedem (F = 7). W rzeczywistości liczba F może
+być mniejsza w przypadkach specjalistycznych lub większa, jeżeli usprawiedliwiają
+to szczególne okoliczności. Ogólnie więc spotkać można
+
+3  ≤  F  ≤  9.
+
+Najczęściej manipulator stanowi łańcuch kinematyczny otwarty o szeregowym po-
+łączeniu ze sobą kolejnych jego członów, z parami kinematycznymi I klasy, zwykle
+obrotowymi lub postępowymi. Nawet przy takich ograniczeniach liczba teoretycznie
+możliwych odmian budowy omawianych urządzeń jest bardzo duża. Rozważmy dla
+przykładu niektóre odmiany układów tego typu, opartych na łańcuchach otwartych
+złożonych z trzech członów i dwóch par kinematycznych. Jeżeli dopuścić tylko dwie
+odmiany par – postępową i obrotową – otrzymamy prostymi metodami kombinatoryki
+zestawienie możliwych odmian (rys. 96a). Jeżeli tylko uwzględnić dwie pozycje usta-
+wienia osi pary drugiej względem pierwszej, otrzymamy przypadki zestawione na
+rys. 96b. Oczywiście liczba możliwych rozwiązań łańcuchów szybko rośnie wraz z
+liczbą członów i par. Przy łańcuchach złożonych z czterech członów i trzech par kine-
+mattycznych, uwzględniając tylko kolejność przyjętych par postępowych i obroto-
+wych, otrzymamy przypadki zestawione w tabeli 5. Każdy z wymienionych w tej
+
+Rys. 95. Ilustracja stopni swobody chwytaka manipulatora
+
+[STRONA 96]
+Rys. 96. Przykłady struktur manipulatorów dwuczłonowych: a) rozwiązania ogólne,
+
+b) rozwiązania szczególne
+
+tabeli przypadków reprezentuje całą rodzinę rozwiązań różniących się wzajemnym
+ustawieniem osi par. Na rysunku 97 zestawiono dla przykładu kilka różnych praktycz-
+nie stosowanych rozwiązań.
+
+Poza rozwiązaniami typowymi można również spotkać próby budowy manipulato-
+rów do zadań specjalnych. Niektóre z nich nawiązują do bardzo oryginalnych i śmia-
+łych rozwiązań (rys. 98).
+
+Struktura chwytaków
+Spotykane wykonania chwytaków (rys. 99) różnią się pomiędzy sobą wieloma ce-
+chami, głównie jednak liczbą elementów chwytnych (palców) oraz rodzajem ruchów
+tych elementów. Najczęściej są to proste ruchy postępowe (rys. 99a) lub obrotowe
+(rys. 99b), ale można też spotkać ruchy ogólne płaskie czy np. ruchy translacyjne
+
+[STRONA 97]
+Tabela 5
+
+Rys. 97. Przykłady manipulatorów zastosowanych w robotach
+
+[STRONA 98]
+Rys. 98. Przykłady poszukiwań rozwiązań do zadań specjalnych: a) manipulator segmentowy dźwi-
+
+gniowy, b) z segmentami obrotowymi, c) w formie trąby słonia
+
+[STRONA 99]
+Rys. 99. Przykłady struktur chwytaków: a) z palcami o ruchu postępowym, b) o ruchu obrotowym,
+
+c) o ruchu złożonym, d) wieloprzegubowymi
+
+(rys. 99c) zapewniające równoległe prowadzenie palców przy zamykaniu. Do chwyta-
+nia elementów o nieokreślonych bliżej kształtach są stosowane czasem uchwyty juz
+bardzo wyszukane, np. przedstawione na rys. 99d. Dalsze różnice w budowie chwyta-
+ków wynikają ze sposobu wymuszania ruchu palców. Zwykle ruchem wymuszającym
+(czynnym) w tym układzie jest ruch postępowy  Tij  (ruch tłoka względem cylindra w
+siłowniku hydraulicznym czy pneumatycznym, ruch rdzenia względem cewki elektro-
+magnesu). Zamianę takiego ruchu  T  na ruch obrotowy  R  lub ogólny RT  palców
+realizuje się w praktycznych wykonaniach w sposób przedstawony np. na rys. 100.
+Odmiennie też kształtowane są same zakończenia palców, stosownie do potrzeb mogą
+być płaskie i uprofilowane, stałe i wychylne, sztywne i elastyczne itd.
+
+Podstawowe cechy eksploatacyjne manipulatorów
+Użytkownika manipulatora mogą interesować takie cechy eksploatacyjne, jak:
+– manewrowość,
+– strefa robocza,
+– współczynnik serwisu.
+Manewrowość. Pojęcie to określa się liczbą m stopni swobody członów manipu-
+latora przy unieruchomionym uchwycie. Aby wyjaśnić istotę rzeczy, przeanalizujemy
+przykładowy manipulator przedstawiony na rys. 101a. Przy takim wykonaniu uchwyt
+(5) ma sześć stopni swobody  (W5 = 6).  Jeżeli uchwyt (5) w tym manipulatorze
+unieruchomić, to pozostałe człony ruchome (2), (3), (4) mają zero stopni swobody
+względem podstawy  (W234 = 0).  Manipulator ten charakteryzuje się manewrowością
+równa zeru (m = 0). Nietrudno zauważyć, że kolejny przykładowy manipulator, przed-
+stawiony na rys. 101b, charakteryzuje manewrowość  m = 1.  Człony (2) i (3) mogą
+realizować ruch obrotowy wokół osi łączącej obydwa przeguby kuliste. Ta cecha ma-
+nipulatora jest istotna, gdyż umożliwia doprowadzenie chwytaka (4) w określone po-
+
+[STRONA 100]
+łożenie przy różnym układzie w przestrzeni członów (2) i (3). Jest to konieczne np.
+przy omijaniu określonych przeszkód w przestrzeni manipulacji.
+
+Strefa robocza. Tak nazywa się miejsce manipulacji chwytaka. Jest to inaczej
+zbiór możliwych położeń punktu mocowania przemieszczanego manipulatorem
+przedmiotu.
+
+Rys. 101. Ilustracja pojęcia „manewrowość manipulatora”: a) ruchliwość W234 = 0,
+
+b) ruchliwość W23 = 1
+
+Rys. 100. Przykłady wymuszania ruchu palców w chwytakach manipulatorów
+
+[STRONA 101]
+Wielkość i kształt strefy roboczej zależy od struktury manipulatora i jego wymia-
+rów geometrycznych. Zwykle jest to część przestrzeni (rys. 102a), ale może być rów-
+nież fragment powierzchni (rys. 102b), a nawet w szczególnych przypadkach frag-
+ment linii (rys. 102c).
+
+Strefy robocze dzieli się dodatkowo na klasy w zalezności od istnienia określo-
+nych ograniczeń, np. przeszkód.
+
+Rys. 102. Przykłady strefy roboczej manipulatora: a) przestrzeń, b) powierzchnia, c) linia
+
+[STRONA 102]
+Rys. 103. Ilustracja pojęcia „współczynnik serwisu”: g – kąt bryłowy
+
+wyznaczony przez oś a chwytaka
+
+Współczynnik serwisu. Przedmiot o kształcie kulistym (i zbliżonym do kulistego)
+umieszczony w punkcie P strefy roboczej może być podjęty przez chwytak manipula-
+tora na ogół przy różnym usytuowaniu osi tego chwytaka (rys. 103). Właściwość ta
+(bardzo ważna z punktu widzenia eksploatacji) nazywa się serwisem i jest opisana
+ilościowo tzw. współczynnikiem serwisu. Współczynnik ten wyraża się stosunkiem
+wartości kąta bryłowego (ψ), w którym może zajmować położenie oś  a  chwytaka do
+całkowitego kąta bryłowego (4π)
+
+θ
+ψ
+
+π
+= 4
+(82)
+
+lub inaczej
+
+θ = s
+
+S ,
+(83),
+
+gdzie: s – powierzchnia określona zbiorem punktów przecięcia osi a uchwytu z po-
+
+wierzchnią kuli (czasza),
+S – powierzchnia całej kuli.
+Widać z tego, że
+
+0  ≤  θ  ≤  1,
+
+przy czym θ  =  0 na granicach przestrzennej strefy roboczej.
+
+Do wyznaczenia liczbowej wartości współczynnika niezbędna jest znajomość struk-
+tury i geometrii układu oraz położenie punktu w strefie roboczej. Na przykład dla
+manipulatora przedstawionego na rys. 104a współczynnik  θ  dla punktu  P,  przyjęte-
+go tak, że  AP + PC  < CB + BA  (czworobok  ABCP  jest korbowo-wahaczowy), jest
+
+[STRONA 103]
+Rys. 104. Współczynnik serwisu jest funkcją geometrii manipulatora: a) θ = 1, gdy ABCP jest
+czworobokiem korbowo-wahaczowym, b) θ < 1, gdy ABCP jest czworobokiem dwuwahaczowym
+
+równy jeden (θ = 1). W pozostałych przypadkach, tzn. gdy czworobok  ABCP  jest
+dwuwahaczowy (rys. 104b),  θ < 1.
+
+Analiza kinematyczna i dynamiczna manipulatora
+Zagadnienie związane z wyznaczaniem parametrów kinematyki i dynamiki rozpa-
+truje się metodami ogólnymi, wykorzystywanymi do analizy układów kinematycz-
+nych. To samo dotyczy ich projektowania. Jednak w przypadku projektowania należy
+zwrócić szczególną uwagę na uzyskanie:
+
+– minimalnej energii kinetycznej,
+– minimalnych strat na tarcie,
+– maksymalnego współczynnika sprawności,
+– minimalnych czasów przejść pomiędzy wymaganymi położeniami.
+Główne problemy związane z układami manipulatorów to: dokładność i obciąże-
+nia dynamiczne
+
+6.2. Mechanizmy z parami wyższymi
+
+Określenie to odnosimy do mechanizmów, w których, oprócz innych, wystepują
+pary wyższe (o styku liniowym lub punktowym). Kilka przykładów par wyższych
+przedstawiono na rys. 105. Mechanizmy z takimi parami nie są zalecane do stosowa-
+nia przy dużych obciążeniach (naciski jednostkowe, zużycie, ...) wyróżniają sie jed-
+nak ciekawymi walorami kinematycznymi.
+
+[STRONA 104]
+Przez odpowiednie ukształtowanie elementów par wyższych można uzyskać reali-
+zację praktycznie dowolnego prawa ruchu. Do najbardziej znanych i stosowanych w
+technice odmian mechanizmów z parami wyższymi należą:
+
+– krzywkowe,
+– zębate.
+
+6.2.1. Mechanizmy krzywkowe
+Mechanizmy krzywkowe można spotkać przede wszystkim w układach rozrząd-
+czych i regulacyjnych automatów i półautomatów. Spełniają te różnorakie funkcje
+dzięki możliwości realizacji zamiany i przekształcenia dowolnego ruchu członu czyn-
+nego na dowolny ruch członu biernego.
+
+Istotnym elementem każdego mechanizmu krzywkowego jest krzywka spełniająca
+zwykle rolę członu czynnego. Współpracuje ona bezpośrednio z członem biernym,
+zwanym popychaczem (lub poprzez człon pośredniczący w postaci krążka), tworząc z
+nim tzw. parę kinemtayczną wyższą. Prosty przykład płaskiego mechanizmu krzyw-
+kowego przedstawiono na rys. 106. W mechanizmie tym ruchowi obrotowemu krzyw-
+ki (2) towarzyszy ruch wahadłowy popychacza (4), przy czym charakter tego ruchu
+zależy przede wszystkim od kształtu samej krzywki. Dzięki temu właśnie można, ko-
+rzystając z mechanizmów krzywkowych, realizować w zasadzie dowolną charakte-
+rystykę ruchu. Uzyskuje się to przy stosunkowo prostej i zwartej budowie tych me-
+
+Rys. 105.  Przykłady par wyższych
+
+Rys. 106. Przykład mechanizmu krzywkowego: 1 – podstawa,
+
+2 – krzywka obrotowa, 4 – popychacz wahliwy z krążkiem 3
+
+[STRONA 105]
+chanizmów. Wadą jest ich szybkie zużywanie się bieżni krzywki na skutek dużych
+nacisków jednostkowych (para wyższa). Uciążliwym mankamentem tych mechani-
+zmów jest zwykle wysoki koszt wykonania oraz duża ich wrażliwość na niedokład-
+ność wykonania. Ogromna różnorodność spotykanych postaci tych mechanizmów stwa-
+rza potrzebę dokonania określonego podziału i systematyki. W literaturze istnieje wiele
+propozycji z tej dziedziny, wszystkie jednak są w jakimś stopniu dyskusyjne i niedo-
+skonałe. W tej sytuacji, rezygnując z kolejnej takiej próby, dokonano poniżej przeglą-
+du jedynie ich podstawowych elementów składowych, jakimi są: krzywka i popy-
+chacz. Elementy te dzieli się według różnych cech i kryteriów, najistotniejsze zesta-
+wiono w tabeli 6. W ślad za przytoczonymi kryteriami, na rys. 107 zestawiono przy-
+kłady najczęściej spotykanych krzywek, na rys. 108 natomiast przykłady popychaczy
+i ich zakończeń. Kojarząc ze sobą te elementy można utworzyć pokaźną liczbę róż-
+nych mechanizmów krzywkowych. Kilka takich skojarzeń zestawiono przykładowo
+na rys. 109. Tak utworzonym mechanizmom krzywkowym można przypisywać okre-
+ślenia zawierające typy ich elementów składowych. Na rysunku 109d przedstawiono
+mechanizm krzywkowy płaski złożony z krzywki pojedynczej o ruchu obrotowym
+współpracującej z popychaczem o ruchu złożonym zakończonym rolką. Ważne dla
+pracy mechanizmów krzywkowych jest zapewnienie ciągłego kontaktu popychacza z
+bieżnią krzywki. Uzyskuje sie to wykorzystując działającą na popychacz siłę ciężko-
+
+Tabela 6
+
+[STRONA 106]
+ści lub (zainstalowanej specjalnie) sprężyny (rys. 110). Mówimy wtedy o siłowym
+zamknięciu mechanizmu krzywkowego. Ciągły kontakt popychacza z krzywką, nie-
+zależnie od sposobu obciążenia popychacza, można uzyskać również w wyniku odpo-
+wiedniego rozwiązania krzywki lub popychacza (rys. 111). Takie mechanizmy nazy-
+wamy kinematycznie zamkniętymi. Problem zamknięcia mechanizmów krzywko-
+wych jest istotny, zwłaszcza w układach szybkobieżnych, w których ze szczególną
+siłą uzewnętrzniają się działające na popychacz siły bezwładności. Wiążą się one z
+wartością i rozkładem przyspieszeń popychaczy. W spotkanych rozwiązaniach me-
+chanizmów krzywkowych szybkobieżnych przyspieszenia popychaczy zmieniają się
+(tak są zaprojektowane) według krzywych regularnych trygonometrycznych lub geo-
+metrycznych, np.: sinusoidy, cosinusoidy, przebiegu prostoliniowego, trapezowego.
+
+Rys. 107. Przykłady rodzajów krzywek
+
+[STRONA 107]
+Przebiegi przyspieszeń stanowią podstawową charakterystykę mechanizmów krzyw-
+kowych i są punktem wyjścia w procesie ich projektowania.
+
+Problemy analizy kinematycznej
+Niech będzie dany płaski mechanizm krzywkowy, z krzywką obrotową i popycha-
+czem o ruchu postępowym, zakończonym krążkiem (rys. 112a). Przeanalizujemy na
+początek najprostsze zagadnienie kinematyki: określenia nowego położenia popycha-
+cza po obrocie krzywki o kąt np. φ = 30°. Wybierając metodę graficzną, rozpocznie-
+
+Rys. 108.  Przykłady odmian poychaczy: a) podział wg ruchów, b) podział wg rodzaju zakończenia
+
+[STRONA 108]
+Rys. 109.  Przykłady mechanizmów krzywkowych
+
+my od wyznaczenia ekwidystanty β (rys. 112b), czyli krzywej równoległej do zarysu
+krzywki wykreślonej przez punkt  B  popychacza w układzie krzywki. Krzywą tę
+można otrzymać w praktyce jako obwiednię okręgów wykreślonych promieniem krążka
+rk  z punktów leżących na zarysie krzywki. Do dalszej analizy dogodnie jest przyjąć
+równorzędny kinematycznie mechanizm krzywkowy (rys. 112c), w którym przy pozo-
+stałych nie zmienionych warunkach współpracuje z popychaczem zakończonym ostrzem
+krzywka o zarysie ekwidystanty.
+
+Rys. 110. Przykłady mechanizmów krzywkowych zamkniętych siłowo: a) siłą ciężkości,
+
+b) siłą sprężyny
+
+[STRONA 109]
+Rys. 111. Przykłady mechanizmów krzywkowych kinematycznie zamkniętych
+
+Rys. 112. Konstrukcja nowego położenia punktu B popychacza przy danym obrocie krzywki
+
+[STRONA 110]
+Aby uniknąć przy wykreślaniu nowego położenia popychacza przerysowywania
+złożonego zwykle zarysu krzywki, rozpatrzmy interesujący nas ruch względny popy-
+chacza i krzywki w układzie krzywki. W tym celu przy unieruchomionej krzywce
+obrócimy osią popychacza o kąt  φ  w kierunku przeciwnym do ruchu krzywki. Oczy-
+wiście, nowe położenie osi popychacza względem krzywki można znaleźć prowadząc
+pod kątem  φ  w stosunku do położenia pierwotnego, styczną do okręgu k wykreślone-
+go ze środka O promieniem mimośrodu e. Po znalezieniu w ten sposób punktu  B2*
+(rzeczywistego punktu styku popychacza z bieżnią krzywki) znajdziemy punkt B2 przez
+obrót B2*  wokół środka obrotu  O.  Odcinek  B1B2  =  S  jest drogą przebytą przez
+punkt B przy założonym obrocie krzywki o kąt  φ.
+
+Powtarzając taką operację wielokrotnie dla kolejnych równych kątów obrotu krzywki
+otrzymamy, przy stałej prędkości kątowej krzywki (ω = const), tor ocechowany punk-
+tu B popychacza oraz całkowitą drogę tego punktu, czyli skok  H  popychacza (rys.
+113a).
+Tor ten może być wykorzystany wprost do określenia chwilowych prędkości i przy-
+spieszeń (metoda toru ocechowanego) lub też do wyznaczenia pełnej charakterystyki
+ruchu popychacza w postaci wykresu  S(φ)  (rys. 113b). Należy w tym celu przyjąć na
+osi φ odcinek reprezentujący w określonej podziałce pełny kąt obrotu krzywki i podzie-
+lić go na tyle równych odcinków, na ile dzielono kąt obrotu krzywki podczas wykre-
+ślania toru ocechowanego. Punkt szukanej krzywej  S(φ)  znajdziemy w sposób przed-
+stawiony na rys. 113b na przykładzie punktu drugiego.
+
+Z krzywej tej, poprzez różniczkowanie graficzne, można z kolei otrzymać przebieg
+zmian prędkości  v(φ)  oraz przyspieszeń  a(φ)  popychacza (rys. 113c). Jest to typo-
+wa i powszechnie stosowana metoda badania ruchu popychacza w mechanizmach
+krzywkowych.
+
+Charakterystykę ruchu popychacza w postaci v(φ) czy a(φ) można sporządzić rów-
+nież na podstawie metody planów prędkości i przyspieszeń. Dogodnie jest wtedy za-
+stąpić mechanizm krzywkowy (rys. 114a) równoważnym mu mechanizmem zastęp-
+czym (rys. 114b i c).
+
+Przykładowo stosując jarzmowy schemat zastępczy i korzystając ze związków:
+
+v
+v
+v
+B
+A
+BA
+=
++
+
+a
+a
+a
+a
+a
+B
+A
+BA
+
+c
+
+BA
+
+n
+
+BA
+=
++
++
++
+
+otrzymamy plan prędkości (rys. 115a) oraz przyspieszeń (rys. 115b).
+
+Metoda planów zapewnia wyniki dokładniejsze, lecz jest bardziej pracochłonna i
+dlatego jest preferowana raczej do badania chwilowych parametrów ruchu – w jed-
+nym lub kilku położeniach mechanizmu.Oczywiście, przy określonym zarysie krzyw-
+ki, do określenia prędkości i przyspieszeń w sposób analityczny lub numeryczny, można
+zastosować inne metody analizy [12].
+
+[STRONA 111]
+Rys. 114. Mechanizmy zastępcze mechanizmu krzywkowego: a) mechanizm krzywkowy,
+
+b), c) mechanizmy zastępcze
+
+Rys. 113. Analiza ruchu popychacza mechanizmu krzywkowego: a) schemat mechanizmu
+krzywkowego, b) wykres drogi popychacza, c) wykresy prędkości i przyspieszeń popychacza
+
+[STRONA 112]
+Rys. 116. Kąt nacisku α . a) mechanizm krzywkowy, b) rysunek pomocniczy
+
+do wyprowadzenia wzoru określającego α
+
+Rys. 115. Wykorzystanie mechanizmu zastępczego do analizy ruchu punktu B popychacza
+
+metodą planu prędkości i przyspieszeń
+
+Kąt nacisku
+Ruch popychacza w mechanizmie krzywkowym (rys. 116a) odbywa się w wyniku
+oddziaływania nań krzywki z siłą  P.  Jeżeli nie uwzględniać tarcia, siła ta działa
+wzdłuż normalnej  n–n,  tj. pod pewnym kątem α do kierunku ruchu popychacza.
+Z prostego rozkładu tej siły widać, że składowa T jest siłą bezużyteczną, a nawet
+wręcz szkodliwą. Działając bowiem na ramieniu h, powoduje zginanie trzonu popy-
+chacza oraz niepożądane siły oddziaływania w prowadnicy, które przyspieszają jej
+zużycie i pogarszają sprawność mechaniczną układu.
+
+[STRONA 113]
+Ponieważ siła T = P sin α zależy od wartości kąta α, który, zwany dalej kątem
+nacisku, będzie przedmiotem naszego zainteresowania. Na podstawie rys. 116b
+
+tg
+,
+α =
+=
+−
+CD
+
+AC
+
+OD
+e
+AC
+
+gdzie
+
+AC
+S
+S
+r
+e
+S
+o
+o
+=
++
+=
+−
++
+2
+2
+
+Po uwzględnieniu, że (z rys. 116b)
+
+vB/vA  =  OD/OA
+
+oraz
+
+vA = w OA;   vB = d
+d
+;
+S
+t
+
+S
+d
+d
+=
+ϕ ω
+
+gdzie φ – kąt obrotu krzywki
+
+OD  =
+
+d
+d
+
+S
+ϕ
+
+Ostatecznie
+
+tgα
+ϕ
+=
+
+−
+
+−
++
+
+d
+d
+.
+
+S
+e
+
+r
+e
+S
+o
+
+2
+2
+(84)
+
+Jak wynika z tej zależności, wartość kąta α (a więc i wartość składowej T) zależy
+
+nie tylko od realizowanej przez mechanizm charakterystyki ruchu S
+S
+, d
+
+dϕ
+⎛
+⎝⎜
+⎞
+⎠⎟, ale rów-
+
+nież od wartości parametrów konstrukcyjnych  ro   i e.  Te ciekawe spostrzeżenia będą
+wykorzystywane w procesie projektowania mechanizmów krzywkowych. Dla odpo-
+wiednich wartości parametrów konstrukcyjnych można uzyskać zakładane watrości
+kąta nacisku, a więc i dopuszczalny rozkład sił oddziaływania w całym mechanizmie
+krzywkowym.
+
+6.2.2. Mechanizmy zębate
+
+Do zamiany i przeniesienia ruchu z jednego wału na drugi stosuje się najczęściej, i
+to już od bardzo odległych czasów, mechanizmy złożone z kół zębatych. Noszą one
+zwyle nazwę przekładni.
+
+Ze względu na wzajemne usytuowanie osi wałów, na których są osadzone zazębia-
+jące się ze sobą koła, rozróżniamy przekładnie:
+
+[STRONA 114]
+Rys. 117. Istota podziału prostych przekładni zębatych: a) walcowa, b) stożkowa,
+
+c) śrubowa, d) ślimakowa
+
+– walcowe, gdy osie kół są równoległe (rys. 117a),
+– stożkowe, gdy osie kół się przecinają (rys. 117b),
+– śrubowe, gdy osie kół są zwichrowane (rys. 117c),
+– ślimakowe, gdy osie kół są zwichrowane i prostopadłe (rys. 117d).
+Koła zębate walcowe (jak również stożkowe) mogą być zazębione zewnętrznie
+(rys. 118a) lub wewnętrznie (rys. 118b), można je dalej rozróżniać według kształtu
+zarysu zębów, linii zębów itd. Pomijając szczegółowy przegląd tych zagadnień, wspo-
+mnimy tylko o istnieniu tzw. „kół nieokrągłych”, zwanych również tarczami zębaty-
+mi, występujących w przekładniach realizujących zmienne przełożenie w ramach jed-
+
+[STRONA 115]
+nego cyklu (rys. 119a) oraz o tzw. „kołach niepełnych” stosowanych do uzyskiwania
+ruchu przerywanego (rys. 119b).
+
+Przekładnie będziemy dzielić dalej na:
+– stałe, w których osie kół są nieruchome,
+– obiegowe, w których osie pewnych kół wykonują ruch obrotowy wokół osi in-
+nych kół.
+
+Przekładnie stałe
+Przekładnie stałe należą do mechanizmów powszechnie stosowanych w budowie
+maszyn i występują w licznych i różnych odmianach. Najprostszym ich przykładem
+jest przekładnia jednostopniowa złożona z dwóch współpracujących ze sobą kół zęba-
+tych (rys. 118).
+
+Istotnym parametrem opisującym pracę każdej przekładni jest tzw. przełożenie,
+rozumiane jeko stosunek predkości kątowych rozpatrywanych dwóch kół zębatych
+ikl  =  ωk/ωl .
+
+Dla przekładni jednostopniowej z rys. 118, przedstawionej jeszcze raz na rys. 120,
+przełożenie można wyrazić w postaci
+
+i
+S O
+
+S O
+
+R
+
+R
+12
+1
+
+2
+
+12
+2
+
+12
+1
+
+2
+
+1
+=
+= ±
+= ±
+ω
+ω
+,
+(85)
+
+gdzie:
+S12
+– chwilowy środek obrotu koła (1) względem (2) określony jako punkt
+
+styku kół toczonych,
+R1 i R2 –  promienie kół podziałowych kół (1) i (2).
+Proste przekształcenia prowadzą do wyrażenia
+
+i
+Z
+
+Z
+12
+1
+
+2
+
+2
+
+1
+=
+= ±
+ω
+ω
+,
+(86)
+
+w którym Z1, Z2 – liczby zębów kół zębatych (1) i (2).
+
+Rys. 118. Przykłady prostych przekładni zębatych: a) o zazębieniu zewnętrznym,
+
+b) o zazębieniu wewnętrznym
+
+[STRONA 116]
+Znak (–) w wyrażeniach (85) i (86) dotyczy przekładni o zazębieniu zewnętrznym
+(rys. 120a) i oznacza niezgodność zwrotów prędkości kątowych, znak (+) odnosimy
+natomiast do zazębienia wewnętrznego (rys. 120), gdzie prędkości kątowe mają zwro-
+ty zgodne. Analogicznym stosunkiem liczby zębów można wyrazić przełożenie w przek-
+ładniach jednostopniowych, złożonych z kół stożkowych, śrubowych czy slimako-
+wych. W tych ostatnich przypadkach znaki (+) lub (–) mają sens tylko w świetle
+oddzielnej umowy, dotyczącej sposobu ich inetrpretacji. W przekładniach ślimako-
+wych zagadnienie to wiąże się dodatkowo z kierunkiem uzwojenia – występują prze-
+kładnie prawo– i lewozwojne.
+
+Przełożenie przekładni można określić również graficznie. Jak wiadomo, prędkość
+kątową można wyrazić
+
+ω
+κ
+κ
+ϕ κ
+
+κ
+=
+=
+=
+v
+r
+
+v
+r
+
+v
+
+r
+
+v
+
+r
+
+( )
+( )
+,
+tg
+
+a więc także
+
+i12
+
+1
+
+2
+
+1
+
+2
+
+01
+02
+=
+=
+=
+ω
+ω
+
+ϕ
+ϕ
+tg
+tg
+.
+
+Sposób określania odcinków 01 i 02 wyjaśniają konstrukcje przedstawione na rys. 120.
+Oprócz najprostszych przekładni jednostopniowych występują powszechnie przek-
+ładnie bardziej złożone, wśród których rozróżniamy równoległe, szeregowe i mieszane.
+
+Przekładnią równoległą nazywamy taką przekładnię, w której koła pośredniczą-
+ce między kołem czynnym i biernym są osadzone po 2 na wspólnych wałkach. Prze-
+kładnie takie mogą być zestawione z kół różnego typu, jak to pokazano na przykła-
+dach przedstawionych na rys. 121. Całkowite przełożenie jest iloczynem przełożeń
+kolejnych par kół zębatych, czyli
+
+Rys. 119. Przykłady „nietypowych” przekładni zębatych: a) przekładnia z tarczą zębatą,
+
+b) przekładnia z jednym kołem niepełnym
+
+[STRONA 117]
+Rys. 121. Przykłady przekładni zębatych równoległych
+
+i
+i
+i
+i
+n
+
+n
+
+n
+n
+1
+1
+12 34
+1
+=
+=
+−
+ω
+ω
+...
+,
+(
+)
+(88)
+
+w naszym przypadku (rys. 121a)
+
+i
+i
+i
+Z
+
+Z
+
+Z
+Z
+14
+1
+
+4
+12 34
+2
+
+1
+
+4
+
+3
+1
+=
+=
+=
+−
+ω
+ω
+(
+).
+
+Rys. 120. Graficzna metoda wyznaczania przełożeń w przekładni: a) o zazębieniu zewnętrznym,
+
+b) o zazębieniu wewnętrznym
+
+[STRONA 118]
+Rys. 122. Przykłady przekładni zębatych szeregowych
+
+Przekładnią szeregową będziemy nazywać przekładnię, w której koła pośredni-
+czące między kołem czynnym i biernym są osadzone na oddzielnych wałkach. Przy-
+kłady takich przekładni przedstawiono na rys. 122. Każde z kół pośredniczących za-
+zębia sie tu jednocześnie z dwoma sąsiednimi kołami. Oznacza to, że moduły takich
+kół określające geometrię zebów muszą być identyczne. Całkowite przełożenie prze-
+kładni szeregowej wynosi
+
+i
+i
+i
+i
+n
+
+n
+
+n
+n
+1
+1
+12 23
+1
+=
+=
+−
+ω
+ω
+...
+,
+(
+)
+(89)
+
+co po podstawieniu i uproszczeniu prowadzi do zależności
+
+i
+Z
+
+Z
+n
+
+n
+
+n
+1
+1
+
+1
+=
+=
+ω
+ω
+,
+(90)
+
+Dla przekładni z rysunku 122a
+
+i
+Z
+Z
+13
+1
+
+3
+
+3
+
+1
+
+2
+1
+=
+=
+−
+ω
+ω
+(
+) .
+
+Oprócz przekładni równoległych i szeregowych występują w praktyce różne odmia-
+ny przekładni mieszanych. Zakłada się, że po tych wyjaśnieniach z określaniem
+przełożeń w tych przekładniach nie będzie problemów.
+
+Przekładnie obiegowe
+Tak nazywamy (jak już wiadomo) przekładnie, w których osie niektórych kół,
+zwanych obiegowymi (satelitami), wykonują ruch obrotowy wokół osi kół central-
+nych (słonecznych). Najprostszą przekładnię tego typu przedstawiono na rys. 123.
+
+[STRONA 119]
+nawet bardzo dużych przełożeń. Dzięki możliwości zwielokrotnienia liczby kół obie-
+gowych i uzyskania przez to rozłożenia nacisków międzyzębnych nadają się do prze-
+noszenia dużych mocy przy stosunkowo wysokiej sprawności, wymagają jednak du-
+żej dokładności wykonania i montażu.
+
+Mechanizmy obiegowe znalazły również zastosowanie w urządzeniach specjal-
+nych, jak np. w maszynie do skręcania lin (rys. 124) czy do uzyskania odpowiedniego
+ruch tłoka w komorze silnika Wankla (rys. 125). Należy zwrócić uwagę na dużą róż-
+norodność odmian tych mechanizmów i form ich budowy. Na rysunku 126 zestawio-
+no przykładowo możliwe odmiany przekładni dwurzędowych złożonych tylko z czte-
+rech kół zębatych.
+
+Przekładnie obiegowe różnicowe umożliwiaja składanie kilku ruchów obrotowych
+członów czynnych w jeden ruch obrotowy członu biernego lub na odwrót – przekazy-
+wanie ruchu obrotowego z jednego źródła napędu na kilka odbiorników. Pierwszą z
+tych możliwości wykorzystano w układzie napędu bębna mechanizmu podnoszenia
+wózka suwnicy (rys. 127). Zainstalowanie dwóch różnej mocy silników S1 i S2 zapew-
+nia bardziej racjonalne ich wykorzystanie. Stosownie do obciążenia uruchamia się
+przy takim rozwiazaniu napędu odpowiednio silnik jeden lub drugi, albo obydwa ra-
+
+Koło (2), na skutek osadzenie jego osi w
+obrotowym jarzmie J, jest satelitą koła cen-
+tralnego (1). Koła centralne mogą być nie-
+ruchome, jak w naszym przykładzie, lub ru-
+chome. Przekładnię, w której co najmniej
+jedno koło centralne jest nieruchome, na-
+zywa się przekładnią planetarną, przekła-
+dnię zaś, w której wszystkie koła centralne
+są ruchome – różnicową. Pierwsze z nich,
+przy stosunkowo małej liczbie kół zębatych
+i zwartej budowie, umożliwiają realizację
+
+Rys. 123. Przykład prostej przekładni
+
+obiegowej
+
+Rys. 124. Przykład zastosowania przekładni obiegowej do skręcania lin
+
+[STRONA 120]
+Rys. 125. Przykład zastosowania przekładni obiegowej w silniku Wankla
+
+Rys. 126. Możliwe formy strukturalne dwurzędowych przekładni obiegowych
+
+[STRONA 121]
+zem. Odwrotną właściwość przekładni różnicowej, przekazywania mocy od jednego
+silnika na dwa niezależne koła jezdne, zastosowano w powszechnie znanym „dyferen-
+cjale” samochodowym (rys. 128).
+
+Określanie przełożeń przekładni obiegowych
+Określanie przełożeń należy do podstawowych zagadnień przekładni obiegowych .
+W fazie doboru i projektowania takich przekładni interesujemy się stosunkiem pręd-
+kości kątowych członu czynnego i biernego. Zwykle są nimi jarzmo i koła centralne,
+choć w szczególnych przypadkach zarówno członem czynnym, jak i biernym mogą
+być koła obiegowe. Wszelkie przełożenia w przekładniach obiegowych można okre-
+ślać różnymi metodami, z których do bardziej znanych należą:
+
+– metoda analityczna (Willisa),
+– tablicowa (Swampa)
+– graficzna Kutzbacha.
+Wymienione metody omówimy na przykładzie przekładni przedstawionej na rys.
+129. Znamy tu liczbę zębów Z1, Z2 i Z3 oraz prędkość obrotową jarzma nj. Należy
+określić prędkość obrotową n1 koła biernego (1). Przede wszystkim celowe jest usta-
+lenie, czy prędkości obrotowe n1, n2 przy jednym członie czynnym J są jednoznaczne,
+tzn. czy układ jest jednobieżny. Obliczona ruchliwość tej przekładni jako mechani-
+zmu płaskiego, a więc według wzoru (8)
+
+W  =  3(4 – 1) – 2·3 – 1·2 = 1
+
+daje odpowiedź twierdzącą. Mamy tu do czynienia z przekładnią planetarną (koło 3
+nieruchome).
+
+Metoda analityczna
+Ruchy wszystkich kół (1, 2 i 3) oraz jarzma J rozpatrywanej przekładni względem
+podstawy można opisać jednoznacznie, podając ich tzw. prędkości obrotowe bezwzględne
+
+n1,  n2,  n3,  nJ .
+
+Opisując te same ruchy względem jarzma, otrzymamy odpowiednio prędkości obro-
+towe względne
+
+Rys. 127. Mechanizm różnicowy zastosowany do wciągarki dźwignicowej
+
+[STRONA 122]
+n1J  =  n1 – nJ ;   n2J  =  n2 – nJ ;   n3J  =  n3 – nJ .
+
+Zwróćmy uwagę na to, że rozpatrując ruchy wszystkich kół przekładni względem
+jarzma, sprowadzamy jak gdyby przekładnię obiegową do przekładni zwykłej o nieru-
+chomych osiach kół (1), (2), (3). Oczywiście, w takiej przekładni zwykłej (u nas sze-
+regowej) zachodzi, na podstawie (89),
+
+i
+n
+n
+
+Z
+Z
+
+Z
+
+Z
+
+J
+
+J
+
+J
+
+J
+13
+1
+
+3
+
+1
+
+3
+
+3
+
+2
+
+2
+
+1
+1
+=
+=
+=
+−
+ω
+ω
+(
+),
+
+lub po podstawieniu
+
+n
+n
+n
+n
+
+Z
+Z
+
+J
+
+J
+
+1
+
+3
+
+3
+
+1
+
+−
+−
+= −
+.
+
+Ostatnie równanie umożliwia (przy założeniu  n3  =  0,  danych  nJ  oraz  Z1  i  Z3)
+obliczenie szukanego n1. Otrzymamy po przekształceniu
+
+n
+n
+Z
+Z
+J
+1
+3
+
+1
+1
+=
++
+⎛
+⎝⎜
+⎞
+⎠⎟,
+
+lub inaczej
+
+i
+n
+n
+
+Z
+Z
+J
+
+J
+1
+1
+3
+
+1
+1
+=
+=
++
+,
+
+Istota tej prostej metody polega, podkreślamy to jeszcze raz, na sprowadzeniu prze-
+kładni obiegowej do przekładni zwykłej przez rozpatrywanie ruchów wszystkich kół
+względem jarzma.
+
+Metoda tablicowa
+Szukaną prędkość kątową koła (1) lub przełożenie badanej przekładni obiegowej
+(rys. 129) można określić również, rozumując następująco: Obróćmy cały mecha-
+
+Rys. 128. Przekładnia różnicowa zastosowana do napędu pojazdów
+
+[STRONA 123]
+Rys. 129. Jednorzędowa przekładnia obiegowa
+
+nizm, traktując go jako bryłę sztywną, wokół osi centralnej  nJ  razy. W wyniku tego
+zabiegu wszystkie człony przekładni wykonają nJ obrotów. Zapiszemy to w pierw-
+szym wierszu tabeli 7. Zauważmy teraz, że w ten sposób jarzmo J wykonało już swoją
+określoną liczbę nJ obrotów (dalej obracać nim nie ma potrzeby), natomiast koło (3) z
+założenia nieruchome, wykonało wraz z całym mechanizmem, zamiast zero, nJ obro-
+tów. Aby rozbieżność tę usunąć, należy obrócić (już w następnym, drugim etapie)
+kołem (3) tak, by w sumie n3 = 0. Oczywiście, w tym przypadku obrócimy kołem (3) o
+(–nJ ) obrotów, ale już przy nieruchomym jarzmie. Konsekwencją tego będą obroty
+koła (2) oraz koła (1). Łatwo je określić, gdyż w tej fazie ruchu, przy nieruchomym
+jarzmie, mamy do czynienia z przekładnią zwykłą szeregową. Obroty te, obliczone
+według zależności n2 = n3 i23,  n1 = n2 i12,  gdzie  n3  =  –nJ , wpisujemy w odpowie-
+dnich rubrykach wiersza 2 tabeli 7, a następnie sumujemy obroty poszczególnych
+członów w wierszu 3. Oczywiście,  nJ  =  nJ; n3  = 0,  natomiast interesujące nas
+obroty koła (1)
+
+Tabela 7
+
+[STRONA 124]
+n
+n
+Z
+Z
+J
+1
+3
+
+1
+1
+=
++
+⎛
+⎝⎜
+⎞
+⎠⎟.
+
+Jak z tego widać, istotą metody tablicowej jest również sprowadzenie przekładni
+obiegowej do przekładni zwykłej w wyniku wstępnego obrotu całego mechanizmu o nJ.
+
+Metoda graficzna (Kutzbacha)
+Metodę graficzną Kutzbacha analizy kinematycznej przekładni obiegowej przed-
+stawiamy na przykładzie tej samej przekładni (rys. 129). Korzystając z tej metody,
+można narysować tę przekładnię w rzucie na płaszczyznę ruchu członów przekłądni
+(rys. 130a) i oznaczyć przez  O,  A,  B  i  C  szczególne jej punkty – pary kinematycz-
+ne. Przy danych obrotach nJ jarzma J można obliczyć i w dowolnej podziałce κv
+narysować  vBJ  =  ωJ RJ.  Oczywiście,  vBJ  =  vB2,  zaś w punkcie  C, przy nierucho-
+mym kole (3),  vC3  =  vC2  =  0 (rys. 130b). W tej sytuacji, przy znanych prędkościach
+dwóch punktów B i C koła (2), jest zdeterminowany ruch całego koła (2), (punkt C –
+chwilowym środkiem obrotu tego koła względem podstawy), w szczególności zaś jest
+określony rozkład prędkości punktów leżących na średnicy CA, a tym samym pręd-
+kość punktu zazębienia  A.  Ponieważ w punkcie A  vA2 = vA1, można więc również
+opisać ruch koła (1)
+
+ω
+κ
+
+κ
+ϕ
+1
+1
+=
+v
+
+l
+
+tg
+.
+
+To proste rozumowanie doprowadziło do uzyskania wyniku w postaci graficznej.
+Z rysunku 130 można odczytać oczywiście i zwrot prędkości kątowej ω1, a także
+zwrot i moduł prędkości kątowej ω2 koła (2)
+
+ω
+κ
+ϕ
+2
+1
+2
+= −
+v
+k
+tg
+.
+
+Rys. 130. Przykład graficznej metody (określania) przełożenia przekładni obiegowej
+
+[STRONA 125]
+Odczytane w ten sposób wyniki byłyby jednak obarczone błędem nie do przyjęcia,
+zwłaszcza przy bardzo dużych lub bardzo małych przełożeniach. W takim przypadku
+postać graficzną rozwiązania można wykorzystać do otrzymania zapisu analityczne-
+go. Z rysunku 130 mamy bowiem  RJ = R1 + R2  lub  RJ = R3 – R2  oraz
+
+ω
+ω
+ω
+
+ω
+1
+1
+
+1
+1
+
+3
+2
+
+1
+
+3
+3
+1
+
+1
+
+3
+
+1
+
+2
+2
+2
+2
+1
+=
+=
+=
+−
+=
+
+−
+−
+⎛
+⎝⎜
+⎞
+⎠⎟
+
+=
++
+⎛
+⎝⎜
+⎞
+⎠⎟
+v
+
+R
+
+v
+R
+
+R
+R
+R
+
+R
+R
+R
+
+R
+
+R
+R
+
+A
+BJ
+J
+
+J
+
+J
+(
+)
+.
+
+Ostatni wynik można zapisać inaczej
+
+ω
+ω
+1
+3
+
+1
+1
+=
++
+⎛
+⎝⎜
+⎞
+⎠⎟
+J
+
+Z
+Z
+.
+
+Przykładem przekładni, dla której wynik rozwiązania w postaci graficznej byłby
+nie do odczytania, jest przekładnia, przedstawiona na rys. 131, z następującymi licz-
+bami zębów
+
+Z1 = 101;  Z2 = 51;  Z3 = 99;  Z4 = 50.
+
+Przełożenie wynosi tu
+
+i
+Z Z
+Z Z
+J
+
+J
+3
+3
+1 4
+
+3
+2
+1
+=
+=
+−
+⎛
+⎝⎜
+⎞
+⎠⎟
+ω
+ω
+,
+
+po podstawieniu zaś
+
+i J
+
+J
+3
+3
+1
+101 50
+99 51
+1
+5049
+=
+=
+−
+⋅
+⋅
+⎛
+⎝⎜
+⎞
+⎠⎟=
+−
+ω
+ω
+.
+
+Rys. 131. Przykład przekładni
+obiegowej o dużym przełożeniu
+
+Przykład ten, potwierdzając nieprzydatność
+metod graficznych w pewnych przypadkach okre-
+ślenia przełożeń w przekładniach obiegowych,
+wskazuje jednocześnie na ogromne możliwości
+tych przekładni w realizacji bardzo małych (bar-
+dzo dużych) przełożeń.
+
+Metoda graficzna (Beyera)
+Metoda Beyera służy do analizy przekładni
+obiegowych kątowych. U podstaw tej metody
+leży spostrzeżenie, że prędkość kątową każdego
+członu  k  przekładni można rozpatrywać jako
+sumę wektorową prędkości kątowej innego czło-
+nu l i prędkości unoszenia członu  k  wraz z czło-
+nem  l;  czyli
+
+[STRONA 126]
+Rys. 132. Przykład określania przełożenia w przekładni obiegowej kątowej: a) schemat przekładni, b)
+
+plan prędkości kątowych
+
+Rys. 133. Przykład graficznej metody (określania) przełożeń: a) schemat przekładni obiegowej
+
+kątowej, b) plan prędkości kątowych
+
+ω
+ω
+ω
+k
+l
+kl
+=
++
+.
+
+W przekładniach kątowych te trzy wektory tworzą trójkąt; znając jeden z wekto-
+rów oraz kierunki dwóch pozostałych, możemy zbudować ten trójkąt i wyznaczyć
+długość i zwroty pozostałych wektorów.
+
+Przeanalizujmy dla przykładu układ przedstawiony na rysunku 132a. Podczas obrotu
+jarzma  J  dokoła osi koła (1) następuje toczenie się koła (2) po powierzchni koła (1)
+i jednocześnie obracanie się tego koła względem własnej osi (tj. względem jarzma).
+
+[STRONA 127]
+Bezwzględnym ruchem koła (2) jest w każdej chwili obrót dokoła linii  a12. Obrót
+koła (2) wraz z jarzmem  J  jest ruchem unoszenia i odbywa się dokoła osi koła (1),
+natomiast względny obrót koła (2) następuje względem własnej osi. Dla tego przykła-
+du zapiszemy
+
+ω
+ω
+ω
+2
+2
+=
++
+J
+J .
+
+Załóżmy, że dana jest  ωJ.  Rysując ten wektor (oczywiście w określonej podział-
+ce) możemy, po wykorzystaniu znanych kierunków, znaleźć  ω2J  i  ω2  (rys. 132b).
+
+Przykład
+Dana jest przekładnia przedstawiona na rys. 133a. Dla tej przekładni możemy zapisać
+
+ω
+ω
+ω
+2
+1
+12
+=
++
+,
+
+ω
+ω
+ω
+2
+2
+=
++
+J
+J .
+
+Ostatnie równania można przedstawić graficznie, bo znane są kierunkiem wszyst-
+kich wektorów (rys. 133a). Po wykonaniu tych sumowań otrzymamy rozwiązania przed-
+stawione na rys. 133b.

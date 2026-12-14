@@ -1,0 +1,652 @@
+[STRONA 7]
+I. STRUKTURA
+
+1. Pojęcia podstawowe
+
+1.1. Człon (ogniwo)
+
+W układach kinematycznych można wyróżnić elementy składowe wykonujące w
+stosunku do siebie ruchy względne. Elementy te będziemy nazywać ogólnie członami
+lub ogniwami. Przykładami członów są elementy składowe (1–3) układu pompy przed-
+stawionej na rys.1 oraz (1–9) układu wysięgnika ładowarki hydraulicznej z rys. 2.
+Człony mogą występować w postaci jednoczęściowej (rys.3a) lub, jak to często bywa,
+mogą być zbudowane z wielu części (rys. 3b). Mówimy o jednym członie wówczas,
+gdy poszczególne części (jak na rys. 3b) są połączone ze sobą sztywno. Najczęściej
+mamy do czynienia z członami sztywnymi, tzn. takimi, których odkształcalność nie
+ma istotnego wpływu na przenoszony ruch; członami jednak będziemy nazywać rów-
+nież elementy podatne, jak cięgna i sprężyny, a także uczestniczące w przekazywaniu
+ruchu określone objętości gazów lub cieczy. Przykładami tego typu członów mogą
+być: sprężysty element (4) układu napędowego młota (rys. 4) lub zamknięta ciecz (3)
+w hydraulicznej prasie (rys. 5). W dalszym ciągu zajmiemy się przede wszystkim
+układami członów sztywnych.
+
+Rys. 1. Mechanizm pompy rotacyjnej: 1 – podstawa, 2 i 3 – wirniki
+
+[STRONA 8]
+Rys. 3. Przykłady członów dwuwęzłowych:
+a) człon prosty, b) człon złożony, c) schemat
+
+Rys. 2. Układ wysięgnika ładowarki hydraulicznej: a) widok ogólny układu,
+
+b) schemat kinematyczny układu
+
+Rys. 4. Mechanizm napędu młota:
+
+4 – człon sprężysty
+
+[STRONA 9]
+Jeden z członów układu, względem którego badamy ruchy pozostałych członów,
+będziemy nazywać podstawą lub ostoją. Jest to zwykle człon nieruchomy i nietrudno
+go odróżnić. Podstawą jest obudowa (1) pompy z rys. 1, rama (1) ładowarki z rys. 2, a
+także korpus młota i prasy przedstawiony na rys. 4 i 5. Wśród pozostałych (poza
+podstawą) ruchomych członów układu będziemy wyróżniać człony czynne, do których
+jest przyłożony napęd układu, człony bierne, czyli napędzane, oraz grupę członów
+pośredniczących w przekazywaniu ruchu i sił. Uwzględniając charakter ruchu, bę-
+dziemy członom ruchomym przypisywać bliższe określenia. I tak, korbą będziemy
+nazywać człony wykonujące pełny ruch obrotowy, wahaczem – człon o nawrotnym
+ruchu obrotowym w granicach kąta niepełnego, suwakiem – człon o ruchu postępo-
+wym itp.
+
+W naszych rozważaniach nie będziemy się interesować tymi cechami członów,
+które nie mają wpływu na ruch i jego przenoszenie. Traktując człony jako ciała sztywne,
+zaakcentujemy tylko te ich wymiary, które określają wzajemne położenie miejsc przy-
+stosowanych do wejścia w ruchowe połączenia z innymi członami. Według liczby
+tych miejsc, zwanych dalej półparami lub półwęzłami, można dzielić wszystkie czło-
+ny na  2-, 3- i n-węzłowe. Cecha ta jest widoczna wyraźnie przy schematycznym
+sposobie rysowania układów i członów (rys. 2b, 3c), z którego będziemy powszechnie
+korzystać.
+
+Węzłowość członów będziemy oznaczać symbolami  N2, N3, ..., Nn, natomiast licz-
+by takich członów w układzie odpowiednio przez  n2, n3, ..., nn. Istotę podziału czło-
+nów płaskich według węzłowości wyjaśniono na rys. 6, na którym wyróżniono dodat-
+kowo człony występujące w układach płaskich i przestrzennych. Często jest użyteczne
+przypisywanie określonym typom członów charakterystycznych dla nich liczb  b  wszys-
+tkich krawędzi, czyli odcinków, jakimi można połączyć poszczególne półwęzły mię-
+dzy sobą oraz liczb  bw  tych odcinków schodzących się w jednym półwęźle.
+
+Rys. 5. Mechanizm napędu prasy hydraulicznej: 3 – ciecz spełniająca rolę członu
+
+[STRONA 10]
+Rys. 6. Oznaczenia płaskich i przestrzennych członów wielowęzłowych
+
+1.2. Para kinematyczna (węzeł kinematyczny)
+
+Istotną cechą każdego układu kinematycznego są ruchowe połączenia członów.
+Połączenia takie, umożliwiające wzajemny ruch względny dwóch członów, nazywa
+się powszechnie parą kinematyczną lub węzłem kinematycznym. Kilka przykładów
+par kinematycznych można wskazać już w układach przedstawionych na rys. 1 i 2.
+
+Duża różnorodność występujących w praktyce par sugeruje potrzebę dokonania
+pewnego podziału i systematyki. Stosuje się więc nie wymagający wyjaśnienia podział
+par na przestrzenne i płaskie. Powszechnie stosowanym kryterium podziału par jest
+rodzaj miejsca styku dwóch tworzących parę członów. Parami niższymi nazywa się
+pary, w których styk członów jest powierzchniowny, jak np. w parze przedstawionej
+na rys. 7a (powierzchnia kulista), parami wyższymi zaś, w których miejscem styku
+członów pary jest linia lub punkt (rys. 7b i c).
+
+Wśród wielu stosowanych podziałów tych różnorodnych połączeń powszechnie
+stosuje się podział par na klasy według liczby stopni swobody jednego członu wzglę-
+dem drugiego członu pary. Człon swobodny dysponuje, jak wiadomo, sześcioma stop-
+
+Rys. 7. Przykłady podziału par ze względu na rodzaj styku: a) styk powierzchniowy (para niższa),
+
+b) styk liniowy (para wyższa), c) styk punktowy (para wyższa)
+
+[STRONA 11]
+Rys. 8. Stopnie swobody i ich oznaczenia
+
+niami swobody. Najbardziej obrazowo i do-
+godnie – z punktu widzenia technicznego –
+można je przedstawić jako trzy niezależne
+od siebie ruchy postępowe  Tx, Ty, Tz  (trans-
+lacje) wzdłuż trzech prostopadłych osi ukła-
+du  x, y, z  oraz trzy ruchy obrotowe  Rx, Ry,
+Rz  (rotacje) wokół tych osi (rys. 8). W każ-
+dej parze tworzące ją człony nakładają na
+siebie pewne ograniczenia ruchu lub inaczej
+– więzy. Każdy człon pary rozporządza wzglę-
+dem drugiego odpowiednio mniejszą liczbą
+stopni swobody. Kierując się taką liczbą
+posiadanych stopni swobody [1], [7], [13]
+dzieli się wszystkie pary na 5 klas, oznaczanych dalej cyframi rzymskimi  I, II, III, IV
+i V*).
+
+W tej konwencji na przykład parę przedstawioną na rys. 7a, w której człon (2)
+może wykonywać względem członu (1) trzy ruchy obrotowe, zaliczymy do kl. III,
+parę wyższą z rys. 7c zaś do klasy V. Przykłady par wszystkich klas zestawiono w
+tabeli 1.
+
+Każda z klas obejmuje cały zbiór par różniących się jednak między sobą nie tylko
+cechami konstrukcyjnymi, ale nawet kinematycznymi. Różnice te można prześledzić
+na przykładzie, zestawionych na rys. 9 i 10, par II klasy.
+
+W parach  a i b  z rysunku 9, człon (2) dysponuje względem członu (1) możliwo-
+ścią obrotu i przesunięcia, lecz osie tych ruchów są do siebie bądź równoległe (rys.
+
+Rys. 9. Przykłady par II klasy: a) oś ruchu obrotowego równoległa do kierunku ruchu postępowego, b)
+
+oś ruchu obrotowego prostopadła do kierunku ruchu postępowego
+
+*) Można się spotkać również z innym podziałem na klasy [2], [9], [12], w którym o klasie decyduje
+liczba odebranych stopni swobody.
+
+[STRONA 12]
+Tabela 1
+
+[STRONA 13]
+9a), bądź prostopadłe (rys. 9b). W parach przedstawionych na rys. 10a i 10b człon (2)
+może wykonywać 2 obroty, przy czym w przypadku  a)  osie tych obrotów przecinają
+się pod kątem prostym, w przypadku  b)  zaś są do siebie również prostopadłe, lecz
+wzajemnie zwichrowane. Nie zawsze też stopnie swobody odnoszą się do prostych
+ruchów postępowych lub obrotowych. W pewnych rozwiązaniach jeden prosty ruch
+względny dwóch rozpatrywanych członów wywołuje ściśle określony jeden lub kilka
+innych ruchów prostych. Znanym przykładem takiego zjawiska jest para śrubowa przed-
+stawiona na rys. 11a. Ruchowi obrotowemu członu (2) względem członu (1) towzrzy-
+szy ściśle określony ruch postępowy. Te ruchy  Tx i Rx,  dla odróżnienia od odpowie-
+dnich ruchów niezależnych, będziemy sygnalizować przez zapis ich symboli w jed-
+nym nawiasie okrągłym (TxRx). Kolejny przykład tego typu funkcyjnych powiązań
+ruchów dwóch członów pary przedstawiono na rys. 11b. Ruch postępowy  Tx  członu
+(2) względem członu (1) wywołuje jednocześnie przesunięcie wzdłuż osi  y,  a więc  Ty.
+
+Rys. 10. Przykłady par kinematycznych II klasy: a) przecinające się osie obrotów,
+
+b) zwichrowane osie obrotów
+
+Rys. 11. Przykłady par kinematycznych I klasy o funkcyjnym powiązaniu ruchów elementarnych:
+
+a) Tx = f(Rx), b) Tx = f(Ty)
+
+[STRONA 14]
+Tabela 2
+
+Zgodnie z wprowadzoną umową, tej parze przypiszemy symbol (TxTy). W obydwu
+przypadkach (rys. 11) ruch członu (2) względem (1) jest ściśle określony przez jeden
+ruch prosty, można więc mówić o jednym stopniu swobody i parze I klasy.
+
+Już z tych kilku przykładów widać, że poszczególne klasy par obejmują liczne
+zbiory par różniących się liczbami możliwych ruchów postępowych i obrotowych,
+wzajemnym usytuowaniem osi tych ruchów oraz różnymi powiązaniami funkcyjnymi
+między tymi ruchami. W tej sytuacji celowy jest dalszy podział par należących do
+jednej klasy na rzędy i odmiany, według wymienionych cech kinematycznych. Istotę
+tego podziału ilustruje tabela 2, w której wszystkie możliwe odmiany par I kl. zesta-
+wiono w rzędy 1–6 według liczby ruchów funkcyjnych ze sobą związanych.
+
+Pary płaskie
+W zdecydowanej większości układów kinematycznych ruchy względne członów
+odbywają się w płaszczyznach wzajemnie równoległych. Mówimy wtedy o układach
+płaskich.
+
+W takich układach występują niektóre tylko spośród omawianych par, zwane krót-
+ko parami płaskimi. Ruch członu można opisać dwoma ruchami postępowymi wzdłuż
+osi do siebie prostopadłych (np. x i y), ruchem obrotowym wokół osi prostopadłej do
+poprzednich (np. z) lub ich kombinacją. W tej sytuacji pary płaskie mogą zapewniać
+wzajemny ruch tworzących je członów w zakresie jednego lub dwóch stopni swobody,
+co oznacza, że mogą występować tylko jako pary I i II klasy, i to tylko wybranych
+odmian. Przykłady najprostszych i najczęściej spotykanych par kinematycznych ze-
+stawiono w tabeli 3.
+
+1.3. Łańcuch kinematyczny
+
+Łańcuchem kinematycznym nazywamy szereg członów połączonych ze sobą ru-
+chowo. Kilka przykładów łańcuchów przedstawiono na rys. 12.
+
+Według przyjętego kryterium podziału wyróżniamy trzy grupy łańcuchów:
+
+[STRONA 15]
+a) płaskie, przestrzenne,
+b) otwarte, zamknięte,
+c) jednobieżne, niejednobieżne.
+O łańcuchu płaskim mówimy wtedy, gdy wszystkie jego człony wykonują ruchy
+w płaszczyznach równoległych (rys. 12a, b, c). Gdy warunek ten nie jest spełnionyjak
+to ma miejsce w przypadku ostatnim (rys. 12d) mówimy o łańcuchu przestrzennym.
+
+Tabela 3
+
+Rys. 12. Przykłady łańcuchów kinematycznych
+
+[STRONA 16]
+Do łańcuchów otwartych zaliczymy te, które zawierają człony tworzące pary tyl-
+ko z jednym członem. Na rys. 12a przedstawiono łańcuch otwarty, na rysunku 12 b, c,
+d natomiast łańcuchy zamknięte.
+
+Zwróćmy uwagę na pewne zjawiska kinematyczne. Niech będzie dany płaski łań-
+cuch kinematyczny złożony z czterech członów, połączonych jak na rys. 13a. Nie trze-
+ba wykazywać, że w układzie tym każdemu położeniu członu (2) w płaszczyźnie zwią-
+zanej z członem (1) odpowiadają określone położenia pozostałych członów (3) i (4).
+Oznacza to, że zadanemu ruchowi członu (2) względem dowolnego innego członu
+odpowiadają określone ruchy pozostałych członów względem siebie. Łańcuch o ta-
+kich właściwościach nazywamy jednobieżnym.
+
+W układzie pięcioczłonowym, przedstawionym na rys. 13b, ruch względny członu
+(2) względem członu (1) nie warunkuje jednoznacznych ruchów względnych pozosta-
+łych członów. Jest to przykład łańcucha niejednobieżnego. Oczywiście i w tym łań-
+cuchu można otrzymać ruchy ściśle określone, jeżeli jednocześnie będziemy napę-
+dzać jakikolwiek inny człon, np. obracając korbą (2) przesuwać wzdłuż prowadnicy su-
+wak (5).
+
+Już z tych przykładów widać, że jednobieżność wiąże się z jednej strony z liczbą
+członów czynnych (napędzających), z drugiej zaś z pewnymi cechami budowy układu
+lub – jak powiedzmy inaczej – ze strukturą układu.
+
+1.3.1. Ruchliwość łańcucha
+Ruchliwość łańcucha lub stopień ruchliwości w sensie fizycznym określa, przy
+istnieniu pewnych zastrzeżeń, liczbę stopni swobody, jakimi dysponują człony układu
+względem jednego z nich. Ruchliwość można inaczej określić liczbą ograniczeń ru-
+chów prostych (więzów), które nałożone na ruchome człony układu powodują, że
+układ staje się sztywny. W płaskim łańcuchu przegubowym  ABCD (rys. 14a) człony
+dysponują względem siebie jednym stopniem swobody  (W = 1),  o czym można się
+przekonać choćby po zbudowaniu jego fizycznego modelu. Jeżeli jednak w tym mo-
+delu wyeliminujemy jedną możliwość ruchu względnego członów, np. w parze C (rys.
+14b), będziemy mieli do czynienia z układem sztywnym  (W = 0).  Takiemu układowi
+przypiszemy więc ruchliwość  W = 1. W ten sam sposób można się przekonać, że
+
+Rys. 13. Przykładowe łańcuchy kinematyczne: a) jednobieżny, b) niejednobieżny
+
+[STRONA 17]
+Rys. 15. Ilustracja pojęcia ruchliwości łańcucha kinematycznego: a) łańcuch o ruchliwości W = 2,
+
+b) układ sztywny
+
+Rys. 14. Ilustracja pojęcia ruchliwości łańcucha kinematycznego: a) łańcuch o ruchliwośći W = 1,
+
+b) układ sztywny
+
+układ ABCDE,  z rys. 15a, charakteryzuje się ruchliwością  W = 2;  do otrzymania zeń
+układu sztywnego potrzeba dwóch ograniczeń ruchu, np. w parach  B  i  E  (rys. 15b).
+
+Układ jest jednobieżny, jeżeli liczba członów czynnych odpowiada jego ruchliwości.
+Ruchliwość układu można więc w prostych przypadkach ocenić intuicyjnie, można
+jednak również dokonać tego w sposób formalny, stosując tzw. wzory strukturalne
+(podrozdz. 1.5).
+
+1.4. Mechanizm, układ, maszyna
+
+1. Pojęciem mechanizm będziemy określać zamknięty łańcuch kinematyczny
+z jednym członem spełniającym funkcję podstawy, charakteryzujący się liczbą czło-
+nów czynnych równą jego ruchliwości. Będziemy więc nazywać mechanizmem układ
+jednobieżny umożliwiający przekazywanie ruchu, często z jednoczesną zmianą jego
+parametrów. Oczywiście, realizacja tego zadania jest możliwa z udziałem sił, ale isto-
+tą mechanizmu jest ruch. Kilka przykładów mechanizmów zestawiono na rys. 16.
+
+Na rysunku 16a przedstawiono układ umożliwiający zamianę ruchu obrotowego
+członu (2) względem podstawy (1) na ruch obrotowo-zwrotny (wahadłowy) członu
+(4) względem podstawy. Mechanizm krzywkowy (rys. 16b) zamienia ruch obrotowy
+krzywki (2) na ruch postępowy członu (3), mechanizm zębaty zaś (rys. 16c) umożli-
+
+[STRONA 18]
+wia zamianę względnego ruchu postępowego w siłowniku hydraulicznym  AB  na
+ruch obrotowy koła (5).
+
+2. Istnieje wiele urządzeń o budowie opartej na łańcuchu kinematycznym, które
+nie spełniając wszystkich w/w kryteriów – nie zasługują na miano mechanizmu. Są
+więc urządzenia, które służą do przekazywania sił, jednak bez udziału ruchu, a więc
+jako łańcuchy sztywne, przynajmniej w pewnych fazach pracy. Są łańcuchy kinema-
+tyczne niejednobieżne, występują wreszcie łańcuchy kinematyczne bez wyraźnie ak-
+centowanej podstawy itp. Wszystkie takie urządzenia, wraz z całą grupą zdefiniowa-
+nych mechanizmów, będziemy obejmować szerokim pojęciem układów mechanicz-
+nych lub układów kinematycznych.
+
+Przykładem układu mechanicznego może być urządzenie zaczepowe (rys. 17a)
+umożliwiające przeniesienie siły uciągu ciągnika na ramę maszyny. Układ ten wyko-
+nuje swoje zadanie w zasadzie bez udziału ruchu względnego tworzących go czło-
+nów. Ruch względny członów, potrzebny w fazie jego ustawiania, występuje w tym
+przypadku przed jego obciążeniem.
+
+Na rysunku 17b przedstawiono schematycznie układ pewnego zawiesia do przeno-
+szenia ładunków paletowych. Układ ten, dzięki odpowiednio dobranym przeciwcięża-
+rom, wisi swobodnie i umożliwia przeniesienie elementów, zachowując potrzebne po-
+ziome ich położenie. Istotny jest tu więc nie ruch względny czy wzajemne położenie
+członów, lecz położenie jednego członu (2) względem ziemi.
+
+3. W języku potocznym pojęcie maszyny odnosi się do wielu różnorakich urzą-
+dzeń i podkłada się pod nie różne znaczenia. Tu maszyną będziemy nazywać urządze-
+nie, w którym z udziałem ruchu mechaniczengo zachodzi proces energetyczny pole-
+gający na wykonywaniu pracy użytecznej lub przekształceniu energii. Stosownie do
+tego, maszyny dzielimy na:
+
+1. Maszyny robocze, w których właściwy efekt uzyskuje się przez zamianę do-
+starczonej energii w pracę (tokarka, prasa, koparka).
+
+Rys. 16. Przykłady mechanizmów: a) jarzmowy, b) krzywkowy, c) zębaty z członem czynnym
+
+w postaci siłownika hydraulicznego
+
+[STRONA 19]
+2. Silniki i generatory, w których zachodzi przekształcanie jednego rodzaju ener-
+gii w drugi (silnik spalinowy, generator prądu elektrycznego...).
+
+Istotną cechą maszyny jest to, ze zawiera co najmniej jeden, a zwykle kilka odpo-
+wiednio ze sobą współpracujących mechanizmów. Rozpatrzmy dla przykładu maszy-
+nę przeznaczoną do seryjnego wytłaczania z taśmy (1) półwyrobu x (rys.18). Można
+w niej wyróżnić mechanizmy:
+
+Rys. 17. Przykłady układów mechanicznych: a) układ zaczepu, b) układ zawiesia
+
+Rys. 18. Przykład maszyny do przeróbki plastycznej z zakcentowaniem mechanizmów składowych
+
+[STRONA 20]
+– zębaty (złożony z członów 0, 4, 5),
+– cierny (0, 2, 1, 3),
+– maltański (0, 7, 6),
+– krzywkowy (0, 9, 10, 13),
+– dźwigniowe korbowo-wodzikowe: (0, 8, 11, 12) i (0, 13, 14, 15).
+Podobnie, w każdym silniku spalinowym można wyróżnić: układ korbowo-tłoko-
+wy, mechanizm krzywkowy rozrządu, mechanizmy przekładni itd.
+
+Na inny aspekt pojęcia maszyny zwrócimy uwagę w rozdz. 12.
+
+1.5. Wzory strukturalne
+
+Wszystkie człony występujące w układach kinematycznych podzielono, ze wzglę-
+du na liczbę półpar, na typy Ni (rys. 6). Jeżeli przez ni oznaczyć liczbę członów Ni,
+przez n zaś ogólną liczbę członów w układzie, to oczywiście
+
+n  =  n2 + n3 + n4 +...+ nw.
+(1)
+
+Na każdą parę składają się dwie półpary. Jeżeli przez p oznaczyć ogólną liczbę par
+w układzie, przez m natomiast liczbę półpar, to
+
+m  =  2 p,
+(2)
+
+albo inaczej
+
+m  =  2n2 + 3n3 + 4n4 +...+ nw.
+(3)
+
+Po uwzględnieniu wzorów (2) i (3) otrzymamy
+
+2p  =  2n2 + 3n3 + 4n4 +...+ nw.
+(4)
+
+Zarówno ze względu na analizę, jak i syntezę układów kinematycznych istotny jest
+związek, jaki zachodzi między budową układu a jego ruchliwością. W celu wyprowa-
+dzenia tego związku rozważmy dowolny łańcuch kinematyczny (rys. 19) zbudowany
+z n członów. Jeden z członów układu spełnia rolę podstawy, a zatem liczba rucho-
+mych (względem podstawy) członów wynosi  n – 1.
+
+Rys. 19. Rysunek pomocniczy do wyprowadzenia wzorów strukturalnych: a) n członów przygotowa-
+
+nych do połączenia w łańcuch, b) łańcuch złożony z n członów
+
+[STRONA 21]
+Wszystkie człony ruchome przed wejściem w pary kinematyczne (rys. 19a) dyspo-
+nowały łącznie
+
+x  =  6 (n – 1)
+
+stopniami swobody. Wskutek połączenia tycz członów ze sobą i z podstawą (rys. 19b)
+liczba ich stopni swobody została pomniejszona. Jeżeli w rozpatrywanym łańcuchu
+przez pi oznaczyć liczbę par i-tej klasy, przy czym w każdej parze jeden człon odbiera
+drugiemu (6 – i) stopni swobody, to łącznie wszystkie ruchome człony tracą
+
+y  =
+(
+)
+6
+
+1
+
+5
+−
+∑
+i pi
+
+stopni swobody.
+
+W tej sytuacji ruchliwość W, rozumiana jako liczbą pozostałych stopni swobody
+ruchomych członów układu, wyrazi się wzorem
+
+W  =  x – y,
+
+czyli
+
+W  =  6 (n – 1) –
+(
+)
+6
+
+1
+
+5
+−
+∑
+i pi .
+(5)
+
+Odpowiednio dla łańcuchów płaskich
+
+W  =  3 (n – 1) –
+(
+)
+3
+
+1
+
+2
+−
+∑
+i pi .
+(6)
+
+Po rozpisaniu wzorów (5) i (6) otrzymamy dla łańcuchów przestrzennych
+
+W  =  6 (n –1) – 5p1 – 4p2 – 3p3 – 2p4 – 1p5 ...,
+(7)
+
+dla łańcuchów płaskich
+
+W  =  3 (n –1) – 2p1 – 1p2 .
+(8)
+
+Na przykład dla mechanizmu krzywkowego z rys. 20 otrzymamy
+
+W  =  3 (5 – 1) – 2 · 5 – 1· 1 = 1.
+
+Oznacza to, że przy jednym członie czynnym (krzywka 2) układ jest jednobieżny.
+Tym razem wynik był oczywisty również intuicyjnie. Trudniej byłoby już jednak do-
+konać tego w przypadku nawet tak prostego układu przestrzennego, jak przedstawio-
+ny na rys. 21. Stosując środki formalne ustalimy:  n = 4,  p1 = 2,  p2 = 1,  p3 = 1,  p5 = 1
+i po podstawieniu do wzoru (7) otrzymamy
+
+W  =  6 (4 – 1) – 5· 2 – 4 · 1 – 3· 1 – 2 · 0 – 1· 1  =  0.
+
+Wynik  W = 0  oznacza tu, że układ jest sztywny. Mimo ruchliwych połączeń nie
+występują w tym układzie ruchy względne członów.
+
+[STRONA 22]
+Rys. 20. Schematy mechanizmu jarzmowo-krzywkowego: a) kinematyczny, b) strukturalny
+
+Rys. 21. Przykłady przestrzennego złożonego
+
+łańcucha kinematycznego
+
+1.6. Ruchliwość lokalna
+
+Przeanalizujmy mechanizm przedstawiony na rysunku 22. Nietrudno sie zgodzić z
+tym, że przy zadanej prędkości kątowej w2 krzywki (2) popychacz (4) wykonuje ruch
+ściśle określony. Można by z tego wysunąć wniosek, że układ jest jednobieżny, a
+zatem charakteryzujący się ruchliwością  W = 1 (przy jednym członie czynnym). Tym-
+czasem zastosowawszy wzór (8) otrzymamy
+
+W  =  3 (4 – 1) – 2· 3 – 1· 1  =  2.
+
+Pozorną niezgodność wyników tłumaczy się tym, że rachunek formalny, poza wspo-
+mnianą już ruchliwoiścią W = 1 popychacza (4), wykazał bezbłędnie również jeden
+stopień swobody krążka (3). Krążek ten może się obracać wokół własnej osi, nie
+zakłócając zresztą w żadnym stopniu istotnego tu ruchu popychacza (4). Wiąże się to
+tym razem z kształtem członu (3) i jego centrycznym ułożyskowaniem (por. przypa-
+dek ogólny na rys. 22b). Tego typu lokalne stopnie swobody członu lub pewnej grupy
+członów, nie zmieniające ruchliwości pozostałej części łańcucha, nazywa się ruchli-
+wością lokalną. Istotę tego zjawiska można prześledzić również na przykładzie ukła-
+du przestrzennego (rys. 23). Łącznik (3), pośredniczący tu w jednoznacznym przeka-
+
+[STRONA 23]
+zywaniu ruchu z członu czynnego (2) na człon bierny (4), może, jak widać z rysunku,
+obracać się wokół własnej osi przechodzącej przez środki obu przegubów kulistych. I
+znów ruch ten, nieistotny ze względu na realizowany ruch członu biernego, zostanie
+w rachunku odnotowany. Mamy tu bowiem:
+
+W   = 6 (4 – 1) – 5· 2 – 3· 2  =  2.
+
+Z dokonanych rozważań wynika, że na użytek praktyczny należy omówione wzory
+określające ruch uzupełnić do postaci
+
+W  =  Ww + WL,
+(9)
+
+w której: W – ruchliwość liczona według zależności (7) i (8),
+
+Ww – ruchliwość wykorzystywana,
+WL – ruchliwość lokalna członu lub grupy członów.
+Właściwa interpretacja wyników otrzymanych ze wzoru określającego ruchliwość
+wymaga znajomości WL. Niestety, dotychczas nie można polecić dostatecznie ogólnej
+i prostej metody określania ruchliwości lokalnej.
+
+Rys. 22. Ilustracja pojęcia ruchliwości lokalnej: a) mechanizm o ruchliwości W = 2 (ruchliwość
+
+lokalna członu 3), b) mechanizm o ruchliwości W = 2 (brak ruchliwośći lokalnej)
+
+Rys. 23. Przykład mechanizmu przestrzennego z ruchliwościa lokalną
+
+[STRONA 24]
+1.7. Ruchliwość zupełna i niezupełna
+
+Rozpatrując ruchliwość układów należy pamiętać, że uzyskanego za pomocą wzo-
+rów strukturalnych wyniku nie można interpretować jednoznacznie. W pewnych przy-
+padkach wynik określa liczbę stopni swobody wszystkich członów względem podsta-
+wy. Takie zjawisko występuje w prostych układach charakteryzujących się ruchliwością
+W = 1,  np. w układzie przedstawionym na rys. 14a. Każdy z członów (2, 3 i 4) ma
+względem podstawy jeden stopień swobody. Innym razem ruchliwość W określa licz-
+bę stopni swobody członu najbardziej „ruchliwego”. Z takim przypadkiem spotykamy
+się w układzie przedstawionym na rys. 24. Ruchliwość  W = 3  odpowiada tu trzem
+stopniom swobody  (f = 3) członu (4) względem podstawy. Z pozostałych członów,
+(3) i (5) mają po dwa  (f = 2), (2) i (6) zaś po jednym stopniu swobody  (f = 1)
+względem podstawy.
+
+Kolejny przypadek zilustrowano na rys. 25. Obliczona według wzoru (8) ruchlio-
+wość daje  W = 0.  Nietrudno zauważyć, że na ten wynik złożyły się: ruchliwość
+W24 = 1  (lewej strony) i  W59 = –1  (prawej strony układu). W tym przypadku wynik
+W = 0  nie odpowiada sytuacji ruchowej żadnego członu.
+
+Jest jeszcze inny aspekt pojęcia ruchliwość [7]. Na rysunku 26 przedstawiono dwa
+układy zbudowanej z tej samej liczby takich samych członów i par. Oczywiście, rów-
+nież ruchliwość obydwu układów, obliczona za pomocą wzoru (8), jest identyczna i
+wynosi  W = 1. Jak nietrudno zauważyć, w układzie z rys. 26a człony 1, 4, 5, 6 i 7
+tworzą sztywną figurę, ruchliwość  W = 1 zaś dotyczy tylko członów (2) i (3), nato-
+miast w układzie z rys. 26b możliwością ruchu dysponują jednocześnie wszystkie
+człony względem podstawy.
+
+Przytoczone przykłady sugerują potrzebę wprowadzenia nowych określeń umożli-
+wiających bliższy opis omawianych tu cech układów ruchomych. Gdy ruchliwość
+W = 1, tzn. wszystkie człony układu wykonują ruchy względem siebie, wówczas mówi-
+my o tzw. ruchliwości zupełnej, gdy zaś dodatkowo wszysktie ruchome człony dys-
+ponują względem podstawy taką samą liczbą stopni swobody  f,  mówimy o ruchli-
+
+Rys. 24. Schemat układu kinematycznego
+
+z podanymi stopniami
+swobody poszczególnych członów
+
+Rys. 25. Przykład układu kinematycznego o
+
+ruchliwości niezupełnej
+
+[STRONA 25]
+wości jednorodnej. Stosownie do tego, ruchliwość układu z rys. 24 określilibyśmy
+jako zupełną, lecz niejednorodną, ruchliwość układu z rys. 25 jako niezupełną, ukła-
+dowi z rys. 26b zaś przypisywalibyśmy ruchliwość zupełną i jednorodną.
+
+1.8. Więzy bierne
+
+W układzie przedstawionym na rysunku 27a zachodzą następujące związki:  AB =
+CD = EF  oraz  AC = BD i CE = DF.  Przy takim wykonaniu układu może być
+wykorzystany do jednoznacznego przekazywania ruchu obrotowego (w określonych
+granicach) z członu  AB  na  EF.  Sugerowałoby to, że przy jednym członie czynnym
+należy się spodziewać ruchliwośći układu  W = 1. Taką ruchliwość można stwierdzić
+w praktyce, np. na wykonanym modelu. Jednocześnie, po zastosowaniu wzoru (8)
+otrzymamy
+
+W  =  3 (5 – 1) – 2· 6 = 0.
+
+Wynik obliczeń wskazuje na to, że mamy do czynienia z układem sztywnym. Tak
+też jest w istocie w przypadku ogólnym (rys. 27b). Fizyczną ruchliwość  W = 1  moż-
+na przypisać omawianemu układowi tylko wtedy, gdy będą spełnione podane równo-
+ści. Wtedy bowiem pewne więzy, jako powtórzenia już istniejących, nie dają o sobie
+znać. Takie dodatkowe i zbędne kinematycznie ograniczenia będziemy nazywać wię-
+zami biernymi. Liczbę więzów biernych  Rb  w łańcuchu można określić, jeżeli są
+znane ruchliwość rzeczywista  Wrz  (realizowana) oraz ruchliwość teoretyczna W (obli-
+czona ze wzoru (6):
+
+Rb  =  Wrz – W.
+(10)
+
+W przykładowym układzie (rys. 27a)  Wrz = 1, W = 0,  czyli  Rb = 1.  Do układów
+kinematycznych z liczbą więzów biernych  Rb ą 0  stosuje się, nie bez racji, określenie
+nieracjonalne. Określenie to wydaje się trafne, zwłaszcza jeżeli uzmysłowić sobie, jak
+
+Rys. 26.  Przykłady łańcuchów kinematycznych o W = 1: a) ruchliwość niezupełna,
+
+b) ruchliwość zupełna i jednorodna
+
+[STRONA 26]
+Rys. 27. Ilustracja pojęcia więzów biernych
+
+niełatwo w praktyce spełnić wiążące się z więzami biernymi wymagania dokładno-
+ściowe.
+
+Ponieważ uzyskanie absolutnej dokładności jest zwykle niemożliwe, istnienie wię-
+zów biernych oznacza jednocześnie:
+
+– trudności montażowe,
+– pojawienie się dodatkowych naprężeń wewnętrznych w członach układu,
+– przyspieszone zużycie elementów węzłów kinematycznych,
+– inne ujemne skutki.
+Z tego też względu rozwiązań takich ogólnie należy unikać. W omawianym przy-
+padku można tego dokonać, np. przez rezygnację z członu dodatkowego  DC  (rys.
+27c) lub zastąpienie jednego członu  BDF  dwoma członami  BD  i  DF  (rys. 27d).
+Z układami zawierającymi więzy bierne można się spotkać w praktyce niestety
+bardzo często, przy czym są one częściej wynikiem nieświadomości projektującego
+niż z przemyślanej decyzji. Przykładem takiego układu z więzami biernymi z przeko-
+nującym uzasadnienniem może być przekładnia obiegowa (rys. 28). Do jednoznacz-
+nego przeniesienia ruchu, np. z koła (1) na jarzmo  J  (rys. 28a) wystarczy jedno koło
+satelitarne (2), instaluje się jednak zwykle większą liczbę satelitów (rys. 28b) w celu
+uzyskania rozłożenia nacisków międzyzębnych.
+
+Niezamierzone zapewne, bo niczym nie usprawiedliwione, wydaje się rozwiązanie
+pewnego klinowego układu zaciskowego (rys. 29a). Na podstawie wzoru struktural-
+nego (7) dla układów przestrzennych otrzymamy
+
+W  =  6 (3 – 1) – 5· 2 – 3· 1  =  –1.
+
+[STRONA 27]
+Układ jest przesztywniony. Potrzebne przeniesienie ruchu członu (2) na ruch czło-
+nu (3) można uzyskać i przy tym rozwiązaniu, lecz wymaga to zachowania pewnych
+warunków dokładności. Bez tego typu ograniczeń będzie działać niezawodnie rozwią-
+zanie przedstawione na rys. 29b, w którym, w wyniku podwyższenia klasy par 1–2 i
+1–3, człony (2) i (3) będą oddziaływać na siebie całymi płaszczyznami klinowymi
+niezależnie od wartości kątów ich ścięcia.
+
+W ogólnym przypadku w łańcuchach kinematycznych mogą występować zarówno
+więzy bierne, jak i ruchliwość lokalna. Wtedy ruchliwość rzeczywistą określonego
+członu lub grupy członów biernych można wyznaczyć z następującej zależności
+
+Wrz  =  W –  WL – Rb.
+(11)
+
+Rys. 28. Przykłady przekładni obiegowej: a) bez więzów biernych, b) z więzami biernymi
+
+Rys. 29. Mechanizm klinowy: a) z więzami biernymi, b) bez więzów biernych
+
+[STRONA 28]
+Omówione zagadnienia ruchliwości, ruchliwości lokalnej, zupełnej, jednorodnej
+oraz więzów biernych umożliwiają, za pomocą wzorów strukturalnych (5)–(11), okreś-
+lenie rzeczywistej sytuacji ruchowej w łańcuchu kinematycznym. Tym samym wzory
+te umożliwiają analizę i kontrolę poprawności intuicyjnych założeń dokonanych pod-
+czas projektowania układów kinematycznych.
+
+Wyprowadzone związki (5)–(11) wraz z (1)–(4) mogą być również stosowane sku-
+tecznie w procesie wyczerpywania możliwych form strukturalnych układów spełnia-
+jących z góry założone wymagania. Postępowanie takie, leżące u podstaw tzw. synte-
+zy strukturalnej, nie będzie przedmiotem dalszych rozważań.

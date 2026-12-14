@@ -1,0 +1,1076 @@
+[STRONA 232]
+15. Dynamika mechanizmów z członami podatnymi
+
+Niektóre problemy inżynierskie można rozwiązać traktując poszczególne podzes-
+poły maszyn jako układy kinematyczne złożone z członów sztywnych. W wielu jed-
+nak przypadkach założenie o nieodkształcalności członów jest zbyt dużym uproszcze-
+niem. Podatność członów w rzeczywistości wpływa, i to często w sposób istotny, na
+parametry ruchu układu. Wpływa na kinematykę i dynamikę układu, ale również zmie-
+nia jego strukturę. Trzeba powiedzieć już na początku, że uwzględnienie podatności
+członów w ruchomych układach kinematycznych jest zwykle problemem trudnym
+i złożonym. Wymaga tworzenia specjalnych modeli dynamicznych i rozwiązywania
+ich na gruncie teorii drgań. Nie wchodząc w tę szeroką i oddzielną dziedzinę wiedzy,
+pragniemy tu jedynie zasygnalizować niektóre problemy cząstkowe, by zachęcić Czy-
+telnika również do innej literatury przedmiotu [4], [9], [12].
+
+Podczas rozpatrywania wieloczłonowych mechanizmów z uwzględnieniem podat-
+ności, zapisywanie równań ruchu, a zwłaszcza ich rozwiązywanie, ogromnie się kom-
+plikuje. Wynika to z tego, że każdy podatny człon wnosi do układu dodatkow stopnie
+swobody. Daltego też do ro rozwiązywania problemów dynamiki z uwzględnieniem
+podatności często stosuje się metody przybliżone, wykorzystujące tzw. sztywności
+uogólnione, określane np. współczynnikiem sztywności zredukowanej (zastępczej)
+lub współczynnikiem podatności zredukowanej (zastępczej).
+
+Na początek przypomnijmy tu, znane z wytrzymałości materiałów, pojęcie sztyw-
+ności i podatności członu. Rozważmy w tym celu człon podatny (1) obciążony siłą
+osiową P (rys. 221a). Jeżeli pod działaniem siły  P  człon ulegnie odkształceniu o
+wartość  Δl,  to stosunek siły  P  do odkształcenia  Δl  będziemy nazywać sztywnością
+wzdłużną  kl
+
+k
+P
+
+l
+l =
+⎡
+⎣⎢
+
+⎤
+⎦⎥
+∆
+
+N
+m .
+(196)
+
+Jeżeli pod działaniem momentu  M  (rys. 221b) przekrój  X  członu (1) dokona
+obrotu o kąt  Δφ,  to stosunek momentu  M  do odkształcenia  Δφ  będziemy nazywać
+sztywnością poprzeczną  ks
+
+k
+M
+s =
+⋅
+⎡
+⎣⎢
+
+⎤
+⎦⎥
+∆ϕ
+
+N m
+
+rad
+.
+(197)
+
+[STRONA 233]
+Do określania rozpatrywanych właściwości członów podatnych stosuje się rów-
+nież pojęcie podatności, oznaczane symbolami  cl  i  cs.   Jak wiadomo [4], sztywność
+k  jest odwrotnością podatności  c
+
+k
+c
+= 1.
+(198)
+
+Odnosi się to również do wspomnianej sztywności zredukowanej (lub zastępczej)
+kr  i podatności zredukowanej  cr,  czyli
+
+k
+c
+r
+
+r
+= 1 .
+(199)
+
+Przy określaniu sztywności lub podatności zredukowanej rozróżniamy dwa typo-
+we przypadki połączeń członów podatnych, tzn. szeregowych (rys. 222a) i równoleg-
+ły (rys. 222b). Ilościowo współczynnik  kr  lub  cr  określa się na podstawie zasady
+równości energii potencjalnej (przy równoległym połączeniu) oraz równości siły wy-
+muszającej odkształcenie (przy szeregowym). Otrzymuje się odpowienio dla poła-
+czeń:
+
+– równoległych
+
+k
+k
+r
+i
+= ∑
+(200)
+
+– szeregowych
+
+1
+1
+k
+k
+r
+i
+= ∑
+.
+(201)
+
+Rys. 221. Interpretacja pojęcia sztywności: a) sztywność wzdłużna, b) sztywność skrętna
+
+[STRONA 234]
+Należy podkreślić, że wzory (200) i (201) zostały wyprowadzone z pominięciem
+masy rozpatrywanych członów podatnych oraz założenia, że człony te są ze sobą
+sprzężone bezpośrednio (realizują ten sam ruch). Operowanie sztywnością zreduko-
+waną umożliwia zastąpienie złożonych układów kinematycznych prostymi modelami
+i ułatwia w ten sposób rozwiązanie problemu.
+
+15.1. Dynamika mechanizmów obrotowych
+
+Dany jest układ (rys. 223a) złożony z dwustopniowej przekładni zębatej łączącej
+silnik  S  z organem wykonawczym  W  w postaci wirnika wentlatora o stałym mo-
+mencie bezwładności  Jw = const.  Wirnik silnika  S  ma moment bezwładności
+
+Rys. 222. Sztywność zredukowana: a) połączenie szeregowe, b) połączenie równoległe
+
+Rys. 223. Wyznaczanie odkształceń układu przeniesienia napędu: a) schemat układu,
+
+b) model dynamiczny ze zredukowaną sztywnością kr
+
+[STRONA 235]
+Js = const i daje moment sił  Ms  równoważący moment sił biernych  Mw  obciążający
+wirnik wentylatora  W. Wirnik silnika i wentylatora połączone są ze sobą za pośre-
+dnictwem szeregu elementów podatnych. Dla uproszczenia potraktujemy tarcze kół
+zębatych jako elementy sztywne i uwzględnijmy tylko podatność wałków (1), (2) i
+(3), określoną współczynnikami  c1,  c2  i  c3.  W wyniku odnotowanych trzech podat-
+ności układ ma cztery stopnie swobody, co ogromnie utrudnia zapis jego ruchu.
+
+Dla uproszczenia problemu zastąpimy układ rzeczywisty (rys. 223a) modelem dy-
+namicznym (rys. 223b), złożonym z dwóch mas połączonych jednym członem. W
+modelu tym masa mS o momencie bezwładności  Js  reprezentuje masę wirnika silni-
+ka, masa mr reprezentuje masę wirnika wentylatora oraz masy kół zębatych (1), (2'),
+(2'') i (3). Taka zredukowana masa scharakteryzowana jest zredukowanym momentem
+bezwładności  Jr.  Łączący te dwie masy umowny człon (rys. 223b) odznacza się
+podatnością zredukowaną  er  lub sztywnością  kr.  Aby określić wartość tego współ-
+czynnika zauważymy, że odkształcenie  Δφ1,  Δφ2  i  Δφ3  wałków (1), (2) i (3) w
+wyniku obciążenia układu momentem czynnym  Ms  można wyrazić wzorami
+
+Δφ1  =  c1 Ms
+
+Δφ2  =  c2 Ms· i12,
+(202)
+
+Δφ3  =  c3 Ms· i13,
+
+w których: i12  =  Ms/M2 – przełożenie pomiędzy wałkiem (1) i (2),
+
+i13  =  Ms/M3 – przełożenie pomiędzy wałkiem (1) i (3).
+Obrót wirnika S w wyniku odkształcenia wałka (2) oraz wałka (3) można wyrazić
+
+Δφ1(2)  =  Δφ2·i12,
+
+Δφ1(3)  =  Δφ3·i13.
+
+(203)
+
+Przy takich oznaczeniach, łączne odkształcenie układu mierzone kątem Δφ obrotu
+wirnika S względem W, w wyniku obciążenia momentem Ms, można wyrazić wzorem
+
+Δφ  =  Δφ1 + Δφ1(2) + Δφ1(3)
+lub po podstawieniu (203) i (202)
+
+Δφ  =  Ms (c1 + c2· i12
+
+2 + c3· i13
+2).
+(204)
+
+Z drugiej strony, z założenia
+
+Δφ  =  cr· Ms,
+(205)
+
+czyli po uwzględnieniu (204) i (205), otrzymamy
+
+cr  =  c1 + c2· i12
+
+2 + c3· i13
+2
+
+lub
+
+k
+c
+r
+
+r
+= 1 .
+
+[STRONA 236]
+Mamy więc dwumasowy model dynamiczny rozpatrywanego układu możliwy do
+przyjęcia jednak tylko wtedy, gdy momenty bezwładności elementów (1), (2) i (3)
+zredukowane do wirnika  W  są odpowiednio małe w porównaniu z  Js   i  Jw.  W
+przeciwnym razie należy przejść na model bardziej rozbudowany. Pozostając przy
+naszym modelu, należy go poddać bliższej analizie. Należy napisać układ dwóch rów-
+nań różniczkowych ruchu, np. w postaci
+
+J
+M
+k
+s
+s
+s
+r
+s
+w
+⋅
+=
+−
+⋅
+−
+&&
+,
+ϕ
+ϕ
+ϕ
+
+ J
+M
+k
+w
+w
+w
+r
+s
+w
+⋅
+=
+−
+⋅
+−
+&&
+ϕ
+ϕ
+ϕ
+
+i przeprowadzić ich szczegółowe badania. Nie podejmując tu tych na ogół uciążli-
+wych zabiegów, powiemy tylko, że rozpatrywany model ma dwa stopnie swobody,
+można się więc spodziewać ruchu złożonego z pewnej stałej prędkości ω i dodatko-
+wego ruchu z prędkością zmienną cyklicznie (drgania).
+
+15.2. Dynamika płaskich mechanizmów dźwigniowych
+
+Rozpatrzmy dla przykładu czworobok przegubowy   ABCD   (rys. 224a). W me-
+chanizmie tym moment napędowy (czynny) przyłożony jest do wału (2), na którym
+jest osadzona korba  AB,  moment bierny zaś obciąża wał (4) zakończony ramieniem
+
+Rys. 224. Określanie odkształceń w czworoboku przegubowym: a) schemat układu, b) dwumasowy
+
+model dynamiczny układu ze zredukowaną sztywnością kr2
+
+[STRONA 237]
+DC. W wyniku obciążenia układu ulegnie odkształceniu człon AB i jego wał (2) na
+długości  l2  oraz ramię  DC  i jego wał (4) na długości  l4.  Załóżmy, że odkształcenia
+te będziemy określać odpowiednio jednym współczynnikiem skrętnej podatności  c2
+i jednym współczynnikiem skrętnej podatności  c4. O członie pośredniczącym (łączni-
+ku) (3) założymy, że jest on tylko rozciągany siłą osiową  P23  =  P43  =  M2/h2
+i pomijamy jego masę. Odkształcenie członu (3) w tych warunkach określimy współ-
+czynnikiem wydłużenia  c3.  Zakładamy, że wartości współczynników  ci  są znane z
+bezpośrednich pomiarów lub obliczone analitycznie według wzorów
+
+c
+l
+G
+J
+c
+l
+G
+J
+2
+2
+
+2
+2
+4
+4
+
+4
+4
+=
+⋅
+=
+⋅
+,
+,
+(206)
+
+w których: li – długość części skręcanej wałka i-tego,
+
+Gi – moduł sprężystości poprzecznej,
+Ji – biegunowy moment bezwładności przekroju wałka i-tego
+oraz
+
+c
+l
+E
+X
+3
+3
+
+3
+3
+=
+⋅
+,
+(207)
+
+gdzie: l3
+– długość łącznika,
+E3 – moduł sprężystości podłużnej,
+X3 – przekrój poprzeczny łącznika.
+Znając wartość współczynników ci oraz obciążeń zewnętrznych, można określić
+deformacje rozpatrywanych członów
+
+Δφ2  =  M2· c2,
+(208)
+Δφ4  =  M4· c4,
+
+Δl3  =  P23· c3,
+(209)
+
+Przeanalizujmy z kolei łączny wpływ deformacji poszczególnych członów na de-
+formację całego układu. W szczególności, jeżeli przez  X2  i  X4  oznaczyć przekroje
+wałów (2) i (4), w których przyłożone są momenty  M2  i  M4,  to przedmiotem
+zainteresowania będzie kąt obrotu Δφ, rozumiany jako miara obrotu przekroju  X2
+względem przekroju  X4.  Nie trzeba wykazywać, że
+
+Δφ = Δφ2 + Δl3· j23 + Δφ4· i24,
+(210)
+
+gdzie
+j23 – współczynnik wpływu zmiany długości łącznika na obrót ramienia  AB
+
+ przy unieruchomionym ramieniu DC,
+czyli
+
+j
+l
+23
+2
+
+3
+= ∆
+
+∆
+
+ϕ ' ,
+(211)
+
+[STRONA 238]
+i24 – przełożenie określone stosunkiem obrotu ramion  DC  i  AB,
+czyli
+
+i24
+
+2
+
+4
+= ∆
+
+∆
+
+ϕ
+ϕ .
+(212)
+
+Po podstawieniu do (210) zależności (208) i (209) otrzymamy
+
+Δφ  =  M2· c2 + P23· c3· j23 + M4· c4· i24
+(213)
+
+Zauważmy z kolei, że
+
+P23  =  M2· j23 ,
+(214)
+
+M4  =  M2· i24
+(215)
+
+i podstawmy te związki do (213), Otrzymamy
+
+Δφ  =  M2(c2 + c3· j23
+
+2 + c4· i24
+2),
+(216)
+
+Z drugiej strony można zapisać
+
+Δφ  =  M2· cr2,
+(217)
+
+gdzie: cr2 – zredukowana do członu (2) podatność całego układu.
+
+Wartość tego współczynnika można określić z porównania (216) i (217). Otrzymamy
+
+cr2  =  c2 + c3· j23
+
+2 + c4· i24
+2
+(218)
+
+Zajmiemy sie teraz wyznaczaniem współczynników cr2 i  i24. Jak wynika z defini-
+cji (211), (212), są to określone przełożenia
+
+i
+v
+l
+v
+l
+
+B
+CD
+
+C
+AB
+24
+2
+
+4
+
+2
+
+4
+=
+=
+=
+⋅
+⋅
+∆
+∆
+
+ϕ
+ϕ
+
+ω
+ω
+,
+(219)
+
+j
+l
+v
+
+v
+v l
+
+B
+
+AB
+23
+2
+
+3
+
+2
+
+3
+3
+=
+=
+=
+⋅
+∆
+
+∆
+
+ϕ
+ω '
+
+'
+
+'
+'
+,
+(220)
+
+gdzie v3' – prędkość zmiany długości łącznika BC podczas jego odkształcenia wywo-
+
+łująca prędkość vB' punktu  B.
+Jak z tego widać, przełożenie  i24 i j23  można wyznaczyć posługując się np. odpo-
+wiednimi, w dowolnej podziałce wykreślonymi, planami prędkości (rys. 225). I tak
+
+i
+pb l
+pc l
+
+CD
+
+AB
+24
+2
+
+4
+=
+=
+⋅
+⋅
+ω
+ω
+(221)
+
+lub wykorzystując twierdzenie sinusów dla trójkąta pbc (rys. 225b)
+
+i
+l
+l
+
+CD
+
+AB
+24
+4
+3
+
+2
+3
+=
+−
+−
+sin(
+)
+sin(
+) .
+ϕ
+ϕ
+ϕ
+ϕ
+(222)
+
+[STRONA 239]
+W celu określenia przełożenia j23 przeanalizujemy mechanizm zastępczy (rys. 225c)
+i jego plan prędkości (rys. 225d). Jeżeli z założenia  j23 = ω2/v3' ,  to z  Δpb2b3  otrzymamy
+
+j
+pb
+b b
+lAB
+23
+2
+
+2 3
+=
+⋅
+(223)
+
+lub korzystając z twierdzenia sinusów dla prostokątnego trójkąta  pb2b3  (rys. 225d)
+
+j
+lAB
+23
+2
+3
+
+1
+=
+−
+sin(
+) .
+ϕ
+ϕ
+(224)
+
+Ostatecznie, po uwzględnieniu wzorów (218), (222) i (224), otrzymamy
+
+c
+c
+c
+l
+
+c l
+
+l
+r
+
+AB
+
+CD
+
+AB
+2
+2
+3
+2
+2
+2
+3
+
+4
+2
+2
+4
+3
+2
+2
+2
+3
+=
++
+
+−
+
++
+−
+−
+sin (
+)
+
+sin (
+)
+sin (
+)
+ϕ
+ϕ
+
+ϕ
+ϕ
+ϕ
+ϕ
+(225)
+
+lub
+
+k
+c
+r
+
+r
+2
+2
+
+1
+=
+.
+(226)
+
+Rys. 225. Rysunek pomocniczy do wyznaczania przełożeń: a) c) schematy mechanizmów,
+
+b) d) plany prędkości
+
+[STRONA 240]
+Na podstawie otrzymanych wyników można ostatecznie zbudować model dyna-
+miczny rozpatrywanego układu. Będzie to znów model dwumasowy (rys. 224b), róż-
+ny od omawianego już modelu na rys. 223b tylko tym, że sztywność kr2 nie jest stała,
+lecz zależy od położenia mechanizmu kr2 = f(φ2). Oczywiście, należy o tym pamiętać
+podczas analizowania różniczkowych równań ruchu, które dla tego przypadku przyję-
+łyby postać
+
+J
+M
+k
+s
+s
+s
+r
+s
+&&
+(
+),
+ϕ
+ϕ
+ϕ
+=
+−
+−
+2
+2
+
+J
+M
+k
+r
+r
+r
+s
+2
+2
+2
+2
+2
+&&
+(
+),
+ϕ
+ϕ
+ϕ
+=
+−
+−
+
+gdzie: φs – kąt obrotu silnika,
+
+Ms – moment na wale silnika (Ms = M2),
+Js
+– zredukowany moment bezwładności ruchomych części silnika,
+φ2 – kąt obrotu przekroju X2 członu (2),
+Mr2– zredukowany do członu (2) moment M4 (Mr2 = M4· i24),
+Jr2 – zredukowany do członu (2) moment bezwładności czworoboku (członów
+
+ (2), (3) i (4)),
+kr2 – zredukowana do członu (2) sztywność czworoboku (226).
+Ze względu na to, że  kr2 = f(φ2), ostatni układ równań można rozwiązać tylko
+metodami numerycznymi.
+
+15.3. Dynamika mechanizmu krzywkowego
+z podatnym popychaczem
+
+Na rysunku 226a przedstawiono mechanizm zamiany ruchu obrotwego krzywki
+(2) na ruch postępowo-zwrotny popychacza (3). Na popychacz działa siła zewnętrzna
+P43 ze strony uruchamianego przezeń członu (4), siła Fs sprężyny zamykającej oraz
+siły tarcia T13. Z założenia uwzględniamy tylko podatność poychacza (zakładamy, że
+sztywność pozostałych członów i ich połączeń jest niewspółmiernie większa). Przy
+tych założeniach, w celu przeanalizowania ruchu popychacza, przejdziemy na model
+dynamiczny (rys. 226b), w którym przez k3 oznaczono sztywność popychacza, przez
+mr – zredukowaną do końca masę popychacza oraz pozostałych mas związanych
+z członem (4), Przez F – oznaczono tu wypadkową obciążeń zewnętrznych popycha-
+cza
+
+F
+P
+T
+Fs
+=
++
++
+43
+13
+,
+(227)
+
+natomiast przez  s  i  y  oznaczono przemieszczenie końca  B  popychacza wymuszane
+przez krzywkę oraz masy zredukowanej  mr  na końcu popychacza.
+
+Dla takiego modelu jednomasowego można zapisać równanie ruchu w postaci
+
+m y
+F
+k
+s
+y
+r &&
+(
+),
+= −
++
+−
+3
+(228)
+
+[STRONA 241]
+gdzie k3 – znana sztywność popychacza (określona doświadczalnie lub oceniona teo-
+
+retycznie).
+Moduł siły F obliczymy ze wzoru
+
+F  =  P  +  ks· y,
+(229)
+
+P
+P
+T
+=
++
+43
+13,
+(229a)
+
+w którym ks – znana sztywność sprężyny zamykającej.
+
+Po uwzględnieniu (228) i (229) otrzymamy po przekształceniach
+
+&&
+.
+y
+k
+k
+m
+y
+F
+k
+s
+m
+
+s
+
+r
+
+b
+
+r
++
++
+= −
++
+⋅
+3
+3
+(230)
+
+Równanie (230) umożliwia ocenę ruchu końca popychacza przy znanym ruchu
+wymuszenia punktu B. Do oceny różnicy ruchów obu końców stosuje się często tzw.
+współczynnik dynamiczny ψ, określony umownie stosunkiem maksymalnych war-
+tości przyspieszeń masy  mr  z uwzględnieniem podatności popychacza (ÿmax) i bez
+uwzględnienia podatności  (s̈max)
+
+ψ = &&
+
+&&
+.
+max
+
+max
+
+y
+s
+(231)
+
+Rys. 226. Analiza dynamiczna mechanizmu krzywkowego z uwzględnieniem podatności popychacza:
+
+a) schemat mechanizmu, b) jednomasowy model dynamiczny popychacza
+
+[STRONA 242]
+Dla przykładu przeanalizujemy bliżej przypadek krzywki o charakterystyce sinu-
+soidalnej z popychaczem obciążonym tylko siłą bezwładności. Zakładamy więc, że
+droga i przyspieszenie punktu  B  podczas podnoszenia popychacza wyraża się wzora-
+mi
+
+s
+h
+t
+=
+−
+2 1(
+cos
+'),
+π
+(232)
+
+&&
+cos
+',
+s
+h
+T
+
+t
+= π
+π
+
+2
+
+2
+2
+(233)
+
+oraz przyjmujemy:  P = 0,  ks = 0. Przy takich założeniach otrzymamy w wyniku
+przekształcenia równania (230) odpowiednie zależności
+
+y
+h
+n
+t
+n t
+n
+=
+−
+−
+
+−
+
+⎛
+
+⎝
+⎜
+⎞
+
+⎠
+⎟
+2 1
+1
+
+2
+
+2
+cos
+' cos
+' ,
+π
+π
+
+(234)
+
+&&
+(cos
+' cos
+')
+,
+y
+n
+n
+
+t
+n t
+h
+T
+=
+
+−
+
+−
+
+2
+
+2
+
+2
+
+2
+1 2
+π
+π
+π
+(235)
+
+W równaniach (232)–(235) oznaczają:
+h – skok popychacza (maksymalna droga),
+t' = t/T  (T – czas podnoszenia popychacza na wysokość h),
+n – liczba drgań masy popychacza podczas podnoszenia (n = 2T/T*, T* – okres
+drgań własnych).
+
+Przebiegi s̈(t) oraz ÿ(t), gdy n = 2, 5 i 10 przedstawiono na rys. 227. Wartości
+współczynników dynamicznych według wzoru (231) wynoszą odpowiednio
+
+ψ = 2,67,   2,07,   2,002.
+
+Można zauważyć, że gdy  n → ∞,  ψ → ψx = 2.  Podobnie rzecz wygląda również
+przy innych przebiegach przyspieszeń s̈(t) z tzw. nieciągłością funkcji. Gdy funkcja ta
+charakteryzuje się dodatkowo skokową zmianą znaku (np. podczas prostokątnych prze-
+biegach przyspieszeń), wtedy  ψx = 3. Z kolei, przy ciągłych funkcjach przyspiesze,
+np. sinusoidalnych, dla  n → ∞,  ψx→ 1.
+
+Na zakończenie jeszcze raz podkreślmy, że badaliśmy model mechanizmu bardzo
+uproszczony, bo zbudowany przy wielu założeniach. Uzyskane w ten sposób wyniki
+różnią się więc jeszcze od wyników rzeczywistych, otrzymanych np. na drodze po-
+miarów. Różnice te w przypadkach nieadekwatnie przyjętych do modeli mogą być
+bardzo istotne. Aby je zminimalizować, należy sięgać po modele coraz bardziej roz-
+budowane. Należy przy tym podkreślić, że przyjmowanie modelu, ustalanie jego struk-
+tury, liczby stopni swobody, tłumienia i wymuszeń jest zagadnieniem niełatwym i
+wymaga od prowadzącego badania zarówno wiedzy, jak i doświadczenia.
+
+[STRONA 243]
+15.4. Wyważanie dynamiczne członów obrotowych podatnych
+
+Wyważanie wirników, które praktycznie zaliczamy do sztywnych, wykonywać moż-
+na przy dowolnej prędkości kątowej. Ich wyważanie uzyskuje się dodając (lub odej-
+mując) dwie masy korekcyjne w dwóch różnych płaszczyznach. Inne wymagania mają
+człony obrotowe, które ze względu na ich proporcje wymiarowe traktować trzeba
+jako elementy podatne (wały napędowe, długie wirniki turbin...). Dla określenia tych
+
+Rys. 227. Wyniki analizy dynamicznej mechanizmu krzywkowego z rys. 226
+
+[STRONA 244]
+Rys. 228. Wyważanie elementów podatnych: a) wirnik w spoczynku, b) wirnik w ruchu
+
+różnic przeanalizujmy pionowo ułożyskowany wał  AB  (rys. 228a) z osadzoną tarczą
+o środku ciężkości  S  przesuniętym, jak to zwykle bywa, o wartość  e.  Przy ruchu
+wału z prędkością kątową w siła bezwładności masy niewyważonej tarczy (masę wału
+na razie pominiemy) spowoduje odkształcenie wału (rys. 228b) określone strzałką
+ugięcia y. Siłę tę można wyrazić
+
+Pb  =  m (e + y) ω2.
+(236)
+
+Z drugiej strony
+
+y  =  Pb· c1,
+(237)
+
+gdzie c1 – współczynnik podatności określający ugięcie pod działaniem siły jednost-
+
+kowej,
+Na podstawie wzorów (236) i (237) otrzymamy po przekształceniach
+
+y
+e
+
+c m
+
+=
+⋅
+
+−
+
+ω
+
+ω
+
+2
+
+1
+
+2
+1
+.
+
+(238)
+
+Prędkość kątową wału, przy której y → ∞, nazywamy prędkością krytyczną ωk,
+a jej wartość otrzymamy przyrównując do zera mianownik wyrażenia (238)
+
+ω k
+c m
+=
+1
+
+1
+.
+(239)
+
+[STRONA 245]
+Na podstawie wzorów (238) i (239) przedstawmy jeszcze raz wzór określający
+strzałkę ugięcia y w postaci
+
+y
+e
+
+k
+=
+
+⎛
+⎝⎜
+⎞
+⎠⎟−
+ω
+
+ω
+
+2
+1
+
+.
+
+(240)
+
+Z wyrażenia (240) wynika, że gdy  ω < ωk,  wówczas  y > 0,  gdy zaś  ω > ωk,
+wówczas  y < 0.  Należy to rozumieć tak, że przy prędkościach ponadkrytycznych
+strzałka ugięcia y ma zwrot przeciwny do zwrotu siły wymuszającej (jest przesunięta
+w fazie o kąt π). W zakresie prędkości ponadkrytycznych, gdy ω → ∞, strzałka y
+maleje i zmierza do  a, (y → e). Siła bezwładności ma wtedy wartość
+
+Pb  =  m (e + y) ω2.
+
+Jak wynika z tych rozważań, wirniki podatne należy wyważać przy prędkościach
+ich pracy i masy korekcyjne umieszczać w odpowiednio dobranych płaszczyznach.
+Wprowadzenie mas korekcyjnych w niewłaściwych miejscach, określonych przy pręd-
+kościach wyważania różnych od prędkości roboczych, może (zamiast poprawić) po-
+gorszyć efekt wyważania.
+
+Wyważanie wirników podatnych jest zabiegiem trudnym i oczekiwany, a właści-
+wie kompromisowy, efekt uzyskuje się zwykle na drodze kolejnych prób.

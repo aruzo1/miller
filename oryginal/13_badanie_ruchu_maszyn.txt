@@ -1,0 +1,1713 @@
+[STRONA 190]
+13. Badanie ruchu maszyn
+
+Stawiamy tu problem oceny zachowania się maszyny, jej ruchu w rzeczywistych
+warunkach wykonania i eksploatacji. Już na wstępie należy zaznaczyć, że rzeczywisty
+stan ruchu maszyny można względnie dokładnie określić na ogól tylko w wyniku
+bezpośredniego pomiaru. Jednocześnie nie trzeba wykazywać, że znajomość parame-
+trów ruchu maszyny, jej reagowania na wszelkie zmiany warunków eksploatacji jest
+niezbędna już w fazie projektowania obiektu. Oznacza to potrzebę dokonywania ta-
+kiej oceny na drodze teoretycznej. Problem jest niezwykle złożony, bo o ruchu każde-
+go podzespołu maszyny i każdego członu w podzespole decyduje zarówno obciążenie
+wszystkich połączonych ze sobą w maszynie podzespołów i członów, jak i rozkład
+mas członów i ich udział w ruchu.
+
+Podejmując ten problem ogólnie robimy trzy założenia;
+1. Stwierdzamy, że w układach jednobieżnych (a takimi są zwykle badane obiekty)
+ruch dowolnego członu jest określony ruchem każdego innego członu, wówczas zaj-
+mujemy się badaniem jednego tylko członu, np. głównego wału maszyny.
+
+2. Złożony stan obciążeń przyłożonych do poszczególnych członów układu zastę-
+pujemy jedną tylko siłą lub parą sił (równoważną wszystkim działającym obciąże-
+niom) przyłożoną do jednego wybranego członu.
+
+3. Złożony układ mas biorących udział w ruchu zastępujemy jedną masą (repre-
+zentującą wszystkie masy ruchome) przyłożoną do jednego wybranego członu.
+
+Zabiegi wymienione w dwóch ostatnich punktach, zwane redukcją sił i mas, są
+bardzo wskazane, bo znakomicie upraszczają problem oceny zachowania się układu.
+
+13.1. Redukcja sił
+
+Jak się wykazuje, siła (lub para sił) zredukowana do wybranego punktu lub czło-
+nu redukcji, wywołująca ten sam efekt, jaki wywołują siły działające na różne człony
+badanego układu, rozwija tę samą moc, jaką rozwijają redukowane obciążenia. Ozna-
+cza to, że zasadę redukcji sił można ująć krótko
+
+N  =  N*,
+(133)
+
+gdzie: N – moc rozwijana przez wszystkie siły (i pary sił) działające w układzie roz-
+
+patrywanym,
+N* – moc rozwijana przez siłę (lub parę sił) zredukowaną.
+
+[STRONA 191]
+Zmierzając do wykorzystania równania (133) przypomnijmy, że chwilową moc
+wszystkich sił  Pi  oraz par sił  Mi  działających na człony płaskiego mechanizmu w
+ruchu można wyrazić wzorem
+
+N
+Pv
+M
+i i
+i
+i
+i
+=
++
+∑(
+cos
+),
+α
+ω
+(134)
+
+w którym: vi – prędkość liniowa punktu przyłożenia siły  Pi,
+
+αi – kąt zawarty pomiędzy kierunkiem  Pi  i  vi,
+ωi – prędkość kątowa obciążonego parą sił Mi.
+We wzorze (134) iloczynowi Mi·ωi należy przyporządkować znak (+), jeżeli zwroty
+Mi oraz ωi są zgodne, znak (–) zaś w przypadku przeciwnym.
+
+Oczywiście, moc Nx siły zredukowanej Pzr, przyłożonej do określonego punktu
+członu redukcji x, wynosi
+
+Nx  =  Pzr· vx· cos αx,
+(135)
+
+moc zaś pary sił zredukowanej do momentu zredukowanego  Mzr,  obciążającego
+człon redukcji x, odpowiednio
+
+Nx  =  Mzr· ωx
+(136)
+
+gdzie: vx – prędkość punktu przyłożenia siły zredukowanej,
+
+αx – kąt zawarty pomiędzy kierunkiem Pzr i vx,
+ωx – prędkość kątowa członu redukcji.
+Wykorzystując omówioną już równość mocy (133) otrzymamy na podstawie za-
+leżności (135), (136) dla siły zredukowanej
+
+P
+P v
+
+v
+M v
+zr
+i
+
+i
+i
+
+x
+x
+
+i
+
+i
+
+x
+x
+=
++
+⎛
+
+⎝⎜
+⎞
+
+⎠⎟
+∑
+cos
+cos
+cos
+,
+α
+α
+
+ω
+
+α
+(137)
+
+dla pary sił zredukowanych zaś
+
+M
+P v
+M
+zr
+i
+
+i
+i
+
+x
+
+i
+
+i
+
+x
+=
++
+⎛
+
+⎝⎜
+⎞
+
+⎠⎟
+∑
+cos
+.
+α
+ω
+
+ω
+ω
+(138)
+
+Występujące we wzorach (137) i (138) siły i pary sił nie są stałe. W ogólnym
+przypadku parametry te, jak również prędkości i kąty, zależą od położenia określane-
+go kątem φ obrotu korby. Oznacza to tym samym, że
+
+Pzr  =  f(φ),   Mzr  =   f(φ).
+(139)
+
+Zabieg redukcji prześledzimy na prostym przykładzie.
+Niech będzie dany mechanizm ABC (rys. 192a) obciążony siłami   P3 i  P4  oraz
+momentem  M3.  Należy określić  Mzr  przyłożony do członu (2) (rys. 192b). Zauważ-
+my, że działające na człony układu obciążenia rzeczywiste rozwijają moc
+
+N  =  P3 vE cos αE + M3· ω3 + P4 v4.
+
+[STRONA 192]
+Moc rozwijaną przez moment Mzr można wyrazić
+
+N* =  Mzr· ω2.
+
+Z porównania prawych stron ostatnich dwóch zależności otrzymamy
+
+M
+P v
+M
+P v
+zr
+
+E
+E
+=
++
++
+3
+2
+3
+3
+
+2
+4
+4
+
+2
+
+cos
+.
+α
+ω
+
+ω
+ω
+ω
+
+Występujące w wyrażeniu stosunki prędkości należy określić na drodze analizy
+kinematycznej, kąt αE okeślamy graficznie lub analitycznie.
+
+13.2. Redukcja mas
+
+Jak już powiedziano, podczas badania ruchu złożonego układu kinematycznego
+celowe jest zastępowanie mechanizmu równoważnym mu dynamicznie prostym mo-
+delem złożonym z jednej masy zredukowanej lub jednego członu obrotowego o zre-
+dukowanym momencie bezwładności. Model taki będzie równoważny z badanym
+układem, jeżeli jego energia kinetyczna Ek
+
+* będzie równa energii kinetycznej całego
+układu Ek. Innymi słowy, u podstaw procesu redukcji mas leży zasada równości ener-
+gii kinetycznej
+
+Ek  =  Ek
+
+*.
+(140)
+
+Rys. 192. Redukcja sił: a) schemat układu obciążonego siłami, b) człon redukcji (2) obciążony
+
+momentem zredukowanym (Mzr)
+
+[STRONA 193]
+Energię kinetyczną wszystkich członów mechanizmu można wyrazić ogólnie
+
+E
+m v
+J
+k
+
+i
+i
+Si
+i
+=
+⋅
++
+⋅
+⎛
+
+⎝
+⎜⎜
+
+⎞
+
+⎠
+⎟⎟
+∑
+
+2
+2
+
+2
+2
+ω
+,
+(141)
+
+gdzie: mi, JSi – masa i-tego członu, moment bezwładności tego członu względem jego
+
+środka ciężkości,
+vi, ωi – prędkość liniowa środka ciężkości i-tego członu, prędkość kątowa tego
+
+członu.
+Energia kinetyczna skupionej masy zredukowanej  mzr  wynosi oczywiście
+
+E
+m v
+k
+
+zr
+x
+*
+,
+=
+
+2
+
+2
+(142)
+
+energia kinetyczna członu o zredukowanym momencie bezwładności  Jzr
+
+E
+J
+k
+
+zr
+x
+*
+,
+=
+ω 2
+
+2
+(143)
+
+gdzie:
+vx – prędkość masy zredukowanej,
+ωx – prędkość kątowa członu redukcji.
+Korzystając ze związków (140), (141), (142), (143) otrzymamy ogólny wzór okreś-
+lający masę zredukowaną
+
+m
+m
+v
+v
+J
+v
+zr
+i
+
+i
+
+x
+
+Si
+
+i
+
+x
+=
+⎛
+⎝⎜
+⎞
+⎠⎟+
+⎛
+⎝⎜
+⎞
+⎠⎟
+⎡
+
+⎣
+⎢
+⎢
+
+⎤
+
+⎦
+⎥
+⎥
+∑
+
+2
+2
+ω
+
+(144)
+
+oraz zredukowany moment bezwładności
+
+J
+m
+v
+J
+zr
+i
+
+i
+
+x
+
+Si
+
+i
+
+x
+=
+⎛
+⎝⎜
+⎞
+⎠⎟+
+⎛
+⎝⎜
+⎞
+⎠⎟
+⎡
+
+⎣
+⎢
+⎢
+
+⎤
+
+⎦
+⎥
+⎥
+∑
+ω
+
+ω
+ω
+
+2
+2
+.
+(145)
+
+Jak wynika z zależności (144) i (145), masa i moment bezwładności zredukowany,
+przy niezmiennych masach członów rozpatrywanego mechanizmu, jest tylko funkcją
+jego położenia. Aby obliczyć  mzr  i  Jzr  niezbędna jest znajomość stosunków prędko-
+ści, które, jaki i przy redukcji sił, najdogodniej jest określić np. za pomocą wykreślo-
+nego w dowolnej podziałce planu prędkości. Oczywiście, w celu określenia przebiegu
+zmian mzr(φ) lub Jzr(φ) operacje te należy powtórzyć wielokrotnie. Stosunkowo pro-
+sto określa się  mzr  i  Jzr  w mechanizmach wirujących, w których stosunki prędkości
+przełożenia występujące we wzorach (144) i (145) są stałe. Wtedy oczywiście mzr i Jzr
+są niezależne od położenia. Wracając do redukcji układów dźwigniowych, w których
+występują zmienne przełożenia, prześledzimy prosty przykład.
+
+[STRONA 194]
+Dany jest mechanizm  ABC  w położeniu jak na rysunku 193a. Dane są połozenia
+środków ciężkości  Si  oraz masy tych członów i ich momenty bezwładności wzglę-
+dem środków ciężkości  JSi. Należy określić moment bezwładności  Jzr   zredukowany
+do członu (2) (rys. 193b).
+
+Przede wszystkim obliczymy energię kinetyczną układu przed redukcją
+
+Ek  =  Ek2 + Ek3 + Ek4 ,
+
+czyli
+
+E
+J
+m
+v
+J
+m
+v
+m
+v
+k
+
+S
+S
+S
+S
+S
+=
+⋅
++
+⋅
++
+⋅
++
+⋅
++
+⋅
+2
+2
+2
+2
+2
+2
+3
+3
+2
+3
+3
+2
+4
+4
+2
+
+2
+2
+2
+2
+2
+ω
+ω
+.
+
+Z drugiej strony energia kinetyczna Ek
+
+* członu (2) o zredukowanym momencie
+bezwładności (Jzr) wynosi
+
+E
+J
+k
+
+zr
+*
+,
+=
+⋅ω 2
+
+2
+
+2
+
+z porównania tych energii otrzymamy
+
+J
+J
+m
+v
+J
+m
+v
+m
+v
+zr
+S
+
+S
+
+S
+
+S
+S
+=
++
+⎛
+⎝⎜
+⎞
+⎠⎟+
+⎛
+⎝⎜
+⎞
+⎠⎟+
+⎛
+⎝⎜
+⎞
+⎠⎟+
+⎛
+⎝⎜
+⎞
+⎠⎟
+2
+2
+2
+
+2
+
+2
+
+3
+3
+
+2
+
+2
+
+3
+3
+
+2
+
+2
+
+4
+4
+
+2
+
+2
+
+ω
+
+ω
+ω
+ω
+ω
+.
+
+Rys. 193. Redukcja mas: a) schemat układu mas, b) człon redukcji (2) ze zredukowanym
+
+momentem bezwładności (Jzr)
+
+[STRONA 195]
+Występujące we wzorze stosunki prędkości można odczytać z narysowanego
+w dowolnej podziałce planu prędkości.
+
+W ten sposób, po podstawieniu dalszych danych dotyczących mas, momentów
+bezwładności członów oraz stosunków ich długości, można obliczyć konkretną war-
+tość  mzr  dla danego położenia mechanizmu. Powtarzając tę operację wielokrotnie
+można określić przebieg zmian  mzr  w funkcji kąta obrotu  φ  członu redukcji.
+
+13.3. Modele maszyn i równania ruchu
+
+W celu określenia ruchu maszyny, zastępujemy złożony zwykle układ maszyny
+najprostszym równoważnym jej modelem. Może być nim np. pojedynczy człon o ru-
+chu obrotowym (rys. 194a) lub postępowym (rys. 194b), obciążony odpowiednio jed-
+ną tylko parą sił czynnych  Mzrc  lub siłą czynną  Pzrc  oraz jedną tylko parą sił
+biernych  Mzrb  lub siłą bierną  Pzrb.
+
+Aby taki model był równoważny z badanym układem maszyny, członowi takiemu,
+którym jest zwykle człon główny, należy przypisać moment bezwładności (jeżeli jest
+to człon obrotowy) równy zredukowanemu momentowi bezwładności maszyny lub
+masę  mzr  (jeżeli chodzi o człon o ruchu postępowym), równą masie zredukowanej
+maszyny. Oczywiście, również obciążające taki człon pary sił lub siły należy rozu-
+mieć jako pary sił lub siły zredukowane.
+
+Dla takiego prostego modelu równanie ruchu można zapisać w postaci bilansu
+energetycznego
+
+M
+J
+⋅
+=
+⋅
+⎛
+⎝⎜
+⎞
+⎠⎟
+d
+d
+ϕ
+ω
+1
+2
+
+2
+(146)
+
+i
+
+dφ  = ω· dt
+
+dla modelu z rys. 194a
+
+Rys. 194. Modele dynamiczne maszyny: a) człon w ruchu obrotowym o Jzr,
+
+b) człon w ruchu postępowym o mzr
+
+[STRONA 196]
+oraz
+
+P
+s
+m v
+⋅
+=
+⋅
+⎛
+⎝⎜
+⎞
+⎠⎟
+d
+d 1
+
+2
+
+2
+(147)
+i
+
+ds  =  v·dt
+dla modelu z rys. 194b.
+
+W równaniach (146) i (147)
+M = Mzrc – Mzrb,
+P = Pzrc – Pzrb
+J = Jzr,
+m = mzr
+ω – prędkość kątowa,
+v – prędkość liniowa,
+φ – kąt obrotu członu obrotowego.
+s – droga członu redukcji maszyny.
+Ponieważ dogodniej jest zwykle korzystać z modeli członu obrotowego, zagadnie-
+nia ruchu maszyn omówimy więc dalej na przykładzie układu równań (146). Przede
+wszystkim zwróćmy uwagę, że układ równań (146) ujmuje zależność między parame-
+trami kinematycznymi, jak: droga  φ,  czas  t,  prędkość  ω,  a rozkładem mas scharak-
+teryzowanym momentem bezwładności  J  oraz obciążeniem momentem  M.  Sugeru-
+je to, że po odpowiednich zabiegach całkowania różniczkowego układu równań (146)
+można rozwiązać wiele interesujących zagadnień, zwłaszcza dwa podstawowe zada-
+nia dynamiki, do których należy:
+
+– określenie ruchu maszyny przy zadanym stanie jej obciążenia,
+– określenie warunków, w których maszyna będzie realizować z góry zadany ruch.
+Trzeba podkreślić, że prostota równań ruchu jest pozorna, gdyż zarówno M jak i J
+są zwykle wielkościami zmiennymi i zależnymi od czasu, drogi, prędkości itd. Kom-
+plikuje to zagadnienie całkowania równania do tego stopnia, że aby ominąć kłopoty
+rachunkowe i formalne, musimy często korzystać z różnych metod numerycznych,
+sposobów przybliżonych lub specjalnych metod graficznych. Niektóre problemy cał-
+kowania równań ruchu zostaną tu zilustrowane na przykładach.
+
+1. Należy zbadać ruch wirnika o stałym momencie bezwładności J1 = const.
+W chwili początkowej  t = t0,  jego prędkość kątowa  ω = ω0.  W tej właśnie chwili
+wyłączono napęd  (Mzrc = 0),  a dołączono moment hamowania  (Mzrb = M1).  Pręd-
+kość wirnika w tej sytuacji będzie spadać, aż osiągnie wartość równą zeru.
+
+Można stawiać pytania:
+– z jakim przyspieszeniem będzie przebiegał ruch,
+– po jakim czasie  t  wirnik się zatrzyma (ω = 0),
+– ile obrotów  n  wykona w tym czasie,
+– jaki moment hamowania  M1  należy przyłożyć, aby wirnik zatrzymał się po wyko-
+
+naniu określonej drogi, itp.
+Aby odpowiedzieć na te pytania napiszemy, opierając się na równaniu (146)
+
+−
+=
+⋅
+⎛
+
+⎝
+⎜
+⎞
+
+⎠
+⎟
+M
+J
+1
+1
+2
+
+2
+d
+d
+,
+ϕ
+ω
+
+dφ  =  ω dt.
+
+[STRONA 197]
+Po wykonaniu różniczkowania mamy
+
+−
+=
+M
+J
+1
+1
+d
+d
+,
+ϕ
+ω ω
+
+dφ  = ω dt.
+
+po podzieleniu zaś stron przez dt i podstawieniu
+
+−
+⋅
+=
+M
+J
+t
+1
+1
+ω
+ω
+ω
+d
+
+d
+,
+
+d
+
+d
+.
+ω
+
+t
+
+M
+
+J
+= −
+1
+
+1
+
+Stanowi to odpowiedź na pierwsze pytanie.
+Po scałkowaniu ostatniego równania otrzymamy, po uwzględnieniu warunków brze-
+gowych,
+
+ω
+ω
+= −
++
+M
+
+J t
+1
+
+1
+0.
+
+Zależność ta umożliwia sformułowanie odpowiedzi na pytanie drugie. Jeżeli jed-
+nak scałkujemy ostatnie równanie powtórnie, otrzymamy
+
+ϕ
+ω
+ϕ
+= −
++
++
+M
+
+J t
+t
+1
+
+1
+
+2
+0
+0
+2
+,
+
+a więc odpowiedź na pytanie trzecie i czwarte.
+
+Był to najprostszy przypadek badania ruchu maszyny, gdy  M = const  i  J = const.
+Częściej jednak, jak już powiedziano, wielkości te są zmienne. Rozpatrzmy taki przy-
+padek.
+
+2. Należy określić prędkość ruchu maszyny i czas rozruchu przy następujących
+założeniach [14]: Zredukowany do głownego wału maszyny moment bezwładności
+jest stały (Jzr = 2,2, kg· m2), zredukowane zaś do głównego wału maszyny momenty
+sił czynnych i biernych są funkcjami prędkości maszyny
+
+Mc  =  – 0,01ω2 + 0,5ω + 376,
+
+Mb  =   + 0,01ω2 + 1.
+
+Dane i założenia przedstawiono na rysunku 195, z którego widać, że przy Jzr =
+const prędkość maszyny ustali się na poziomie ωu, którą łatwo określić z porównania
+momentów
+
+Mc  =  Mb,
+
+– 0,01ω2 + 0,5ω + 376  =  0,01ω2 + 1.
+
+[STRONA 198]
+Po przekształceniach otrzymamy
+
+ω2 – 25ω – 18 750  =  0
+
+i po rozwiązaniu
+
+ω'  =  ωu  =  150,    (ω''  = –125).
+
+Drugie rozwiązanie oczywiście odrzucamy.
+Aby poznać charakter zmian prędkości w fazie rozruchu oraz czas tego rozruchu
+napiszemy równanie ruchu
+
+(
+)d
+.
+M
+M
+J
+c
+b
+
+zr
++
+=
+⎛
+
+⎝
+⎜
+⎞
+
+⎠
+⎟
+ϕ
+ω
+d
+
+2
+
+2
+
+Po podstawieniu i przekształceniu otrzymamy
+
+ω2 – 25ω – 18 750  =   – dω/dt.
+
+Równanie to można scałkować po rozdzieleniu zmiennych
+
+d
+d
+.
+t = −
+
+−
+−
+110
+25
+18750
+2
+ω
+ω
+ω
+
+Po dokonaniu kolejnych przekształceń i zastosowaniu zapisu
+
+ω2 – 25ω – 18 750  =  (ω – 150)(ω + 125)
+
+otrzymamy równanie w postaci
+
+d
+,
+d
+d
+,
+t =
+−
++
++
+⎡
+⎣⎢
+
+⎤
+⎦⎥
+0 4 150
+125
+ω
+
+ω
+
+ω
+
+ω
+
+Rys. 195. Badanie ruchu maszyny: a) model dynamiczny maszyny,
+
+b) charakterystyki mechanicznej maszyny
+
+[STRONA 199]
+a po scałkowaniu
+
+t  =  0,4[ – ln (150 – ω) + ln (125 + ω)] + C,
+
+czyli inaczej
+
+t
+C
+=
++
+−
++
+0 4
+125
+150
+, ln
+.
+ω
+ω
+
+Wyznaczamy C z warunków brzegowych t = 0, ω = 0
+
+C = −ln 5
+
+6
+
+i otrzymujemy
+
+(
+)
+t =
++
+−
+0 4
+1 2 125
+150
+, ln ,
+.
+ω
+ω
+lub
+
+ω =
+−
++
+150
+1
+1 2
+
+2 5
+
+2 5
+e
+e
+
+t
+
+t
+
+,
+
+,
+,
+
+.
+
+Przebieg ostatniej funkcji przedstawiono na rysunku 196. Jest to krzywa asympto-
+tycznie zbliżająca się do wartości  ω =150.  Bliższa analiza ostatnich dwóch wzorów
+prowadzi do wniosku, że praktycznie czas rozruchu można ustalić jako t ≅ 4s.
+
+3. Załóżmy z kolei, że zredukowane do głównego wału maszyny pary sił czynnych
+i biernych są funkcjami położenia  Mc = fc (φ),  Mb = fB (φ)  i dane są w postaci tabeli
+lub wykresów (rys. 197a). Zredukowany do tego członu moment bezwładności jest
+stały. Maszyna jest w ruchu ustalonym. Należy określić zmianę prędkości kątowej
+członu redukcji w ramach jednego cyklu. W ruchu ustalonym energia kinetyczna na
+początku i na końcu rozpatrywanego cyklu jest taka sama, prace bowiem sił czynnych
+i biernych są sobie równe. A więc
+
+M
+M
+c
+b
+
+c
+c
+d
+d
+ϕ
+ϕ
+
+ϕ
+ϕ
+
+0
+0
+∫
+∫
+=
+
+lub
+
+(
+)d
+.
+M
+M
+c
+b
+
+c
+
+−
+=
+∫
+ϕ
+
+ϕ
+
+0
+0
+
+Jeżeli przez  Fi  (rys. 197a) oznaczyć pola między krzywami  Mc(φ)  i  Mb(φ),  przy
+czym pola  F1,  F3  i  F5  obrazują nadwyżkę,  F2  i  F4  zaś niedobór pracy sił
+czynnych, to
+
+(F1 – F2 + F3 – F4 + F5) κM κφ  =  0.
+
+[STRONA 200]
+Rys. 196. Charakterystyka rozruchu badanej maszyny
+
+Taka równowaga istnieje w ruchu ustalonym w granicach kąta obrotu φc odpowia-
+dającego okresowi T jednego cyklu.
+
+Jeżeli jednak rozpatrzyć zagadnienie w poszczególnych chwilach ruchu, równo-
+wagi takiej nie ma. Na przykład w przedziale  0 < φ < φr  istnieje nadwyżka pracy sił
+czynnych i reprezentuje ją zakreskowany podwójnie fragment pola  F1.  Praca ta daje
+przyrost energii  ΔEkr, przy czym
+
+E
+M
+M
+E
+kr
+c
+b
+kr
+E
+
+r
+=
+−
+=
+∫(
+)
+(
+)
+.
+dϕ
+κ
+
+ϕ
+
+0
+∆
+
+Jeżeli tak obliczone przyrosty, reprezentowane w podziałce κE przez odcinki ΔEkr
+(rys. 197b), odkładać od pewnego poziomu początkowego  E0,  to otrzymamy przebie-
+gi zmiany energii kinetycznej  E(φ), np. w granicach całego cyklu. Wartość energii
+początkowej E0 można ustalić w wyniku badania okresu rozruchu maszyny lub korzy-
+stając z metody wykresów Wittenbauera [2]. Przyjmując na tym etapie rozważań, że
+E0 znamy, zauważmy, że krzywa  E(φ)  ma ekstrema w stanach równowagi, czyli w
+tych położeniach, w których  Mc = Mb.  Łatwo się o tym przekonać śledząc zmianę
+energii , np. w pierwszym przedziale  φ0 – φ1.  Idąc od φ0 do φ1 obserwujemy oma-
+wiany już przyrost energii kinetycznej, który występuje tak długo, jak długo istnieje
+nadwyżka pracy sił czynnych. Nadwyżka ta znika w położeniu określonym przez φ1, a
+pojawia się niedobór pracy sił czynnych, czyli spadek energii. W położeniu φ1 istnie-
+je lokalne maksimum energii.
+
+Z wykresu  Ek(φ)  można otrzymać wykres zmian prędkości kątowej  ω(φ).  Sko-
+rzystamy tu ze znanego wzoru określającego energię kinetyczną członu obrotowego,
+z którego po przekształceniu otrzymamy
+
+[STRONA 201]
+Rys. 197. Graficzne całkowanie ruchu maszyny: a) wykres zredukowanych par sił czynnych (Mc(φ))
+oraz biernych (Mb(φ)), b) wykres zmian energii kinetycznej maszyny E(φ), c) wykres zmian prędkości
+
+kątowej członu redukcji i momentu bezwładności
+
+ω =
+2E
+J
+
+k .
+
+Opierając się na tym wzorze i przy założeniu, że J = const, otrzymamy wykres
+ω(φ) przedstawiony pryzkładowo na rys. 197c. To samo zadanie można wykonać
+
+[STRONA 202]
+również, gdy J ≠ const, jeżeli tylko zmiana ta jest uprzednio określona, np. w postaci
+wykresu J(φ).
+
+Przedstawiono przykłady rozwiązywania problemów badania ruchu maszyn meto-
+dą analityczną oraz graficzną. Dziś mamy również do dyspozycji metody numerycz-
+ne, przydatne zwłaszcza wtedy, gdy problem jest bardziej złożony lub gdy np. wielkości
+wejściowe (przebiegi zmian obciążeń) są podane tabelarycznie.
+
+13.4. Nierównomierność biegu maszyn
+
+Dla większości maszyn zdecydowanie dominującym etapem ich pracy jest ruch
+ustalony. Charakteryzuje się on, jak wiadomo, przy stałej prędkości średniej główne-
+go wału maszyny, powtarzającą się periodycznie zmianą prędkości w ramach jednego
+cyklu. Przyczyną tego zjawiska jest:
+
+– zmienna na ogół zredukowana do głównego wału maszyny para sił czynnych,
+– zmienne obciążenie maszyny od sił technologicznych i innych oporów szkodli-
+wych,
+
+– zmienny zredukowany do głównego wału maszyny jej moment bezwładności.
+Powtarzające się wahania prędkości bywają nieznaczne, jak np. w pewnych ma-
+szynach wirnikowych, ale mogą być też poważne, np. w niektórych maszynach tłoko-
+wych. Taka nierównomierność biegu jest zwykle niekorzystna ze względu na sam
+proces technologiczny, a zawsze szkodliwa ze względu na występujące dodatkowe
+obciążenia dynamiczne, wywołujące z kolei szkodliwe drgania maszyny. W świetle
+tego zrozumiałe jest zainteresowanie tym zagadnieniem, zwłaszcza w aspekcie rozpat-
+rywania możliwości wpływu na kształtowanie sią zjawiska nierównomierności. Roz-
+patrzmy jeszcze raz przykładowy przebieg prędkości kątowej wału maszyny w ra-
+mach jednego cyklu (rys. 198). Przebiegi takie mogą być w zasadzie dowolnie różno-
+rodne, zawsze jednak można tu wyróżnić dwie wartości ekstremalne ωmin i ωmax oraz
+wartość prędkości średniej ωśr, którą można wyrazić następująco:
+
+ω
+ω
+ϕ
+ω ω
+π
+ϕ
+
+śr
+
+T
+
+c
+
+c
+T
+t
+n
+
+T
+
+c
+=
+=
+=
+∫
+∫
+1
+1
+2
+60
+0
+0
+d
+d
+.
+(148)
+
+Te właśnie parametry wykorzystuje się do określania ilościowej strony zjawiska
+nierównomierności, wprowadzjąc jako jego miarę tzw. współczynnik lub stopień nie-
+równomierności biegu δ. Przyjęto, że
+
+δ
+ω
+ω
+ω
+=
+−
+max
+min .
+śr
+(149)
+
+Zwykle zakłada się w przybliżeniu
+
+ω
+ω
+ω
+śr =
++
+max
+min ,
+2
+(150)
+
+[STRONA 203]
+Rys. 198. Przykładowy przebieg zmian prędkości kątowej głównego wału maszyny
+
+co prowadzi do wzoru
+
+δ
+ω
+ω
+ω
+ω
+≅
+−
++
+2
+max
+min
+
+max
+min
+
+.
+(151)
+
+Z zależności (149) i (150) wynika również, że
+
+ω
+ω
+δ
+max
+,
+≅
++
+⎛
+⎝⎜
+⎞
+⎠⎟
+śr 1
+2
+
+ω
+ω
+δ
+min
+.
+≅
+−
+⎛
+⎝⎜
+⎞
+⎠⎟
+śr 1
+2
+
+(152)
+
+Wyrażenia (149) i (150) umożliwiają łatwe określenie współczynnika δ, jeżeli,
+dysponując maszyną, zmierzymy odpowiednie jej parametry lub sporządzimy charak-
+terystykę ruchu w postaci wykresu ω(φ). Ocena współczynnika δ jest niezbędna jed-
+nak już w fazie projektowania maszyny i wtedy potrzebne charakterystyki ruchu trze-
+ba ustalić teoretycznie, np. metodami omówionymi w rozdz. 13.3. Zabiegi tego typu
+w fazie projektowania maszyny wiążą się z wymaganiami, by rzeczywisty współczyn-
+nik δ nie przekroczył dopuszczalnej praktycznie wartości granicznej. Dla różnych
+maszyn wartości te są zawarte w określonych przedziałach, co obrazują następujące
+przykłady:
+
+prasy, nożyce
+δ  =  1/5–1/10,
+kruszarki
+δ  =  1/10–1/20,
+kompresory
+δ  =  1/50–1/100
+prądnice prądu zmiennego
+δ  =  1/300.
+
+[STRONA 204]
+W razie stwierdzenia, że projektowany obiekt charakteryzuje się niedopszczalnie
+dużą wartością współczynnika  δ,  należy ten współczynnik zmniejszyć. Można tego
+dokonać różnymi sposobami. Praktycznie zmniejsza się wartość współczynnika  δ
+najczęściej przez:
+
+– montaż dodatkowej masy np. w postaci koła zamchowego,
+– dodatkowe obciążenie układu,
+– odpowiednie łączenie kilku maszyn w jeden agregat.
+
+13.5. Koła zamachowe
+
+W określonych warunkach pracy współczynnik nierównomierności obiegu mozna
+zmniejszyć przez powiększenie jej ruchomych mas, dających dodatkowy moment bez-
+władności zredukowany do głównego wału maszyny. Zwykle realizuje się to przez
+zainstalowanie tzw. koła zamachowego osadzonego na wale maszyny. Koło takie
+akumuluje nadwyżki pracy sił czynnych w postaci energii kinetycznej i oddaje ją
+maszynie w okresach niedoboru pracy tych sił, czyli w okresach przewagi pracy opo-
+rów. Wyrównuje bieg maszyny, zmniejsza współczynnik δ, a ponadto – co bardzo
+istotne – umożliwia zastosowanie źródła napędu (silnika) o mniejszej mocy do utrzy-
+mania w ruchu takiej maszyny.
+
+13.5.1. Przybliżona metoda określania momentu bezwładności
+koła zamachowego
+Metoda ta opiera się na wykorzystaniu tylko funkcji zredukowanych do głównego
+wału maszyny par sił czynnych  Mc(φ)  i biernych   Mb(φ).  Przebiegi zmian momen-
+tów  Mc(φ)  i  Mb(φ),  dane zwykle w postaci wykresów (rys. 199a), umożliwiają
+poprzez całkowanie graficzne (rozdz. 3.4.5) wykreślenie przebiegu zmian energii ki-
+netycznej  Ek  w funkcji kąta obrotu  φ,  a więc również przy założeniu, że  Jzr = const
+przebiegu zmian prędkości kątowej  ω(φ).  Taki wykres  ω(φ) (rys. 199b), sporządzo-
+ny dla przyjętej dowolnej wartości początkowej ω0, umożliwi odczytanie kątów obro-
+tu, dla których prędkość kątowa ω osiąga wartości ekstremalne, a mianowicie  φn  dla
+ω = ωmin  i  φx  dla  ω = ωmax.  Równanie pracy i energii dla przedziału określonego
+tymi kątami i można zapisać w postaci
+
+L
+L
+L
+J
+J
+c
+b
+
+x
+n
+*
+max
+min ,
+=
+−
+=
+−
+ω
+ω
+2
+2
+
+2
+(153)
+
+w której Jx, Jn są zredukowanymi momentami bezwładności maszyny (bez koła zama-
+chowego) w położeniach  φx  i  φn.
+
+Korzystając z założenia, że Jx = Jn = J, oraz zależności (152) otrzymamy po pod-
+stawieniu do (153)
+
+L* =  J ωśr
+
+2 ·δ.
+(154)
+
+[STRONA 205]
+Z drugiej zaś strony pracę L*, która powoduje zmianę prędkości kątowej wału
+maszyny od ωmin do ωmax można określić
+
+L
+M
+M
+F
+c
+b
+i
+M
+
+n
+
+x
+
+n
+
+x
+*
+(
+)
+(
+)
+,
+=
+−
+=
+⋅
+∫
+∫
+dϕ
+κ
+κϕ
+
+ϕ
+
+ϕ
+
+ϕ
+
+ϕ
+
+(155)
+
+a więc wyznaczyć co do wartości, np. mierząc odpowiednie pola (tutaj F2) i mnożąc
+wynik przez podziałki rysunku. Po stwierdzeniu, że dla tych założeń można określić
+pracę L*, wróćmy jeszcze raz do wzoru (154). Ujmuje on zależność między pracą L*,
+zredukowanym momentem bezwładności J, średnią prędkością kątową ωśr oraz współ-
+czynnikiem nierównomierności δ.
+
+Zależność ta umożliwia więc np. określenie współczynnika δ rozpatrywanej ma-
+szyny
+
+δ
+
+ω
+=
+
+⋅
+
+L
+
+J
+śr
+
+*
+.
+2
+(156)
+
+Gdyby się okazało, że obliczony współczynnik δ jest niedopuszczalnie duży i nale-
+żałoby go zmniejszyć do wartości δ', to – jak widać teraz wyraźnie ze wzoru (156) –
+przy określonych warunkach pracy maszyny (dane ωśr i L*), można to osiągnąć tylko
+przez powiększenie zredukowanego momentu bezwładności J o jakąś stałą wartość Jk
+
+Rys. 199. Określenie momentu bezwładności koła zamachowego metodą przybliżoną
+
+[STRONA 206]
+δ
+
+ω
+'
+
+(
+)
+
+,
+
+*
+=
+
++
+
+L
+
+J
+Jk
+śr
+
+2
+(157)
+
+czyli
+
+J
+L
+J
+k
+
+śr
+=
+
+⋅
+
+−
+
+*
+
+'
+
+.
+ω
+δ
+2
+(158)
+
+Wzór (158) jest przybliżonym rozwiązaniem naszego zagadnienia. Określono mo-
+ment bezwładności dokładanego koła zamachowego. Przybliżenie wynika stąd, że w
+rozważaniach, które doprowadziły do wzoru (158) założono, że  Jx = Jn.  Pamiętając o
+tym będziemy stosować omawianą metodę wtedy, gdy zmienność  Jzr(φ)  jest niezbyt
+duża lub zabezpieczymy się przez przyjęcie  Jx = Jn = Jmin, co pociąga za sobą przewy-
+miarowanie koła zamachowego, a więc zmniejszenie założonego współczynnika  δ'.
+
+13.5.2. Kształtowanie i osadzanie koła zamachowego
+Po wyznaczeniu momentu bezwładności Jk należy dobrać odpowiednie masy, które
+dodane do ruchomych członów maszyny powiększą jej zredukowany moment bez-
+władności o tę stałą wartość. Zwykle masy te instaluje się na obrotowym wale maszy-
+ny w postaci koła zamachowego, przy czym skupia się wtedy masy przede wszystkim
+na jego wieńcu. Oznaczając średnią średnicę tego wieńca przez D (rys. 200), ciężar
+zaś koła przez G, można wyrazić jego moment bezwładności w postaci
+
+J
+mR
+G
+
+g
+
+D
+GD
+
+g
+k =
+=
+⎛
+⎝⎜
+⎞
+⎠⎟
+=
+2
+2
+2
+
+2
+4
+,
+
+stąd
+
+GD
+g J
+J
+k
+k
+2
+4
+40
+=
+⋅
+≅
+.
+
+Wyrażenie GD2, które w ten sposób można obliczyć, nosi w praktyce nazwę mo-
+mentu zamachowego. Po jego wyznaczeniu można jeden z występujących tu para-
+metrów  G  i  D  założyć, drugi obliczyć. Zanim założymy wartość jednego z tych
+
+Rys. 200. Koło zamachowe
+
+parametrów, przyjrzyjmy się przebiegowi
+funkcji  GD2 = const  (rys. 201). Jak widać,
+ten sam efekt można uzyskać bardzo róż-
+nym kosztem. Na konkretne rozwiązanie
+zdecydujemy się dopiero po analizie kon-
+strukcji samej maszyny i warunków jej pra-
+cy. Należy zwrócić również uwagę na fakt,
+że górny wymiar średnicy  D  jest, przy
+określonej prędkości kątowej koła, ograni-
+czony własnościami materiałowymi. Każ-
+
+[STRONA 207]
+Rys. 201. Problem doboru parametrów koła zamachowego
+
+dy materiał ma pewną krytyczną prędkość obwodową vk, której przekroczenie grozi
+pęknięciem wieńca. Przykładowo dla wieńca żeliwnego prędkość taka vk = 36 m/s.
+Oddzielnym zagadnieniem jest wybór miejsca montażu koła zamachowego decydują-
+cego o rozkładzie obciążeń dynamicznych. W omówionej metodzie wyznaczono mo-
+ment  Jk  zredukowany do głównego wału maszyny. Decydując się na umieszczenie
+koła zamachowego na innym wale, o innej prędkości kątowej, należy dokonać odpo-
+wiedniej redukcji. Należy przy tym pamiętać, że różnice wymiarów kół zamachowych
+mogą być bardzo istotne ze względu na to, że  Jk = f(ω2).  Problem ten zobrazownao
+poglądowo na rys. 202. Przedstawiono tu typową maszynę roboczą złożoną z silnika
+S, przekładni redukcyjnej R oraz organu wykonawczego  W.  Najogólniej można wy-
+korzystać do montażu koła zamachowego wałek (1) o wysokiej prędkości obrotowej
+nS  silnika lub wałek (2) o prędkości roboczej nW zredukowanej przez przekładnię
+redukcyjną (nS > nW). Przy obu rozwiązaniach uzyskuje się ten sam efekt zmniejsze-
+nia współczynnika nierównomierności biegu, lecz przy zdecydowanie różnych ma-
+sach kół zamachowych
+
+J
+J
+
+n
+
+n
+
+kS
+
+kW
+
+W
+
+S
+= ⎛
+
+⎝⎜
+⎞
+
+⎠⎟
+
+2
+.
+
+Oczywiście, różne są również w obu przypadkach (rys. 202) skutki w sensie obcią-
+żeń dynamicznych poszczególnych podzespołów i ich elementów. Te ostatnie zależą
+przecież od tego, co jest źródłem zakłóceń ruchu  S  czy  W.  Mając to na uwadze,
+należy kierować się zasadą: koło zamachowe możliwie najbliżej źródła zakłóceń ru-
+chu.
+
+[STRONA 208]
+Rys. 202. Problem wyboru miejsca montażu koła zamachowego
+
+13.6. Obciążenia korygujące
+
+Idea omawianego zabiegu polega na dodatkowym obciażeniu rozpatrywanej ma-
+szyny w taki sposób, by w sumie uzyskać oczekiwany efekt zmniejszenia współczyn-
+nika nierównomierności biegu  δ.  Wyjaśnimy ten problem na prostym przykładzie.
+Niech będzie dana maszyna, w której zredukowany do głównego wału moment bez-
+władności jest stały (Jzr = const) zredukowany moment sił czynnych jest stały (Mczr =
+Mc = const), a zredukowany moment obciążeń biernych  Mb  zmienia się cyklicznie
+(rys. 103a). Przyczyną nierównomierności biegu jest  ΔM = Mc – Mb.  Przyczynę tę
+można zlikwidować, przykładając do głównego wału maszyny moment korygujący
+Mb' = ΔM (rys. 203b). W wyniku takiego zabiegu otrzymamy obciążenie głównego
+wału maszyny momentem Mb
+
+* (rys. 203c), przy czym
+
+Mb
+
+*  =  Mb  +  Mb'  =  Mc.
+(159)
+
+Idea jest prosta i sugestywna – należy ją tylko próbować rozwiązać praktycznie.
+Na początek należy zauważyć, że w ruchu ustalonym zawsze całkowita praca momen-
+tu korygującego Mb' w ramach jednego cyklu lub wielokrotności tych cykli równa się
+zeru
+
+Mb
+
+c
+
+'
+.
+dϕ
+
+ϕ
+
+=
+∫
+0
+
+0
+
+Oznacza to, że teoretycznie skorygowanie obciążenia maszyny może odbyć się bez
+dodatkowych nakładów energetycznych. Potwierdzają to również przykłady praktycz-
+
+[STRONA 209]
+nych rozwiązań tego problemu zaproponowanych w pracy [15]. Na rysunku 204 przed-
+stawiono trzy przykłady mechanizmów krzywkowych, w których krzywka jest osa-
+dzona na głównym wale maszyny. Siła sprężyny S (rys. 204a), ciężaru G (rys. 204b),
+lub moment sił bezwładności Mb (rys 204c), przy odpowiednim doborze parametrów
+
+Rys. 203. Wyrównywanie biegu maszyn poprzez dodatkowe obciążenie głównego wału maszyny:
+
+a) zadane przebiegi zmian Mc i Mb, b) przebieg zmian potrzebnego momentu dodatkowego,
+
+c) rezultat dodatkowego obciążenia
+
+[STRONA 210]
+mechanizmu krzywkowego, wywołują obciążenie głównego wału maszyny, tj o prze-
+biegu określonym równaniem (159), pożądanym momentem korygującym Mb'. Nie-
+trudno zauważyć, że rozwiązanie z wykorzystaniem siły ciężkości (rys. 204b) nadaje
+się do układów wolnobieżnych, rozwiązanie zaś bezwładnościowe (rys. 204c) do ukła-
+dów szybkobieżnych.
+
+Omawiane rozwiązania zostały z powodzeniem wypróbowane w pewnych maszy-
+nach ceramicznych [15]. Zainstalowanie tego typu mechanizmów doprowadziło tam
+do istotnego zwiększenia wydajności tych maszyn.
+
+Rys. 204. Przykłady mechanizmów realizujących dodatkowe obciążenie głównego wału maszyny:
+
+a) mechanizm krzywkowy sprężynowy, b) mechanizm krzywkowy grawitacyjny,
+
+c) mechanizm krzywkowy bezwładnościowy

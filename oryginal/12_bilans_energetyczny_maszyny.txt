@@ -1,0 +1,654 @@
+[STRONA 179]
+12. Bilans energetyczny maszyny
+
+Rozpatrując całkowity czas ruchu maszyny liczony od rozpoczęcia tego ruchu do
+jego zakończenia możemy wyróżnić:
+
+a) rozruch,
+b) ruch ustalony,
+c) wybieg (hamowanie).
+Etapy te zilustrowano na rysunku 184 na przykładzie przebiegu prędkości kątowej
+ω głównego wału maszyny.
+
+1. W okresie rozruchu po każdym cyklu wzrasta prędkość, a więc i energia kine-
+tyczna E maszyny. Dla każdego cyklu w tym okresie
+
+E – E0  >  0,
+
+gdyż praca sił napędowych przewyższa pracę oporów (jej nadmiar powoduje zwięk-
+szanie energii kinetycznej maszyny).
+
+2. W ruchu ustalonym jest po każdym cyklu
+
+E  =  E0,
+
+co oznacza, że dla pełnego cyklu ruchu lub jego wielokrotności praca sił napędowych
+jest równa sumie pracy użytecznej i pracy oporów szkodliwych.
+
+W ramach każdego cyklu ruchu ustalonego możliwe są zmiany energii kinetycznej
+E  i prędkości maszyny, spowodowane np. okresowymi zmianami sił napędowych.
+
+Rys. 184. Okresy ruchu maszyny
+
+[STRONA 180]
+Zmiany te mogą być nieznaczne, np. w maszynach wirnikowych lub duże, np. w jed-
+nocylindrowym czterosuwowym silniku spalinowym. W ruchu ustalonym następują
+wahania prędkości wokół wartości średniej odpowiadającej danym warunkom ruchu
+ustalonego. Ruch maszyny powtarza się przy tym identycznie w każdym cyklu.
+
+3. W okresie wybiegu (hamowania)
+
+E – E0  <  0
+
+mamy do czynienia ze zmniejszającą się prędkością aż do osiągnięcia spoczynku.
+Maszyna zatrzyma się, gdy cała energia ruchu ustalonego zostanie zużyta na pokona-
+nie oporów użytecznych i szkodliwych. W celu skrócenia czasu zatrzymania powięk-
+sza się dodatkowo opory, np. przez zastosowanie hamulca.
+
+12.1. Równanie energii
+
+Ogólnym przeznaczeniem maszyny jest wykonywanie pewnych operacji technolo-
+gicznych, jak w maszynach roboczych, lub przekształcanie energii w silnikach i gene-
+ratorach. Te procesy energetyczne odbywają się w maszynie z uddziałem mechani-
+zmu lub zespołu połączonych ze sobą mechanizmów. Człony w tych układach uczest-
+niczą w transformowaniu i przekazywaniu sił z członów napędzających na człony
+bierne, czyli obciążone siłami oporu. Nie cała jednak praca sił czynnych zostaje wy-
+korzystana do zamierzonych celów użytecznych. Część energii zostaje zużyta na po-
+konanie towarzyszących ruchom oporów tarcia (oporów ośrodka, sił tarcia w parach
+kinematycznych) i rozprasza się w otoczeniu w postaci ciepła, część zaś gromadzi się
+w samym mechanizmie jako energia kinematyczna, a czasem także potencjalna. W
+tym świetle bilans energetyczny maszyny przyjmie ogólną postać:
+
+ED  =  Eu +  ET  ±  EK  ±  EP
+lub
+
+LD  =  Lu +  LT  ±  LK  ±  LP,
+(122)
+
+gdzie: LD – dodatnia praca sił działających na człony mechanizmu (praca dostar-
+
+czona),
+Lu
+– praca oporów technologicznych (praca użyteczna),
+LT
+– praca sił tarcia i innych oporów szkodliwych,
+LK – praca dostarczona na koszt zwiększenia lub zmniejszenia energii kine-
+
+tycznej lub, ujmując rzecz inaczej, praca dostarczona na pokonanie sił
+bezwładności,
+LP
+– praca dostarczona na zwiększenie lub zmniejszennie energii potencjal-
+
+nej (energii grawitacyjnej, sprężystości itp.).
+Z bilansu prac można przejść również do bilansu mocy
+
+ND  =  Nu +  NT  ±  NK ±  NP.
+(123)
+
+Znaczenie poszczególnych indeksów jak we wzorze (122).
+
+[STRONA 181]
+W ramach jednego cyklu ruchu ustalonego całkowita praca  LK  wykorzystana na
+zmianę energii kinetycznej równa się zeru (LK = 0). Również praca  LP  wykorzystana
+na zmianę energii potencjalnej odniesionej tylko do enregii sił grawitacyjnych równa
+sie w takim czasie zeru. Oznacza to, że dla jednego cyklu lub całkowitej liczby cykli
+ruchu ustalonego można równanie (122) i (123) zapisać w postaci
+
+LD  =  LU + LT
+(124)
+
+oraz
+
+ND  =  NU + NT .
+(125)
+
+12.2. Sprawność mechaniczna maszyny
+
+Efektywność wykorzystania pracy sił czynnych w postaci pracy użytecznej może
+być w praktyce bardzo różna. Zwykle określa się ją tzw. sprawnością, przy czym
+ilościową stronę tego zagadnienia ujmuje bezwymiarowy współczynnik sprawności
+wyrażony stosunkiem pracy użytecznej do pracy dostarczonej. W dostatecznie długim
+czasie ruchu ustalonego lub w czasie równym wielokrotności okresu T można współ-
+czynnik sprawności η wyrazić w postaci
+
+η
+η
+=
+=
+E
+E
+
+L
+L
+
+U
+
+D
+
+U
+
+D
+,
+(126)
+
+lub jego współczynnik sprawności chwilowej ηch
+
+ηch
+
+U
+
+D
+
+N
+N
+=
+.
+(127)
+
+Korzystając z równania (124) współczynnik sprawności η można wyrazić również
+w postaci
+
+η
+η
+=
+−
+=
+−
+=
++
+L
+L
+L
+
+L
+L
+
+L
+L
+L
+
+D
+T
+
+D
+
+T
+
+D
+
+u
+
+u
+T
+1
+,
+.
+(128)
+
+Zwróćmy bliższą uwagę na składniki  LT  i  Lu.  Jak już powiedziano,  LT  reprezen-
+tuje pracę oporów ośrodka i sił tarcia w parach kinematycznych. Te ostatnie siły są
+uwarunkowane obciążeniem węzłów wywołanym siłami czynnymi  Fc,  siłami opo-
+rów użytecznych  Fu,  siłami bezwładności  Pb,  siłami ciężkości  G  i inymi siłami
+szczególnymi, jak wciski czy opory wstępne.
+
+Już z tego wyliczenia widać, że zawsze  LT > 0.  Z kolei praca użyteczna  LU  jest
+zwykle zmienna co do wielkości, a w szczególności może osiągać nawet wartość zero
+(bieg luzem).
+
+[STRONA 182]
+Dla wyrażenia skali zaistniałych strat pracy na tarcie (LT) stosuje sie czasem rów-
+nież pojęcie tzw. współczynnika strat (φ) określonego stosunkiem pracy sił tarcia do
+pracy dostarczonej
+
+ϕ = L
+
+L
+
+T
+
+D
+
+.
+(129)
+
+Po podzieleniu równania (124) przez  LD  otrzymamy
+
+1
+1
+=
++
+=
++
+L
+L
+
+L
+L
+
+U
+
+D
+
+T
+
+D
+
+lub
+.
+η
+ϕ
+
+Nietrudno zauważyć, że
+
+0 < η < 1   i   0 < φ < 1.
+
+Ruch maszyny jest możliwy tylko wtedy, gdy η > 0. Przypadek η < 0 oznacza
+samohamowność, czyli brak ruchu.
+
+Jeżeli możliwy jest ruch maszyny, to jej sprawność zależy od bardzo wielu czynni-
+ków, między innymi – co trzeba podkreślić – również od prędkości jej ruchu i obcią-
+żenia. Wzrost prędkości przy tym samym obciążeniu powoduje, ze względu na wzrost
+sił bezwładności, spadek sprawności, wzrost zaś obciążenia (praca użyteczna LU) przy
+tej samej prędkości – zrozumiały wzrost sprawności.
+
+Współczynnik sprawności maszyny można określić względnie dokładnie jedynie
+w wyniku bezpośredniego pomiaru dwóch spośród trzech składników pracy  LD,  LU,
+LT  lub mocy  ND,  NU,  NT .  Pomiary tych elementów to oddzielne i złożone zagadnie-
+nie, wymagajace oprzyrządowania, a często i pomysłowości. Współczynnikiem spraw-
+ności maszyny interesujemy się jednak już w fazie jej projektowania, dążąc do utrzy-
+mania tego wskaźnika w możliwie maksymalnych granicach wartości. Należy pamię-
+tać, że o całkowitej sprawności maszyny decydują sprawności poszczególnych me-
+chanizmów składowych, przy czym, wpływ sprawności mechanizmów składowych na
+wynik końcowy zależy od struktury samej maszyny, czyli po prostu od sposobu połą-
+czenia tych mechanizmów.
+
+Sprawność maszyny o szeregowym połączeniu mechanizmów
+Niech rozpatrywana maszyna składa się z  n  mechanizmów połączonych ze sobą
+szeregowo (rys. 185). W takim przypadku praca użyteczna  (LU)  każdego poprzednie-
+go mechanizmu jest pracą sił napędowych  (LD)  każdego następnego. Sprawności
+poszczególnych mechanizmów można więc przedstawić w postaci:
+
+η
+η
+η
+1
+2
+1
+2
+
+1
+1
+=
+=
+=
+
+−
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+U
+
+D
+
+U
+
+U
+
+n
+
+U
+
+U
+
+n
+
+n
+,
+,
+,
+.
+K
+(130)
+
+Ponieważ całkowita sprawność maszyny wynosi u nas
+
+[STRONA 183]
+Rys. 185. Rysunek pomocniczy do wyznaczania sprawności maszyny
+
+przy połączeniu szeregowym podzespołów
+
+η =
+
+L
+
+L
+
+U
+
+D
+
+n ,
+
+otrzymamy po wykorzystaniu (130) i przekształceniach
+
+η = η1·η2...ηn
+lub krótko
+
+η
+η
+= ∏
+i.
+(131)
+
+Sprawność maszyny o równoległym połączeniu mechanizmów
+Czysty przypadek równoległego połączenia mechanizmów w maszynie przedsta-
+wiono obrazowo na rysunku 186.
+
+Jeżeli przez ki oznaczyć współczynniki rozpływu mocy, przy czym
+
+ki =
+∑
+1,
+
+to  LDi = LD·ki  oraz  LUi = LU·ki·ηi
+
+Z rysunku wynika, że
+
+L
+L
+L
+k
+U
+U
+D
+i
+i
+i
+=
+=
+⋅
+⋅
+∑
+∑
+η .
+
+a więc całkowitą sprawność η  można wyrazić
+
+η
+η
+=
+=
+⋅
+⋅
+∑
+L
+L
+
+L
+k
+L
+
+U
+
+D
+
+D
+i
+i
+
+D
+
+,
+
+[STRONA 184]
+Rys. 186. Rysunek pomocniczy do wyznaczania sprawności maszyny przy równoległym połączeniu
+
+jej podzespołów
+
+czyli
+
+η
+η
+=
+⋅
+∑ki
+i.
+ (132)
+
+Ze wzoru (132) wynika, że sprawność ogólna maszyny przy równoległym połącze-
+niu mechanizmów zależy w znacznej mierze od samego rozdziału strumienia energii
+w maszynie. Należy zaznaczyć, że omówiony „czysty przypadek równoległego połą-
+czenia mechanizmów” w maszynie występuje zwykle rzadko, a z reguły mamy do
+czynienia z przypadkami połączeń szeregowo-równoległych, które już jednak nie wy-
+magają oddzielnego omawiania.
+
+12.3. Określanie sprawności mechanizmów
+
+Jak już powiedziano, do oceny współczynnika sprawności całej maszyny w fazie
+jej projektowania niezbędna jest znajomość sprawności poszczególnych mechanizmów
+składowych.
+
+Teoretyczne określenie współczynnika sprawności, nawet najprostszego mechani-
+zmu, jest zwykle kłopotliwe i możliwe do wykonania tylko z określonym przybliże-
+niem. Ogólna metoda rozwiązywania postawionego zagadnienia jest właściwie pro-
+sta, bo, jak sugerują przeprowadzone już rozważania, polega na wyznaczeniu pracy
+
+[STRONA 185]
+Rys. 187. Siły oddziaływania w parze postępowej z uwzględnieniem tarcia
+
+lub mocy doprowadzonej do maszyny oraz pracy lub mocy traconej na pokonanie
+oporów nieużytecznych. Najbardziej uciążliwe jest właśnie ustalenie tych ostatnich
+elementów. Określenie mocy traconej już tylko w parach kinematycznych wymaga,
+nawet przy założeniu licznych uproszczeń, przeprowadzenia gruntownej analizy kine-
+matycznej i kinetostatycznej. Ilustrują to następujące proste przykłady.
+
+Moc traconą na pokonanie oporów tarcia w niższej parze postępowej złożonej
+z członów  k  i  l  (rys. 187) można wyrazić wzorem
+
+NTp  =  Tkl·vkl  =  Pkl
+
+T sin ρ· vkl ,
+
+dla pary obrotowej zaś (rys. 188)
+
+NTo  =  Mkl
+
+T·ωkl  =  Pkl
+
+T ·h·ωkl  =  Pkl·μ'·r·ωkl
+Występujące w tych wzorach siły należy wyznaczyć, zakładając przewidywany
+stan obciążeń układu, prędkości względne zaś – przyjmując przewidywany ruch ogni-
+wa głównego. Czyniąc odpowiednie założenia, można te parametry wyznaczyć korzy-
+stając ze stosownych metod. Należy przy tym pamiętać, że operacje takie należy pro-
+wadzić dla różnych położeń rozpatrywanego mechanizmu.
+
+W praktyce, w niektórych przypadkach stosowania rozwiązań typowych, np. łoży-
+ska, zazębienia, można stosować katalogowe sprawności odpowiednich węzłów, sam
+zaś proces określenia współczynnika sprawności mechanizmu przeprowadzać prościej
+metodami opracowanymi specjalnie dla danego typu mechanizmów.
+
+Dalej omówiono przykłady takich nietypowych metod.
+Przykładowa metoda określania współczynnika sprawności mechanizmu dźwi-
+gniowego
+
+Należy wyznaczyć chwilową sprawnośc popularnego mechanizmu korbowo-wo-
+dzikowego (rys. 189) po założeniu, że jest obciążony tylko momentem czynnym Mc
+i siłą bierną  S.
+
+[STRONA 186]
+Rys. 188. Siły oddziaływania w parze obrotowej z uwzględnieniem tarcia
+
+Zauważmy tu, że moc dostarczoną do mechanizmu można wyrazić następująco
+
+ND  =  Mc·ω1.
+
+W warunkach idealnych ta sama moc byłaby odebrana w postaci mocy użytecznej
+NU
+
+' , a więc
+
+NU
+
+'   =  ND,
+
+przy czym
+
+NU
+
+'   =  S·v34.
+
+W rzeczywistości moc użyteczna NU będzie, jak wiadomo, pomniejszona o straty spo-
+wodowane tarciem i można ją wyrazić w postaci
+
+NU   =  ST·v34.
+
+Uwzględniając te spostrzeżenia, szukaną sprawność układu można przedstawić w
+następującej formie
+
+η
+ω
+ch
+
+U
+
+D
+
+T
+
+c
+
+T
+T
+N
+N
+
+S
+v
+M
+
+S
+v
+S v
+
+S
+
+S
+=
+=
+⋅
+
+⋅
+=
+⋅
+⋅
+=
+34
+
+1
+
+34
+
+34
+.
+
+W ten sposób sprawność badanego mechanizmu udało się wyrazić stosunkiem sił,
+z których jedna  S  jest siłą równoważącą dany moment  Mc  wyznaczoną bez uwzględ-
+nienia tarcia w parach kinematycznych (rys. 189b), druga zaś  ST  taką samą siłą
+wyznaczoną z uwzględnieniem tarcia (rys. 189c).
+
+[STRONA 187]
+Stosunek tych sił wyraża w tym przypadku chwilową sprawność mechanizmu,
+a więc sprawność w danym jego położeniu. Powtarzając podobne operacje dla kolej-
+nych położeń, otrzymalibyśmy przebieg zmian chwilowej sprawności w funkcji kąta
+obrotu korby. Taki przykładowy przebieg ηch(φ) dla danych  l1 = 500 mm,  l2 = 1000
+mm,  dA  =  dB  =  30 mm,  dC = 20 mm  oraz μ = 0,1 przedstawiono na rys. 190. Przy
+okazji należy zwrócić uwagę na to, że dla tego samego mechanizmu, lecz przy czyn-
+nej sile S przebieg sprawności byłby zupełnie odmienny. Tu wystąpiłyby już, oprócz
+dodatnich wartości, także  η = 0  i  η < 0,  co świadczy o istnieniu zakresów samoha-
+mowności.
+
+Rys. 190. Przykładowy przebieg sprawności chwilowej ηch
+
+Rys. 189. Przykład wyznaczania sprawności mechanicznej układu korbowo-wodzikowego:
+a) schemat mechanizmu z naniesionymi kierunkami sił, b) plan sił bez uwzględnienia tarcia,
+
+c) plan sił z uwzględnieniem tarcia
+
+[STRONA 188]
+Przykłady określania sprawności mechanizmu krzywkowego
+Rozpatrzmy mechanizm krzywkowy (rys. 191), w którym popychacz (3) jest napę-
+dzany siła oddziaływania  P23  oraz obciążony zadaną siłą bierną S. Zauważmy, że
+gdyby założyć brak tarcia w parach kinematycznych dla pokonania zadanej siły  S
+należy w punkcie  E  obciążyć popychacz (3) siłą  P23  (rys. 191b). W warunkach
+rzeczywistych (przy znanych kątach tarcia  ρB, ρD i ρE) w punkcie E działać będzie
+siła P23
+
+T  (rys. 191c). Jak wiadomo
+
+η = N
+
+N
+
+u
+
+D
+
+,
+
+przy czym
+
+Nu  =  S·v3.
+
+Moc dostarczoną ND można określić wzorem
+
+ND  =  M2
+
+T·ω2.
+
+lub pomijając tarcie w parze obrotowej O
+
+ND  =  P23
+
+T·v3 cos (α + ρE).
+
+Rys. 191. Określenie sprawnośi mechanicznej mechanizmu krzywkowego: a) schemat mechanizmu
+
+z naniesionymi kierunkami sił, b) plan sił bez tarcia, c) plan sił z tarciem
+
+[STRONA 189]
+Po podstawieniu otrzymamy
+
+η
+
+α
+ρ
+=
+
++
+
+S
+
+PT
+
+E
+23 cos (
+)
+
+.
+
+Otrzymano w ten sposób wartość chwilową sprawności odpowiadającą rozpatry-
+wanemu położeniu mechanizmu. Ogólnie sprawność jest funkcją położenia. Aby otrzy-
+mać pełny zapis, należy określić związek  P23
+
+T = f (S, x)  i podstawić do ostatniego
+wzoru.

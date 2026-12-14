@@ -1,0 +1,24 @@
+[STRONA 135]
+III. DYNAMIKA
+
+8. Wprowadzenie
+
+W dziale dynamika mechanizmów i maszyn rozpatruje się związki między para-
+metrami kinematycznymi (przemieszczenia, prędkości, przyspieszenia) a masami czło-
+nów i działającymi na nie siłami. Posługując się takimi związkami, wyrażonymi zwykle
+w postaci równań różniczkowych, można rozwiązywać dwie podstawowe grupy zaga-
+dnień:
+
+– wyznaczanie sił wymuszających określone prawo ruchu mechanizmu,
+– określanie prawa ruchu mechanizmu przy zadanym stanie jego obciążenia.
+Mniej ambitnymi, choć w praktyce ważnymi, zagadnieniami (omówionymi w tym
+dziale) jest określanie sił oddziaływania w parach kinematycznych ruchomych me-
+chanizmów z uwzględnieniem zjawiska tarcia, określanie sprawności mechanizmów
+itp.
+
+Przy rozwiązywaniu większości zagadnień inżynierskich zakłada się zwykle dla
+uproszczenia, że człony mechanizmów są elementami sztywnymi o wymiarach zde-
+terminowanych oraz bez luzów w parach kinematycznych. Należy jednak zwrócić
+uwagę, że różnice między wynikami uzyskanymi przy tych założeniach a występują-
+cymi w układach rzeczywistych, mogą w wypadkach szczególnych okazać się nie do
+pominięcia.

@@ -1,0 +1,1175 @@
+[STRONA 69]
+4. Metody analityczne
+
+W metodach analitycznych dąży się do uzyskania algebraicznych związków okreś-
+lających położenia członów mechanizmu i torów punktów związanych z członami
+w funkcji czasu lub parametru położenia członu czynnego. Odpowiednie związki na
+określenie prędkości i przyspieszenia uzyskuje się zwykle na drodze odpowiedniej
+obróbki (różniczkowanie) funkcji położenia. Te niezbędne funkcje położenia można
+uzyskać różnymi metodami, dobieranymi stosownie do analizowanego obiektu. Naj-
+częściej stosuje się wtedy tzw. metodę zapisu wektorowego.
+
+4.1. Metoda zapisu wektorowego
+
+Metoda zapisu wektorowego polega na zastępowaniu łańcucha kinematycznego
+członów mechanizmu odpowiednim łańcuchem wektorowym. Przykłady takich zabie-
+gów przedstawiono na rys. 74. Warunek zamykania się takich wieloboków wektoro-
+wych można zapisać w postaci
+
+li =
+∑
+0
+(44)
+
+lub
+
+lix =
+∑
+0,
+
+liy =
+∑
+0,
+(45)
+
+W równaniach (45)  lix  i  liy  oznaczają rzuty wektorów na osie  x i y  układu
+współrzędnych. Jeżeli wprowadzić jednolitą umowę co do oznaczeń i odkładania ką-
+tów kierunkowych kolejnych wektorów, to rzuty  lix  i  liy  można wyrazić ogólnie:
+
+lix  =  li cos αi,
+
+liy  =  li sin αi.
+
+(46)
+
+Związki określające prędkość i przyspieszenie można otrzymać z równań (45)
+w wyniku ich różniczkowania względem czasu
+
+[STRONA 70]
+d
+
+d
+
+l
+
+t
+
+ix
+∑
+= 0,
+
+d
+
+d
+
+l
+
+t
+
+iy
+∑
+= 0
+
+(47)
+
+oraz
+
+d
+
+d
+
+2l
+t
+
+ix
+2
+0
+∑
+=
+,
+
+d
+
+d
+
+2l
+t
+
+ix
+2
+0
+∑
+=
+.
+
+(48)
+
+W celu zilustrowania tej metody rozpatrzymy analizę czworoboku przegubowego.
+
+Rys. 74. Zastępowanie łańcuchów kinematycznych łańcuchami wektorowymi:
+
+a) przykłady mechanizmów, b) łańcuchy wektorowe
+
+[STRONA 71]
+4.1.1. Analiza czworoboku przegubowego
+Niech będzie dany czworobok  ABCD  (rys. 75) o znanych długościach członów
+l1, l2, l3 i l4  oraz prędkości kątowej  ω2  członu czynnego. Należy określić położenia,
+prędkości i przyspieszenia wszystkich członów.
+
+Przyjmijmy układ współrzędnych  x0y,  a człony mechanizmu zastąpmy przez od-
+powiednie wektory  l1, l2, l3 i l4.  Równanie (44) wektorowe wieloboku w tym kon-
+kretnym przypadku ma postać
+
+l
+l
+l
+l
+1
+2
+3
+4
+0
++
++
++
+=
+,
+(49)
+
+natomiast równania (45) przy wprowadzonych oznaczeniach kątów φi
+
+l1 + l2 cos φ2 + l3 cos φ3 + l4 cos φ4  =  0,
+
+l2 sin φ2 + l3 sin φ3 + l4 sin φ4  =  0.
+(50)
+
+Podstawiamy
+
+a  =  l1 + l2 cos φ2,
+
+b  =  l2 sin φ2.
+
+Po podniesieniu do kwadratu i dodaniu stronami otrzymamy wtedy
+
+a2 + b2 + 2al3 cos φ3 + 2bl3 sin φ3 + l3
+
+2 + l4
+2  = 0.
+(51)
+
+Po podzieleniu zależności (51) przez  2al3  i oznaczeniu
+
+Rys. 75. Rysunek pomocniczy do analitycznego badania parametrów ruchu
+
+czworoboku przegubowego
+
+[STRONA 72]
+A
+a
+b
+l
+l
+al
+=
++
++
++
+2
+2
+3
+2
+3
+2
+
+3
+2
+  oraz  B
+b
+a
+=
+
+otrzymano
+
+A + cos φ3 + B sin φ3  =  0,
+
+a następnie
+
+(1 + B2) + cos2 φ3 + 2A cos φ3 + (A2 + B2)  =  0.
+(52)
+
+Po podstawieniu danych liczbowych można z zależności (52) wyznaczyć kąty  φ3.
+Dla oznaczonych wartości  φ3  i założonej wartości  φ2  wartość kąta  φ4  wyznaczy-
+my z zależności (50)
+
+cos φ4 =
+
+l
+l
+l
+l
+
+1
+2
+2
+3
+3
+
+4
+
++
++
+−
+cos
+cos
+ϕ
+ϕ
+
+(53)
+
+Znając położenie członów rozpatrywanego czworoboku przegubowego można przys-
+tąpić do wyznaczenia prędkości i przyspieszeń. Po zróżniczkowaniu równań położeń
+(50) otrzymano
+
+ω2l2 sin φ2  +  ω3l3 sin φ3  +  ω4l4 sin φ4  =  0,
+
+ω2l2 cos φ2  +  ω3l3 cos φ3  +  ω4l4 cos φ4  =  0,
+
+(54)
+
+gdzie ω
+ϕ
+ω
+ϕ
+ω
+ϕ
+2
+2
+3
+3
+4
+4
+=
+=
+=
+d
+
+d
+
+d
+
+d
+
+d
+
+d
+t
+t
+t
+,
+,
+.
+
+Obracając układ współrzędnych o kąt φ3 otrzymamy dla pierwszego z równań (54)
+
+ω2 l2 sin (φ2 – φ3)  +  ω3 l3 sin (φ3 – φ3)  +  ω4 l4 sin (φ4 – φ3) =   0.
+
+Składnik ω3 l3 sin (φ3 – φ3) jest oczywiście równy zeru, więc
+
+ω
+ϕ
+ϕ
+ϕ
+ϕ
+4
+2
+2
+3
+
+4
+4
+3
+= −
+−
+−
+l
+l
+
+sin(
+)
+sin(
+) .
+(55)
+
+Analogicznie, obracając układ współrzędnych o kąt  φ4,  dla drugiego z równań
+(54) otrzymamy
+
+ω
+ϕ
+ϕ
+ϕ
+ϕ
+3
+2
+2
+4
+
+3
+3
+4
+= −
+−
+−
+l
+l
+
+sin(
+)
+sin(
+)
+(56)
+
+W celu uzyskania przyspieszeń kątowych członów zróżniczkowano zależności (55)
+oraz (56) i uzyskano
+
+[STRONA 73]
+Rys. 76. Rysunek pomocniczy do analizy mechanizmu jarzmowego
+
+ε
+ω
+ϕ
+ϕ
+ω
+ϕ
+ϕ
+ϕ
+ϕ
+4
+2
+2
+2
+2
+3
+3
+2
+3
+4
+3
+
+4
+4
+3
+=
+−
++
+−
+−
+l
+l
+l
+cos(
+)
+cos(
+)
+sin(
+)
+,
+
+ε
+ω
+ϕ
+ϕ
+ω
+ϕ
+ϕ
+ω
+ϕ
+ϕ
+3
+2
+2
+2
+2
+4
+3
+2
+3
+3
+4
+4
+2
+4
+
+3
+3
+4
+=
+−
++
+−
++
+−
+l
+l
+l
+l
+cos(
+)
+cos(
+)
+sin(
+)
+.
+
+(57)
+
+Przedstawiona metoda zapisu funkcji położenia i jej obróbki nadaje się do stoso-
+wania w całej grupie mechanizmów dźwigniowych.
+
+4.2. Metoda klasyczna
+
+Czasem potrzebną funkcję położenia można otrzymać zapisując określone związki
+wprost z rysunku. Niech np. będzie dany mechanizm jarzmowy (rys. 76). Zakładając,
+że członem czynnym jest tu korba AB, należy określić prędkość kątową ω3 i przyspie-
+szenie ε3 jarzma (3).
+
+Rzutując długość r korby AB i zmienną długość jarzma BC na linię AC ustalimy
+zależność między znanym w dowolnej chwili kątem α obrotu korby i kątem φ
+
+tg
+sin
+
+cos
+,
+ϕ
+α
+
+α
+=
++
+
+r
+e
+r
+(58)
+
+[STRONA 74]
+Po wprowadzeniu
+
+λ = e
+
+r
+
+przepiszemy (58) w postaci
+
+tg
+sin
+
+cos
+,
+ϕ
+α
+λ
+α
+=
++
+(59)
+
+stąd
+
+ϕ
+α
+λ
+α
+=
++
+arctg
+sin
+
+cos
+.
+(60)
+
+Zależnie od wartości λ otrzymujemy mechanizm z jarzmem obrotowym lub waha-
+dłowym. Dla jarzma wahadłowego φ < 90°, (tg φ < ∞) mianownik zależności (59)
+
+λ + cos α  ≠  0,
+
+więc
+
+λ  >  1.
+
+Podobnie dla jarzma obrotowego
+
+λ  <  1 , tzn.  e  <  r.
+
+Po zróżniczkowaniu zależności (58) przy założeniu, że (dα/dt) = ω2 i (dφ/dt) = ω3,
+otrzymano
+
+ω
+ω
+α
+α
+α
+α
+
+ϕ
+3
+2
+
+2
+
+2
+2
+=
++
++
++
+r e
+r
+r
+e
+r
+(
+cos )cos
+sin
+(
+cos )
+
+cos
+
+lub po przekształceniu
+
+ω
+ω
+α
+
+α
+3
+2
+2
+2
+2
+=
++
+
++
++
+r
+r r
+e
+
+e
+er
+r
+
+(
+cos )
+
+cos
+oraz
+
+ω
+ω
+λ
+α
+λ
+α
+λ
+3
+2
+2
+1
+
+1
+2
+=
++
+
++
++
+
+cos
+cos
+
+.
+(61)
+
+Różniczkując powtórnie zależność (61), znajdujemy wzór określający przyspie-
+szenie kątowe jarzma
+
+ε
+ω
+λ
+λ
+α
+λ
+α
+λ
+
+ε
+λ
+α
+λ
+α
+λ
+3
+2
+2
+2
+
+2 2
+2
+2
+1
+1
+2
+1
+1
+2
+=
+−
++
++
+
++
++
++
++
+
+(
+)sin
+(
+cos
+)
+
+cos
+cos
+
+.
+(62)
+
+Jeżeli  ω2 = const,  ε2= 0,  to otrzymamy oczywiście
+
+[STRONA 75]
+Rys. 77. Założenia do macierzowego zapisu położenia punktu E w układzie 0 x0 y0
+
+ε
+ω
+λ
+λ
+α
+λ
+α
+λ
+2
+2
+2
+2
+
+2 2
+1
+1
+2
+=
+−
++
++
+
+(
+)sin
+(
+cos
+)
+
+.
+(63)
+
+4.3. Metoda macierzowa
+
+Metodę macierzową, stosowaną zwłaszcza przy wykorzystywaniu współczesnych
+środków obliczeniowych, zilustrujemy na przykładzie analizy łańcuchów kinematycz-
+nych otwartych. Problemy analizy łańcuchów otwartych pojawiają się najczęściej przy
+badaniach manipulatorów. Przedstawioną niżej metodę można jednak zastosować
+w równym stopniu do badania łańcuchów zamkniętych.
+
+Niech będzie więc dany płaski łańcuch kinematyczny otwarty złożony z czterech
+członów tworzących kolejno ze sobą tylko pary obrotowe (rys. 77). Stwierdzając, że
+ruchliwość tego łańcucha wynosi W = 3, przyjmijmy, że jego jednobieżność uzyskuje
+się w wyniku zadanych ruchów względnych  ω10, ω21 i ω32. Przyjmijmy innymi sło-
+wy, że kąty φ10, φ21 i φ32 są określonymi funkcjami czasu. Załóżmy dalej, że znane są
+parametry geometryczne łańcucha (długość członów l1 i l2 oraz współrzędne xE3 i yE3
+punktu E, związanego na sztywno z członem (3). Przy takich założeniach należy okre-
+ślić trajektorię punktu E3 w układzie podstawy O. Zadanie to można sprowadzić do
+określenia współrzędnych punktu E3 w układzie podstawy, czyli xEO i yEO.
+
+Wprowadźmy układy pomocnicze  x1O1y1,  x2O2y2  i  x3O3y3  związane z kolejnymi
+członami i wyraźmy położenie punktu E w tych układach. Na podstawie rysunku 77
+otrzymamy [4]
+
+[STRONA 76]
+xE2  =  xE3 cos φ32  –  yE3 sin φ32  +  l2,
+
+yE2  =  xE3 sin φ32  +  yE3 cos φ32 ,
+
+(64)
+
+xE1  =  xE2 cos φ21  –  yE2 sin φ21  +  l1,
+
+yE1  =  xE2 sin φ21  +  yE2 cos φ21 ,
+
+(65)
+
+xE0  =  xE1 cos φ10  –  yE1 sin φ10 ,
+
+yE0  =  xE1 sin φ10  +  yE1 cos φ10 ,
+
+(66)
+
+Mamy w ten sposób sześć równań z sześcioma niewiadomymi. Po rozwiązaniu
+tych równań można między innymi otrzymać szukane xE0 i yE0. Dla ułatwienia tego
+zadania oraz uproszczenia zapisów dogodnie jest przejść na zapis macierzowy.
+
+W tym celu przepiszmy jeszcze raz układ równań (64) uzupełniony tożsamością 1 = 1
+
+xE2  =  xE3 cos φ32  –  yE3 sin φ32  +  l2,
+
+xE2  =  xE3 sin φ32  +  yE3 cos φ32  +  0,
+(66a)
+
+1 =
+1 · 0
++
+1 · 0
++ 1.
+
+Układ równań (66a) można zapisać w postaci
+
+x
+y
+
+l
+x
+y
+
+E
+
+E
+
+E
+
+E
+
+2
+
+2
+
+32
+32
+2
+
+32
+32
+
+3
+
+3
+1
+0
+0
+0
+1
+1
+
+⎡
+
+⎣
+
+⎢
+⎢
+⎢
+
+⎤
+
+⎦
+
+⎥
+⎥
+⎥
+
+=
+
+−
+⎡
+
+⎣
+
+⎢
+⎢
+⎢
+
+⎤
+
+⎦
+
+⎥
+⎥
+⎥
+
+⎡
+
+⎣
+
+⎢
+⎢
+⎢
+
+⎤
+
+⎦
+
+⎥
+⎥
+⎥
+
+cos
+sin
+sin
+cos
+.
+ϕ
+ϕ
+ϕ
+ϕ
+(67)
+
+Łatwo to sprawdzić dokonując mnożenia. Na tej zasadzie, po wprowadzeniu oznaczeń:
+
+T32 =
+
+cos
+sin
+
+sin
+cos
+ϕ
+ϕ
+
+ϕ
+ϕ
+
+32
+32
+2
+
+32
+32
+0
+0
+0
+1
+
+−
+⎡
+
+⎣
+
+⎢
+⎢
+⎢
+
+⎤
+
+⎦
+
+⎥
+⎥
+⎥
+
+l
+
+T21 =
+
+cos
+sin
+sin
+cos
+ϕ
+ϕ
+ϕ
+ϕ
+
+21
+21
+1
+
+21
+21
+0
+0
+0
+1
+
+−
+⎡
+
+⎣
+
+⎢
+⎢
+⎢
+
+⎤
+
+⎦
+
+⎥
+⎥
+⎥
+
+l
+
+T10 =
+
+cos
+sin
+sin
+cos
+ϕ
+ϕ
+
+ϕ
+ϕ
+
+10
+10
+
+10
+10
+
+0
+0
+0
+0
+1
+
+−
+⎡
+
+⎣
+
+⎢
+⎢
+⎢
+
+⎤
+
+⎦
+
+⎥
+⎥
+⎥
+
+[STRONA 77]
+oraz
+
+r
+; r
+; r
+; r
+E
+
+E
+
+E
+E
+
+E
+
+E
+E
+
+E
+
+E
+E
+
+E
+
+E
+
+x
+y
+
+x
+y
+
+x
+y
+
+x
+y
+3
+
+3
+
+3
+2
+
+2
+
+2
+1
+
+1
+
+1
+0
+1
+1
+1
+1
+=
+
+⎡
+
+⎣
+
+⎢
+⎢
+⎢
+
+⎤
+
+⎦
+
+⎥
+⎥
+⎥
+
+=
+
+⎡
+
+⎣
+
+⎢
+⎢
+⎢
+
+⎤
+
+⎦
+
+⎥
+⎥
+⎥
+
+=
+
+⎡
+
+⎣
+
+⎢
+⎢
+⎢
+
+⎤
+
+⎦
+
+⎥
+⎥
+⎥
+
+=
+
+⎡
+
+⎣
+
+⎢
+⎢
+⎢
+
+⎤
+
+⎦
+
+⎥
+⎥
+⎥
+
+można zapisać równania (64), (65), (66) w postaci
+
+rE2  =  T32 rE3,
+(68)
+
+rE1  =  T21 rE2,
+(69)
+
+rE0  =  T10 rE1,
+(70)
+
+lub po podstawieniu
+
+rE0  =  T10T21T32 rE3.
+(71)
+
+Po wykonaniu mnożenia z zapisu (71) otrzymamy
+
+xE0  =  xE3 cos φ30  –  yE3 sin φ30  +  l2 cos φ20  +  l1 cos φ10,
+
+yE0  =  yE3 sin φ30  –  xE3 cos φ30  +  l2 sin φ20  +  l1 sin φ10,
+
+(72)
+
+gdzie:
+φ30  =  φ32 + φ20,
+φ20  =  φ21 + φ10.
+
+Dokładnie ten sam wynik (72) otrzymalibyśmy w wyniku rozwiązania układu rów-
+nań (64), (65) i (66) przy znacznie większym nakładzie pracy. Różnice na korzyść
+metod macierzowych ujawniają się ze szególną siłą, zwłaszcza podczas badania łań-
+cuchów przestrzennych.
+
+Trzeba podkreślić, że na podstawie zapisów (71) lub (72) można określić położe-
+nia dowolnych dwóch punktów związanych z członem (3), a więc można określić
+
+Rys. 78. Ilustracja do macierzowego zapisu łańcucha zamkniętego: a) schemat mechanizmu,
+
+b) podział na łańcuchy otwarte
+
+[STRONA 78]
+położenie członu (3). Podobnie można określić położenia pozostałych członów łańcu-
+cha, a więc również ich położenia wzajemne.
+
+Omówiona metoda nadaje się również do rozwiązywania układów kinematycz-
+nych zamkniętych. Droga wiedzie przez podział łańcucha zamkniętego na łańcuchy
+otwarte w wyniku rozłączania określonych par kinematycznych. Na przykład badając
+czworobok przegubowy ABCD (rys. 78a) można wyróżnić dwa łańcuchy kinematycz-
+ne otwarte ABC3 i ADC4 powstałe po rozłączeniu pary C (rys. 78b). Dla każdego
+składowego łańcucha otwartego należy określić odpowiednie współrzędne położenia
+elementów odpowiednich członów i zapisać warunki zamykania. Na przykład dla przy-
+toczonego czworoboku przegubowego, przy jego podziale jak na rys.78, warunki za-
+mykania przyjęłyby postać
+
+xC4  =  xC3,
+
+yC4  =  yC3.
+
+(73)
+
+Otrzymane w ten sposób układy równań umożliwiaja określenie interesujących
+nas parametrów położenia badanego mechanizmu. Jest to jedna z wielu proponowa-
+nych metod.
+
+Bardzo skuteczną i godną polecenia jest metoda polegająca na podziale badanego
+mechanizmu na grupy członów (grupy Assura) i człony czynne. Opracowane dla po-
+szczególnych grup zapisy macierzowe [10] umozliwiaja również (w sposób niemal
+schematyczny) zapis funkcji położenia dla dowolnego płaskiego mechanizmu dźwi-
+gniowego.
+
+Dysponując zapisem funkcji położenia można otrzymać następnie poszukiwane
+funkcje prędkości i przyspieszeń poprzez odpowiednią ich obróbkę (różniczkowanie
+po czasie).

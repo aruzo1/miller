@@ -1,0 +1,809 @@
+[STRONA 162]
+11. Tarcie w parach kinematycznych
+
+Wyznaczając siły oddziaływaia w parach kinematycznych zakładano, jak dotych-
+czas, idealne warunki współpracy półpar członów układów mechanicznych, a więc
+w obliczeniach nie uwzględniono oporów w postaci tzw. sił tarcia, występujących
+w ruchu względnym członów. W rzeczywistości założenie takie jest często niedopu-
+szczalne, gdyż różnice wynikające z faktu istnienia sił tarcia mogą być znaczne. Mogą
+one na ogół dotyczyć zarówno modułów sił, jak i linii ich działanmia. Innymi słowy,
+tarcie ma wpływ na rozkłady sił oddziaływania, na wartości sił i momentów równo-
+ważących, na sprawność i zużycie. Tarcie w technice jest na ogół zjawiskiem niepo-
+żądanym i dąży się do jego zmniejszania. Są jednak przypadki, gdzie siły tarcia wyko-
+
+Tabela 10
+
+[STRONA 163]
+rzystuje się z pożytkiem (np. hamulce, sprzęgła i przekładnie cierne). Podjęty temat
+tarcia rozpatrzymy w aspekcie jego wpływu na siły w parach kinematycznych. Rozpo-
+czynając od krótkiego przypomnienia wiadomości elementarnych, w tabeli 10 zesta-
+wiono podstawowe pojęcia i podziały. W tabeli tej zaakcentowano, za pomocą dodat-
+kowych ramek (linia przerywana) przedmiot i kierunek naszych zainteresowań. Pozo-
+stając dalej przy tarciu suchym technicznym, zwróćmy uwagę na złożoność zjawiska.
+Objawia się ono oporem notowanym przy ruchu względem dwóch ciał pozostających
+ze sobą w kontakcie (rys. 168). Opór ten jest pochodzenia fizykomechanicznego i
+zależy od wielu czynników. Aby nawiązać do podstawowych pojęć z tego zakresu,
+rozpatrzmy punktowy styk dwóch ciał (1) i (2) (rys. 169a). Niech będzie człon (2)
+dociskany do członu (1) z siłą Q i poddany działaniu siły F. W wyniku takiego obcią-
+żenia w punkcie styku pojawiaja się dwie siły tarcia  T12  i  T21,  przy czym
+
+T
+T
+12
+21
+= −
+.
+
+Ogólnie  0 < Tij < Tij,  przy czym, zgodnie z przyjętym i wykorzystywanym w
+technice prawem Coulomba-Amontosa,
+
+Tij = μ·Q.
+(111)
+
+Wartość współczynnika tarcia μ zależy od rodzaju stykających się ciał, stanu ich
+powierzchni, temperatury, ale również, co się często pomija, od nacisków jednostko-
+wych p, prędkości ruchu względnego  v, czasu styku itd. Przykłady charakterów prze-
+biegów niektórych zależności uzyskanych podczas badania wybranych par trących
+przedstawiono na rys. 170.
+
+Wróćmy ponownie do rysunku 169. W wyniku pojawienia się podczas ruchu siły
+tarcia T12, całkowita siła oddziaływania P
+P
+T
+n
+12
+12
+12
+=
++
+ tworzy z normalną  n–n  w
+punkcie styku kąt tarcia ρ (tg ρ = μ). Zakładając, że można rozpatrywać dowolny
+kierunek ruchu względnego v21, w celu opisania kierunku siły oddziaływania P12
+
+T oraz
+ruchu członu przy danym obciążeniu i współczynniku tarcia, stosuje się pojęcie tzw.
+stożka tarcia o kącie wierzchołkowym 2ρ (rys. 169b). Jeżeli linia działania sił ze-
+wnętrznych działających na człon (2)  ( P
+Q
+F
+=
++
+)  będzie przebiegać przez wierz-
+chołek i wewnątrz tego stożka (α < ρ), to występuje tarcie nierozwinięte, charaktery-
+
+Rys. 168. Ilustracja zjawiska siły tarcia
+
+[STRONA 164]
+Rys. 169. Ilustracja pojęć z dziedziny tarcia: a) siła tarcia i kąt tarcia, b) strefa tarcia i stożek tarcia
+
+Rys. 170. Przebiegi zmian współczynnika tarcia μ:
+
+ a) μ(v), b) μ(p), c) μ(Ra)
+
+zujące się brakiem ruchu względnego; gdy
+linia działania siły zewnętrznej P pokrywa
+się z jedną z tworzaących pobocznicy stoż-
+ka (α = ρ), wówczas zachodzi równowaga
+(brak ruchu lub ruch jednostajny) i wreszcie,
+gdy linia ta przebiega poza stożkiem tarcia
+(α > ρ), siła  P  wywołuje ruch przyspie-
+szony. W obu ostatnich przypadkach mówi
+się o tarciu rozwiniętym. Mówi się rów-
+nież o tarciu izotropowym, gdy stożek tar-
+cia ma podstawę kołową oraz o tarciu ani-
+zotropowym, gdy podstawa stożka tarcia
+nie jest kołowa. Ten ostatni przypadek za-
+chodzi wtedy, gdy współczynnik tarcia μ
+zależy od kierunku ruchu. Odpowiednikiem
+stożka tarcia jest podczas ruchu płaskiego
+tzw. strefa tarcia pokrywająca się z osio-
+wym przekrojem tego stożka.
+
+Omówiony styk „punktowy" dwóch
+współpracujących członów występuje teo-
+retycznie tylko w parach wyższych. W przy-
+padku styku dwóch ciał w dwóch punktach,
+np.  A  i  B  (rys. 171), strefy  UA  i  UB,
+nakładając się na siebie, tworzą tzw. wspól-
+ną strefę tarcia  UAB.  Pojęcie to można
+
+[STRONA 165]
+stosować do interpretacji skutków działania sił zewnętrznych. Na przykład podczas
+obciążenia członu (2) siłą wypadkową  P2  mogą zachodzić trzy przypadki:
+
+– gdy linia działania siły  P2  przechodzi przez wspólną strefę tarcia (jak  P2"  na
+rys. 171), wtedy nie ma ruchu (samohamowność),
+
+– gdy linia  P2 nie przecina UAB (jak P2''' na rys. 171), człon (2) pod jej działaniem
+jest w ruchu przyspieszonym,
+
+– gdy linia  P2  jest styczna do  UAB,  wtedy jest równowaga (spoczynek lub ruch
+jednostajny).
+
+11.1. Tarcie w parach postępowych
+
+W parach postępowych tworzące je człony mają na ogół styk powierzchniowy.
+Luzy i niesymetryczne obciążenie powodują, że styk ten koncentruje się w określo-
+nych rejonach – zwykla narożach (rys. 172a). Stan naprężeń w tych rejonach, zależy
+ogólnie od sposobu obciążenia, cech geometrycznych i materiałowych pary, jest trud-
+ny do ujęcia ilościowego. Z tego też powodu, rozpatrując w dalszym ciągu problemy
+sił tarcia, posługiwać się będziemy rozwiązaniami modelowymi (rys. 172b), gdzie w
+wyniku odpowiedniego ukształtowania prowadnicy lub suwaka są jednoznacznie okreś-
+lone miejsca styku. W miejscach tych (w czasie obciążenia siłą P jak na rysunku)
+pojawiają się już z założenia skupione siły oddziaływania  P12A
+
+T   i  P12C
+
+T ,  podczas
+tarcia rozwiniętego odchylone od normalnej o kąt tarcia ρ. Gdy znane są geometria
+pary, obciążenie (np. wypadkowa  P) oraz wartości kątów tarcia ρ, wówczas można
+już bez trudu określić omawiane siły oddziaływania oraz efekty działania sił zewnę-
+trznych, np. siłę  ST.  W szczególnym przypadku punkty styku członów (1) i (2) mogą
+
+Rys. 171. Ilustracja wspólnej strefy tarcia UAB
+
+[STRONA 166]
+leżeć po jednej stronie pary (rys. 173). Wszystkie możliwe przypadki można prześle-
+dzić na rys. 174, przez zmianę kąta α określającego położenie wypadkowej P. Jak
+widać z rysunku, w zależności od wartości kąta α człon (2) obciążony tylko siłą  P
+pozostaje w spoczynku (jak na rys. 174), w ruchu przyspieszonym lub równowadze.
+Kierując się takimi spostrzeżeniami można już interpretować sytuację obciążeń
+w dowolnym mechanizmie płaskim z parametrami postępowymi. Rozpatrzmy przy-
+kłady:
+
+1. Na rysunku 175 przedstawiono układ dwukrzywkowy obciążony znana siła bier-
+ną  S  oraz szukanym momentem czynnym  Mc
+
+T  wymuszjącym ruch członu (2). Nale-
+ży określić wartość momentu  Mc
+
+T o raz siły oddziaływania w parach kinematycznych,
+uwzględniając tarcie w parach postępowych (ρ – dane).
+
+Dla ułatwienia rozwiążemy to zadanie na początek bez uwzględniania sił tarcia. Z
+równowagi członu (3) napiszemy (dla  ρ = 0)
+
+Rys. 172. Siły oddziaływania w parze postępowej przy uwzględnieniu tarcia:
+
+a) w parze rzeczywistej, b) w parze modelowej
+
+[STRONA 167]
+Rys. 173. Siły oddziaływania w modelowej parze postępowej z uwzględnieniem tarcia
+
+Rys. 174. Ilustracja efektu działania siły P pod dowolnym kątem α
+
+[STRONA 168]
+P
+P
+P
+S
+A
+C
+23
+13
+13
+0
++
++
++
+=
+.
+
+Przy znanej sile S oraz znanych kierunkach pozostałych sił (normalne do po-
+wierzchni styku) można znaleźć wszystkie trzy siły (rys. 175b). Należy w tym celu
+dodatkowo wykorzystać równanie momentów sił, np. względem punktu E.
+
+Po uwzględnieniu tarcia postąpimy podobnie: równanie równowagi członu (3) przyj-
+mie postać
+
+P
+P
+P
+S
+T
+
+A
+T
+
+C
+T
+23
+13
+13
+0
++
++
++
+=
+
+Tu również kierunki działania sił są znane: są odchylone od normalnych o kąt
+tarcia ρ. (W ogólnym przypadku wartości kątów tarcia mogą być różne – tu założymy
+wartości jednakowe: ρA = ρC = ρE = ρ.) Po uwzględnieniu otrzymamy rozwiązanie
+przedstawione na rys. 175c. Wykorzystano tym razem kierunek linii Culmana ZT.
+Znajdując między innymi siłę  P23
+
+T,  mamy jednocześnie siłę  P21
+
+T  w punkcie  F
+(
+)
+P
+P
+T
+T
+21
+23
+= −
+ oraz szukany moment   Mc
+
+T  (Mc
+
+T  =  P23
+
+T·h2).  Jak widać z tego
+przykładu, cała istota uwzględniania sił tarcia w parach postępowych sprowadza się
+do ustalania nowych kierunków (odchylone o kąty tarcia ρi). W tym przykładzie usta-
+lając kierunek siły oddziaływania  P23
+
+T  rozumowano następująco. Gdy kąt  ω2  jak na
+
+Rys. 175. Analiza siłowa mechanizmu z uwzględnieniem tarcia: a) schemat mechanizmu,
+
+b) plan sił bez uwzględnienia sił tarcia, c) plan sił z uwzględnieniem sił tarcia
+
+[STRONA 169]
+rysunku, nietrudno się domyśleć zwrotu prędkości względnej  v32  w punkcie  E  (rys.
+175a), a więc i zwrotu siły tarcia  T23.  Oznacza to, że  P23
+T  odchyla sie w prawo
+względem  n–n.
+
+Interpretację odchylenia sił  P13A
+
+T   i  P13C
+
+T   (rys. 175a) pozostawia się Czytelnikowi.
+2. Często rzeczywiste punkty styku członów w parze postępowej znajdują się po
+jednej stronie. W takim przypadku zagadnienie uwzględniania tarcia upraszcza się
+jeszcze bardziej. Z taką sytuacją spotykamy się przykładowo w układzie korbowo-
+-wodzikowym (rys. 176a). Załóżmy, że należy określić moment czynny M2
+
+T, niezbęd-
+ny do pokonania zadanej siły biernej  S  z uwzględnieniem tarcia tylko w parze postę-
+powej (1–4). Tym razem z łatwego do przewidzenia kierunku siły P34 (człon (3) jest
+tylko ściskany) wynika, że człon (4) współpracuje (w tym położeniu) z członem (1)
+po powierzchni dolnej. Wypadkowa  P14
+
+T  sił oddziaływania członów (1) i (4) przecho-
+dzi przez punkt C i jest odchylona od  P14  o kąt  ρ. Po takich ustaleniach otrzymamy
+rozwiązanie, rozpatrując w równowadze człon (4) bez tarcia (rys. 176b) i z tarciem
+(rys. 176c).
+
+11.2. Tarcie w parach obrotowych
+
+Linia działania wypadkowej nacisków w parze obrotowej w warunkach teoretycz-
+nych przebiega bez tarcia przez punkt styku i wzdłuż normalnej, czyli przez środek
+czopa. W rzeczywistości w miejscu styku (rys.177) występuje siła tarcia  T
+T
+21
+12
+= −
+,
+która działając na ramieniu  r  daje moment tarcia M
+M
+T
+T
+21
+12
+= −
+. Jeżeli przez  P12
+
+T
+
+Rys. 176. Siły oddziaływania w parach kinematycznych: a) schemat mechanizmu z naniesionymi
+
+siłami, b) plan sił (bez tarcia), c) plan sił (z tarciem)
+
+[STRONA 170]
+oznaczyć wypadkową składowej siły normalnej  N21  i siły tarcia  T21  (
+)
+P
+N
+T
+=
++
+,
+to występujący moment tarcia można ogólnie wyrazić
+
+MT  = T·r  = N·m·r  =  P· h,
+(112)
+
+gdzie:
+r – promień czopa,
+μ – współczynnik tarcia ślizgowego w parze obrotowej,
+h – promień koła tarcia.
+Jak wiadomo z mechaniki
+μ' = 1, 57μ dla czopa niedotartego,
+μ' = 1,27μ dla czopa dotartego.
+Po uwzględnieniu, że
+
+P
+N
+T
+N
+=
++
+=
++
+2
+2
+2
+1
+µ' ,
+
+otrzymamy po podstawieniu do (112)
+
+M
+Pr
+P h
+T =
+
++
+
+=
+⋅
+µ
+
+µ
+
+'
+,
+1
+2
+
+stąd
+
+h
+r
+r
+=
+
++
+
+≅
+µ
+
+µ
+
+µ
+'
+'.
+1
+2
+(113)
+
+Jak z tego wynika, linia działania siły oddziaływania  P21
+
+T  wskutek tarcia nie prze-
+chodzi przez środek czopa, lecz w odległości h, która zależy od promienia czopa r
+oraz współczynnika μ' tarcia ślizgowego w parze obrotowej. Ponieważ kierunek siły
+P może być dowolny, dogodnie jest operować pojęciem tzw.  koła tarcia  zakreślone-
+
+Rys. 177. Siły oddziaływania w parze obrotowej z uwzględnieniem tarcia. Koło tarcia
+
+[STRONA 171]
+go współśrodkowo promieniem  h. Posługując się tym pojciem można powiedzieć, że
+podczas tarcia rozwiniętego siła oddziaływania  P  w parze obrotowej przebiega stycznie
+do koła tarcia. Ostatnie spostrzeżenie jest prawdziwe, lecz mało precyzyjne, gdyż nie
+określa w ogóle punktu styczności. Ten ostatni ustalają jednoznacznie kierunek i zwrot
+siły oddziaływania oraz kątową prędkość względną rozpatrywanych członów tworzą-
+cych omawianą parę.
+
+Zagadnienie to, bardzo istotne w analizie sił, zostanie wyjaśnione na przykładzie.
+Należy określić siłę  S  równoważącą siłę ciężkości  Q  dźwigni (2) obrotowo osadzo-
+nej na nieruchomym sworzniu (1) – rys. 178.
+
+Bez uwzględniania tarcia szukaną siłę  S  określono by jak na rys. 178a. Wypadko-
+wa P21 przechodzi wtedy przez punkt  H  i środek czopa  O.
+
+W rzeczywistych warunkach tarcia w parze obrotowej siła  ST ≠ S, o czym można
+wnosić, na tej podstawie, że w stosunku do pierwotnego będzie inny kierunek wypad-
+kowej P21
+
+T. Linia jej działania, przechodząc przez ten sam punkt H, bedzie jednocześ-
+nie styczną do koła tarcia (rys. 178b), zakreślonego wyznaczonym promieniem h ze
+środka czopa O. W tym przypadku jednak dwa kierunku, a mianowicie kierunki a i b,
+spełniają ten sam warunek. Właściwy z nich można określić po ustaleniu kierunku
+ruchu względnego. Jeżeli założyć, ze u nas kąt   ω21 ma zwrot zgodny z ruchem
+wskazówek zegara, to nietrudno ustalić, że właściwym kierunkiem jest kierunek b,
+gdyż wtedy tylko wypadkowa sił zewnętrznych  P21
+
+T,  działając na ramieniu h, daje
+moment  M21
+
+T  zgodny z ruchem.
+Do tego samego wyniku można dojść również na podstawie tzw.  zasady naj-
+mniejszego skutku użytecznego, która podaje, że spośród wszystkich możliwych
+
+Rys. 178. Przykład określania siły równoważącej S działającej na dźwignię obrotową:
+
+a) bez uwzględnienia tarcia, b) z uwzględnieniem tarcia w parze obrotowej
+
+[STRONA 172]
+układów kierunków stycznych do kół tarcia realizuje się ten, przy którym skutek uży-
+teczny jest najmniejszy. W naszym przypadku oczywiście zachodzi to dla  b,  gdyż
+wtedy skutek użyteczny – siła ST'' – jest najmniejsza (ST''< ST'). Zasada najmniejszego
+skutku użytecznego może okazać się czasem kłopotliwa w stosowaniu, zwłaszcza dla
+większej liczby możliwych kombinacji kierunków, dlatego zaleca się przede wszyst-
+kim, omówioną już na przykładzie, zasadę zgodności momentu od siły oddziaływania
+z prędkością kątową ruchu względnego.
+
+Stosując omówione zasady rozwiążemy dwa przykłady.
+
+1. W mechanizmie ABCD (rys. 179a) obciążonym znanym momentem czynnym
+Mc  określić siły oddziaływania w parach kinematycznych oraz moment bierny  Mb
+
+T,
+uwzględniając tarcie w parach obrotowych. W pierwszej kolejności rozwiążemy za-
+danie bez uwzględnienia tarcia. W naszym przypadku, przy ściskanym tylko członie
+(3), znane są kierunki sił  P23  i  P43  (wzdłuż członu BC), a więc z równowagi członu
+(2) i (4) również ich moduły
+
+Mc  =  P23·h2,
+
+Mb   = P43·h4.
+
+Oczywiście
+
+P
+P
+P
+P
+21
+12
+32
+23
+= −
+=
+= −
+,
+
+P
+P
+P
+P
+41
+14
+34
+43
+= −
+=
+= −
+.
+
+Po uwzględnieniu tarcia w parach obrotowych, obliczamy według zależności (113)
+promienie kół tarcia (zakładamy znajomość promieni czopów i występujących w pa-
+rach współczynników tarcia μ’) i wrysowujemy koła tarcia (rys. 179b). W wyniku
+analizy kinematycznej określamy przy założeniu zwrotu kąta  ω21, zwroty względ-
+nych prędkości kątowych. Zwroty tych prędkości, wraz ze znanymi już zwrotami sił
+oddziaływania (bez tarcia), umożliwią określenie właściwych kierunków linii działa-
+nia sił w warunkach rzeczywistych. Zastosujemy w tym celu omówioną zasadę zgod-
+ności momentów sił czynnych w parze ze zwrotem względnej prędkości kątowej. Zi-
+lustrujemy tę zasadę na przykładzie pary  C. Otóż ruch członu (3) względem członu
+(4) pokazany na rysunku strzałką  ω34, powstaje na skutek działania siły  P34
+
+T.  Ozna-
+cza to, że linia działania tej siły musi przebiegać stycznie do koła tarcia. Określone w
+podobny sposób miejsca styczności nna pozostałych kołach tarcia umożliwią osta-
+tecznie dokłądne już przeprowadzenie poszukiwanych linii działania sił. Po znalezie-
+niu w ten sposób nowych ramion  h2
+
+T  i  h4
+
+T  znajdziemy bez trudu moduły sił. Oczywi-
+ście
+
+Mb
+
+T  =  P43
+
+T·h4
+
+T.
+
+to samo zadanie można rozwiązać również metodą najmniejszego skutku użyteczne-
+go. Wrysowujemy określone poprzednio koło tarcia i kierując sie rozwiązaniem zada-
+nia bez uwzględnienia tarcia (rys. 179a) wykreślamy wszystkie formalnie możliwe
+
+[STRONA 173]
+Rys. 179. Analiza sił oddziaływania w czworoboku przegubowym: a) siły oddziaływania bez tarcia,
+
+ b) siły oddziaływania z tarciem określone metodą zgodności momentu czynnego w parze
+
+z kątową prędkością względną, c) siły oddziaływania z tarciem określone z zasady
+
+najmniejszego skutku użytecznego
+
+[STRONA 174]
+Rys. 180. Czworobok przegubowy ABCD obciążony znanymi siłami P3 i P4 oraz momentem
+
+równoważącym Mc
+
+kierunki (a, b, c i d) siły P23
+
+T (rys. 179c) oraz odpowiadające im możliwe linie działa-
+nia sił P21
+
+T i P41
+
+T.
+Rzeczywiście realizujace się w układzie kierunki rozpatrywanych sił ustalimy pa-
+miętając, że „skutek” Mb
+
+T działania momentu Mc musi być najmniejszy spośród wszy-
+stkich teoretycznie możliwych. Oznacza to w naszym przypadku, że ramię h2
+
+T momen-
+tu czynnego Mc musi być największe (wtedy P
+P
+T
+T
+23
+34
+=
+= minimum), ramię h4
+
+T zaś
+najmniejsze. Prowadzi to do rozwiazania przedstawionego na rys. 179c.
+
+2. W zadanym mechanizmie (rys. 180) o znanych siłach zewnętrznych  P3  i  P4
+określić siły oddziaływania w parach kinematycznych oraz moment czynny  Mc
+
+T,
+uwzględniając tarcie w parach kinematycznych obrotowych.
+
+Jak w zadaniach poprzednich, rozpoczniemy i tym razem od rozwiazania zaga-
+dniennia bez uwzglednienia tarcia. Wydzielając z układu dwuczłon (3) i (4), o zna-
+nych obciążeniach zewnętrznych, stwierdzamy, że jest to grupa statycznie wyznaczal-
+na (spełniony warunek (113)).P odobnie jak w punkcie 10.1.1 wersja 2.3.0, postać  A,
+określamy siły oddziaływania  P23,  P34  i  P14  w parach kinematycznych B, C i D. Na
+rysunku 181a przedstawiono wydzieloną grupę statycznie wyznaczalną, na rys. 181b
+plan sił.
+
+Równowagę członu czynnego (2) (rys. 181c i d) można zapisać następująco
+
+P
+P
+12
+32
+0
++
+=
+,
+
+Mc  =  P23·h2.
+
+Zakładajac kierunek ruchu członu (2), zgodny z momentem czynnym Mc, można
+określić zwroty kątowych prędkości względnych, pokazanych na rys. 182a.
+
+[STRONA 175]
+Obecnie można już przystąpić do rozwiązania zadania z uwzględnieniem tarcia.
+Przede wszystkim obliczamy promienie kół tarcia według zależności (113) oraz – po
+uwzględnieniu podziałki rysunku – wykreślamy koła tarcia w poszczególnych parach.
+Linie sił oddziaływania, przechodzące dotychczas przez środki przegubów, będą teraz
+przebiegać stycznie do wrysowanych kół tarcia. Aby ustalić właściwy kierunek, wy-
+korzystamy zwroty sił (z planu sił bez tarcia) oraz zwroty względnych prędkości kąto-
+wych. Pogrubione na rysunku 182a odcinki kół tarcia pokazują możliwe miejsca stycz-
+ności linii działania sił oddziaływania po uwzględnieniu tarcia w parach kinematycz-
+nych.
+
+Opierając się dalej na grupie statycznie wyznaczalnej, złożonej z członów (3) i (4),
+możemy zapisać równowagę członu (3)
+
+P
+P
+P
+T
+T
+23
+3
+43
+0
++
++
+=
+,
+(114)
+
+oraz członu (4)
+
+P
+P
+P
+T
+T
+14
+4
+34
+0
++
++
+=
+.
+(115)
+
+Rys. 181. Określenie sił oddziaływania w parach czworoboku ABCD z rys. 180 bez tarcia: a) grupa
+statycznie wyznaczalna BCD, b) plan sił, c) człon czynny, d) rozkład sił w parach członu czynnego
+
+[STRONA 176]
+Siły  P14
+
+T  i  P23
+
+T  nie można, jak poprzednio, rozłożyć na składowe styczne i normal-
+ne, ponieważ nie są znane ich punkty przyłożenia. W tej sytuacji zastosujemy pewien
+specjalny graficzny sposób postępowania.
+
+Na człon (3) w równowadze działają trzy siły zewnętrzne, których linie działania
+przecinają się w jednym punkcie. Załóżmy, że dla członu (3) będzie to punkt K'.
+Z kierunku siły P43
+
+T wynika punkt L' przecięcia linii działania sił zewnętrznych działa-
+jących na człon (4). Na rysunku 182b wykreślono plan sił. Jak wynika z planu sił,
+grupa nie jest w równowadze, ponieważ  P
+P
+T
+T
+43
+34
+0
++
+≠
+. Sile P43
+
+T' odpowiada
+w podziałce odcinek  OMb,  sile  P34
+
+T'  zaś odcinek  MaO.  W tej sytuacji założymy
+nowy punkt K'' przecięcia linii działania sił zewnętrznych działających na człon (3).
+Dla członu (4) otrzymamy wtedy odpowiedni punkt L'' i kolejne rozwiązanie (nie
+pokazane na rysunku). Jeżeli zabiegi te powtórzymy wielokrotnie, to końce  Mb  siły
+P43
+
+T  wyznaczą krzywą b, natomiast początki Ma siły P34
+
+T krzywą a. Punkt M przecięcia
+obydwu krzywych spełnia warunek P
+P
+T
+T
+43
+34
+0
++
+=
+. Łącząc punkt  M  z punktem  O
+otrzymamy kierunek, moduł i zwrot siły oddziaływania  P43
+
+T,  natomiast z poczatkiem
+siły P3 – kierunek, moduł i zwrot siły  P23.  Połączenie punktu  M  z końcem siły  P4
+
+Rys. 182. Określenie sił oddziaływania w parach czworoboku ABCD z rys. 180
+
+z uwzględnieniem tarcia: a) grupa statycznie wyznaczalna BCD, b) plan sił,
+
+c) człon czynny AB, d) rozkład sił w parach członu czynnego
+
+[STRONA 177]
+wyznacza kierunek, moduł i zwrot siły  P14
+
+T.  Tym samym wyznaczono wszystkie siły
+oddziaływania w parach kinematycznych grupy z uwzględnieniem tarcia.
+
+Równowagę członu czynnego zapiszemy następująco (rys. 182d)
+
+P
+P
+T
+T
+32
+12
+0
++
+=
+,
+
+Mc
+
+T  =  P23
+
+T·h2
+
+T .
+
+Wartość  h2
+
+T  można odczytać z rysunku 182c.
+Omawiając metodę uwzględnienia tarcia w parach obrotowych za pomocą kół tar-
+cia należy zaznaczyć, że zjawisko tarcia w analizie dynamicznej można w niektórych
+przypadkach pominąć po dokonaniu wstępnej oceny jego wpływu na wynik poszuki-
+wań.
+
+W wielu przypadkach, zwłaszcza w mechanizmach o zwartej budowie pracujących
+w pobliżu położeń zwrotnych, wpływ tarcia w parach kinematycznych obrotowych na
+wartość występujących sił może być znaczny. W szczególności tarcie w parach obro-
+towych może być powodem pojawienia się niedopuszczalnych przeciążeń, a nawet
+może doprowadzić do unieruchomienia układu (położenie martwe).
+
+11.3. Tarcie w parach wyższych
+
+W rzeczywistych mechanizmach ruch względny członów tworzących parę kinema-
+tyczną wyższą przejawia się w formie poślizgu, toczenia z poślizgiem lub toczenia.
+
+Przeanalizujemy ostatnie zjawisko.
+Tarcie toczne
+Podczas przetaczania się ciała sprężystego po podłożu sprężystym występuje zło-
+żone zjawisko odkształcenia się tych ciał w miejscu styku (rys. 183). W wyniku tego
+zjawiska między innymi pojawia się opór toczenia. Do jego pokonania należy przyło-
+żyć pewna siłę F równoległą do kierunku ruchu. Siła ta, działając ogólnie na ramieniu
+h, daje moment
+
+Rys. 183. Tarcie toczne
+
+[STRONA 178]
+Mc  =  F·h,
+(116)
+
+który równoważy moment oporu  Mb  pochodzący od siły docisku  Q.
+
+Moment bierny wyraża się
+
+Mb   =  Q ·f
+(117)
+
+gdzie f – odległość linii działania siły Q od linii działania wypadkowej sił oddziały-
+
+wania  P12.
+Wielkość  f,  mierzona w centymetrach, nosi nazwę współczynnika tarcia toczne-
+go. Z porównania prawych stron równości (116) i (117) otrzymujemy
+
+F ·h  =  Q ·f,
+
+czyli
+
+F
+Q f
+
+h
+=
+.
+(118)
+
+Z otrzymanego wzoru (118) wynika, że moduł siły F zależy zarówno od warunków
+toczenia reprezentowanych przez współczynnik f, jak również od punktu przyłożenia
+siły czynnej. W czasie poślizgu członu (2) względem członu (1) w miejscu ich styku
+pojawiłaby się poznana już siła tarcia ślizgowego
+
+T12  =  Q·μ
+(119)
+
+Po uwzględnieniu (118) i (119) mietrudno zauważyć, że czyste toczenie będzie
+zachodzić, gdy
+
+F  <  T12,
+
+czyli tzn., gdy
+
+f
+h < µ.
+(120)
+
+Zwykle interesujemy się kołowymi elementami tocznymi z przyłożoną siłą czynną
+w środku koła  h = r.  Wtedy warunek toczeniia (114) przyjmie postać
+
+f
+r < µ.
+(121)
+
+W niektórych parach, np. w punkcie styku elementów ciernych przekładni cier-
+nych, może wystąpić jednocześnie tarcie toczne z poślizgiem. Wtedy wypadkowa siła
+oddziaływania przesunie się o wartość współczynnika tarcia  f  i odchyli o kąt tarcia  ρ.

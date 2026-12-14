@@ -1,0 +1,1626 @@
+[STRONA 211]
+14. Wyważanie
+
+Podczas ruchu członów ze zmienną prędkością działają na nie siły bezwładności.
+Siły te, poza niektórymi specjalnymi urządzeniami, jak wibratory, wstrząsarki, prze-
+siewacze itp., są zwykle niekorzystne dla pracy maszyny. Jako obciążenia zmienne
+okresowo, na skutek cyklicznego ruchu maszyny, stanowią niepożądane dynamiczne
+obciążenia członów i par kinematycznych układu są źródłem drgań poszczególnych
+podzespołów i całych obiektów. Te niezrównoważone w mechanizmie siły bezwładnoś-
+ci mogą przenosić się poprzez fundament na inne maszyny oraz wpływać ujemnnie na
+pracujące w sąsiedztwie urządzenia. Jak wiadomo, zjawisko to jest szczególnie groź-
+ne wtedy, gdy czestotliwość drgań własnych maszyny jest bliska częstotliwości zmian
+sił wymuszjących.
+
+W celu usunięcia szkodliwego wpływu sił bezwładności na pracę maszyny należy
+je wyrównoważyć. Uzyskuje się to przez odpowiedni dobór lub korekcję rozkładu
+mas maszyny tak, by w czasie jej ruchu siły bezwładności wyrównoważyły się całko-
+wicie lub przynajmniej częściowo. Najkorzystniej byłoby oczywiście, aby siły bez-
+władności każdego z członów stanowiły samowyrównoważony układ sił. Ten sposób
+usunięcia nacisków dynamicznych na elementy par kinematycznych jest możliwy tyl-
+ko w przypadku członów obrotowych o nieruchomej podstawie. W pozostałych przy-
+padkach występowanie nacisków dynamicznych jest nieuniknione, ze względu na cy-
+kliczność ruchu. Wtedy dąży się do wyrównoważenia całkowitego lub przynajmniej
+częściowego układu sił bezwładności całego mechanizmu czy maszyny.
+
+Można więc sformułować następujące zadania wyrównoważenia sił bezwładności:
+– całkowite lub częściowe wyrównoważenie siły wypadkowej i momentu sił bez-
+władności mechanizmu,
+
+– wyrównoważenie sił bezwładności członów obracających się wokół osi nieru-
+chomych.
+
+14.1. Określanie środka ciężkości mechanizmów
+
+Podczas wyrównoważania sił bezwładności, zwłaszcza układów dźwigniowcyh,
+bardzo przydatna jest znajomość ruchu środka ciężkości mechanizmu w cyklu jego
+pracy. Omówimy jeden z mniej znanych sposobów wyznaczania środka ciężkości ukła-
+du mechanicznego. Niech będzie dany łańcuch kinematyczny przedstawiony na rys. 205,
+w którym znane są długości członów  li,  odległości  si  określające położenia środków
+
+[STRONA 212]
+ciężkości  Si  oraz masy  mi.  Dla przyjętego układu współrzędnych można napisać
+równania momentów statycznych
+
+m x
+m
+x
+s
+i
+s
+i
+
+i n
+
+i
+⋅
+=
+⋅
+=
+
+=
+∑
+,
+1
+(160)
+
+m y
+m
+y
+s
+i
+s
+i
+
+i
+n
+
+i
+⋅
+=
+⋅
+=
+
+=
+∑
+
+1
+(161)
+
+gdzie: m
+mi
+i
+
+i n
+=
+
+=
+
+=
+∑
+,
+1
+xs, ys – współrzędne środka ciężkości układu,
+xsi, ysi – współrzędne środków ciężkości członów układu.
+Po uwzględnieniu zależności (160) i (161) można napisać inaczej
+
+m r
+m r
+s
+i
+i
+i
+
+i n
+⋅
+=
+⋅
+=
+
+=
+∑
+,
+1
+(162)
+
+gdzie: rs – promień–wektor określający położenie środka cieżkości mechanizmu,
+
+ri – promień–wektor określający położenie środka cieżkości i-tego członu me-
+
+chanizmu.
+Jak widać z rysunku 205, każdy z wektorów  ri  można wyrazić
+
+Rys. 205. Łańcuch kinematyczny i jego środek ciężkości
+
+[STRONA 213]
+r
+s
+r
+l
+s
+r
+l
+l
+s
+
+r
+l
+l
+l
+s
+i
+i
+
+1
+1
+
+2
+1
+2
+
+3
+1
+2
+3
+
+3
+1
+2
+1
+
+=
+
+=
++
+=
++
++
+
+=
++
++
++
++
+−
+
+,
+
+,
+
+,
+
+.
+L L L L L
+
+K
+
+(163)
+
+po podstawieniu (163) do (162) i przekształceniach otrzymano
+
+[
+] [
+]
+[
+]
+m r
+m
+s
+m
+m
+m l
+m
+s
+m
+m
+m l
+m
+s
+s
+n
+n
+n
+n
+⋅
+=
+⋅
++
++
++
++
++
+⋅
++
++
++
++
++
++
+⋅
+1
+1
+2
+3
+1
+2
+2
+3
+4
+2
+(
+)
+(
+)
+;
+K
+K
+K
+
+lub
+
+r
+h
+s
+i
+i
+
+i n
+=
+
+=
+
+=
+∑
+
+1
+(164)
+
+gdzie
+
+h
+m s
+m
+m
+m
+l
+m
+i
+
+i
+i
+i
+i
+n
+i
+=
+⋅
++
++
++
++
++
++
+(
+) .
+1
+2 K
+(165)
+
+Jak wynika z zależności (165), wektory hi przyjmują kierunki równoległe do kie-
+runków członów oraz są stałe co do modułów w każdym położeniu układu mecha-
+nicznego. Noszą one nazwę  wektorów głównych.  Stosując wektory główne można
+dla każdego układu wyznaczyć położenie środka ciężkości w dowolnym położeniu
+mechanizmu, a powtarzając ten prosty zabieg – wykreślić bez trudu całą trajektorię ts
+środka ciężkości układu.
+
+Pokażemy to na przykładzie czworoboku przegubowego  ABCD  (rys. 206). Stosu-
+jąc oznaczenia jak na rysunku, położenie środka ciężkości  S  opiszemy
+
+r
+h
+h
+h
+s =
++
++
+1
+2
+3,
+
+gdzie
+
+h
+m
+s
+m
+m l
+m
+1
+1
+1
+2
+3
+1
+=
+⋅
++
++
+(
+) ,
+
+h
+m
+s
+m
+l
+m
+2
+2
+2
+3
+3
+=
+⋅
++
+⋅
+,
+(165a)
+
+h
+m
+s
+m
+3
+3
+3
+=
+⋅
+.
+
+[STRONA 214]
+Kolejne położenie środka ciężkości, a więc i jego trajektorię ts znajdziemy rysując
+wieloboki tych samych wektorów h h
+h
+1
+2
+3
+,
+,
+, równoległe do odpowiednich członów
+we wszystkich położeniach układu mechanicznego.
+
+Przedstawiony sposób określania ruchu środka ciężkości całego układu można zas-
+tosować skutecznie również do wyważania mechanizmów.
+
+14.1. Wyważanie mechanizmów dźwigniowych
+
+Jak już wspomniano, siły bezwładności działające na poszczególne człony układu
+kinematycznego obciążają w rezultacie jego podstawę. Przeanalizujemy dla przykła-
+du czworobok przegubowy  ABCD  (rys. 207a), w ruchu podtrzymywanym momen-
+tem czynnym  Mc.  Pomińmy siły ciężkości, tarcia i inne obciążenia zewnętrzne. Przy
+takich założeniach człon (1) obciążony jest momentem  Mc  i  Mb1  oraz siłą bezwład-
+ności  Pb1,  człony (2) i (3) zaś tylko siłami bezwładności  Pb2  i  Pb3 i momentami  Mb2
+i  Mb3.  W wyniku ich działania podstawa (4) tego układu jest obciążona siłami  P14  i
+P34,  czyli w efekcie siłą wypadkową R (rys. 207b). Siła ta jest cyklicznie zmienna i
+wywołuje omówione poprzednio skutki. Obciążenie podstawy można wyznaczyć rów-
+nież inaczej. W czasie ruchu mechanizmu wspólny środek ciężkości  S  wszystkich
+ruchomych członów przemieszca się po określonym torze ts (rys. 207c). Doznaje przy-
+spieszenia  as,  a więc można mu przypisać siłę bezwładności Pb, przy czym
+
+P
+m a
+b
+s
+= −
+⋅
+,
+(166)
+
+gdzie: m – masa układu członów ruchomych.
+
+Rys. 206. Czworobok przegubowy ABCD wraz z łańcuchem wektorów głównych hi określającym
+
+położenie środka ciężkości
+
+[STRONA 215]
+Rys. 207. Interpretacja obciążenia podstawy mechanizmu siłami bezwładności: a) mechanizm
+obciążony siłami bezwładności, b) wypadkowe obciążenie podstawy, c) Pb – siła bezwładności
+
+działająca na masę całego członu, d) obciążenie podstawy przez Pb i Mb
+
+[STRONA 216]
+Jak widać
+
+P
+P
+b
+bi
+= ∑
+.
+(167)
+
+Tak więc podstawę (4) omawianego czworoboku obciąża wypadkowa siła bez-
+władności Pb (rys. 207d). Podstawę (4) obciąża również wypadkowy moment Mb re-
+prezentujący wszystkie momenty działające na ruchome człony mechanizmu
+
+M
+M
+M
+b
+bi
+c
+=
++
+∑
+.
+(168)
+
+Poprzez korekcję rozkładu mas poszczególnych członów można wpływać na Pb
+oraz  Mb.  Taki zabieg nazywa się wyważaniem, przy czym rozróżnia się dwa przy-
+padki:
+
+1. Wyważanie statyczne – gdy prowadzi do wyniku  Pb = 0,  ale  Mb ≠ 0.
+2. Wyważanie dynamiczne – gdy otrzymuje się  Pb = 0  i  Mb = 0.
+Drugi przypadek jest praktycznie trudny do uzyskania i nie będziemy go tu oma-
+wiać. Rozważmy przypadek 1.
+
+14.2.1. Wyważanie statyczne mechanizmów dźwigniowych
+Mechanizm dźwigniowy nazywamy wyważonym statycznie wtedy, gdy wypadko-
+wa siił bezwładności jego członów dla dowolnego położenia mechanizmu równa się
+zeru, czyli
+
+P
+m a
+b
+s
+= −
+⋅
+= 0.
+(169)
+
+W układach rzeczywistych warunek (169) jest spełniony tylko wtedy, gdy
+
+as = 0,
+
+to zaś zachodzi, gdy
+
+a) środek cieżkości mechanizmu porusza się ruchem jednostajnym prostoliniowym,
+b) środek ciężkości mechanizmu jest nieruchomy.
+W układach dźwigniowych charakteryzujących się ruchem cyklicznym może być
+spełniony tylko warunek b. Rozważmy ten przypadek.
+
+Jak można wykazać, środek ciężkości całego układu będzie nieruchomy wtedy, gdy
+
+rs = const.
+(170)
+
+Można to uzyskać przez korekcję rozkładu masy na poszczególnych czlonach.
+Pokażemy to na przykładach.
+Czworobok przegubowy
+Niech będą dane długości członów  li ,  odległości  si   i masy  mi  tego układu
+(rys. 206). W wyniku wyważenia musimy doprowadzić do tego, by środek ciężkości
+pozostał nieruchomy (rys. 208). Zajdzie to wtedy, gdy
+
+h
+
+l
+
+h
+
+l
+
+h
+
+l
+
+1
+
+1
+
+2
+
+2
+
+3
+
+3
+
+'
+'
+' ,
+=
+=
+
+[STRONA 217]
+gdzie
+hi – wektory główne po korekcji mas członów.
+Aby wyznaczyć wielkość niezbędnych przeciwciężarów i określić ich rozmieszcze-
+nia, rozpiszemy ten układ równań w postaci
+
+h
+
+l
+
+h
+
+l
+
+h
+
+l
+
+h
+
+l
+
+1
+
+1
+
+3
+
+3
+
+2
+
+2
+
+3
+
+3
+
+'
+' ;
+'
+'
+=
+=
+
+lub po wyrażeniu wektorów głównych w czworoboku
+
+[m1'·s1' + (m2' + m3')l1]l3 = m3'·s3'·l1
+
+(170a)
+[m2'·s2' + m3'·l2]l3 = m3'·s3'·l2.
+
+W układzie równań (170a) występuje 6 niewiadomych  m1',  m2',  m3',  s1',  s2'  i  s3',
+z których dwie można obliczyć. W zależności od tego, które wielkości założymy,
+otrzymamy (przedstawione na rys. 209) podstawowe kombinacje wyważenia statycz-
+nego czworoboku. Pozostańmy przy wersji a (rys. 210), przyjmując jako dane
+
+Rys. 209. Przypadki wyważania statycznego czworoboku ABCD
+
+Rys. 208. Czworobok przegubowy ABCD wyważony statycznie
+
+(łańcuch wektorów głównych hi podobny do mechanizmu)
+
+[STRONA 218]
+Rys. 210. Wyważanie statyczne czworoboku przegubowego ABCD
+
+m1'  =  m1,
+
+m2'  =  m2 + mE,
+
+m3'  =  m3 + mF,
+
+s1'  =  s1.
+
+Pozostałe wymiary  s3'  i  s2',  określające położenie mas zastępczych  m2'  i  m3'
+obliczymy z równań (170a)
+
+s
+m s
+m
+m
+l
+l
+m
+l
+3
+1
+1
+2
+3
+1
+3
+
+3
+1
+'
+[ '
+'
+(
+'
+' ) ]
+'
+=
+⋅
++
++
+⋅
+
+s
+m s l
+m l
+l
+m
+l
+2
+3
+3
+2
+3
+2
+3
+
+2
+3
+'
+'
+'
+'
+'
+.
+=
+⋅
+⋅
+−
+⋅⋅
+⋅
+
+Wielkości te umożliwiają ostateczne określenie miejsca usytuowania przeciwcię-
+żarów  E  i  F.  Dla rozpatrywanych członów (2) i (3) (rys. 210) napiszemy z warunku
+równowagi
+
+m2 (s2' – s2)  =  mE·x2,
+
+stąd
+
+x
+m
+s
+s
+mE
+2
+2
+2
+2
+=
+−
+( '
+) ,
+
+[STRONA 219]
+oraz
+
+m3 (s3' – s3)  =  mF·x3,
+
+stąd
+
+x
+m s
+s
+mF
+3
+3
+3
+3
+=
+−
+( '
+) .
+
+Ostateczne położenie mas dodatkowych  mE  i  mF  wyznaczymy z równości
+
+lCE  =  s2' – lBC + x2,
+
+lDF  =  s3' – lCD + x3.
+
+Mechanizm korbowo-wodzikowy
+W mechanizmie korbowo-wodzikowym niewyważonym (rys. 211) wspólny śro-
+dek ciężkości  S  zakreśla trajektorię  ts.  Aby uzyskać wyważenie statyczne należy
+doprowadzić do sytuacji, w której spełniony jest warunek (170). W tym mechanizmie
+zajdzie to wtedy, gdy
+
+h
+h
+1
+2
+0
+0
+=
+=
+i
+.
+(171)
+
+Warunek (171) można, korzystając z zależności (165) i (165a), napisać w postaci
+
+m1'·s1' + l1(m2' + m3')  =  0,
+
+(172)
+m2'·s2' + l2·m3'  =  0.
+
+Z układu równań (172) można obliczyć dwie niewiadome; np. zakładając współ-
+rzędne  si'  można obliczyć masę członów mi'
+
+m
+l
+s
+m
+m
+1
+1
+
+1
+2
+3
+'
+' (
+'
+' ),
+= −
++
+
+Rys. 211. Tor środka cieżkości układu wyznaczony metodą wektorów głównych
+
+[STRONA 220]
+Rys. 212. Wyważanie statyczne układu korbowo-wodzikowego ABC
+
+m
+l
+s m
+2
+2
+
+2
+3
+'
+'
+' .
+= −
+
+Wyniki te sugerują, że efekt wyważenia statycznego można uzyskać rozbudowując
+człony (1) i (2) o przeciwwagi E i F (rys. 212) o masach mE i mF, przy czym
+
+mE = m2' – m2,
+
+mF = m1' – m1,
+
+Niestety, jak się okazuje, masy przeciwwag zapewniających wyważenie statyczne
+wychodzą stosunkowo duże.
+
+Dla ilustracji liczbowej przytoczmy konkretny przykład. Do wyważenia przyjęto
+układ, w którym pierwotnie masy poszczególnych członów wynosiły:
+
+m1  =  2 kg,
+m2  =  3 kg,
+m3  =  1 kg,
+l1  =  80 mm,
+l2   = 200 mm,
+s1  =  30 mm,
+s2  =  100 mm.
+Dla efektu wyważenia statycznego należałoby w tym przypadku zamocować prze-
+ciwwagę E na przyjętej odległości
+
+BE  =  71,5 mm o masie  mE  =  7 kg
+oraz przeciwwagę F na założonej odległości
+
+AF  =  85 mm o masie  mF  =  20 kg.
+Są to wyniki rzeczywiście nie zachęcające do stosowania. W tej sytuacji częściej
+stosuje się wyważenie częściowe.
+
+Częściowe wyważanie układu korbowo-wodzikowego
+W rozpatrywanym układzie  ABC  (rys. 213a) czlony  AB  i  BC  o masie ciągłej
+zastąpimy ich modelami złożonymi z dwóch mas ulokowanych w parach kinematyc-
+nych. Człon  AB  (rys. 213b), zastąpimy więc masami  mA1,  mB1, człon  BC – masami
+mB2  i  mC2.  W rezultacie otrzymamy model badanego układu z rys. 213a przedsta-
+wiony na rys. 213c.
+
+[STRONA 221]
+Dla tego przypadku
+
+mB  =  mB1 + mB2
+(173)
+mC  =  mC2 + m3
+oraz
+
+m
+m s
+
+l
+m
+m l
+s
+l
+m
+m s
+
+l
+B
+B
+C
+1
+1
+1
+
+1
+2
+2
+2
+2
+
+2
+2
+1
+2
+
+2
+=
+=
+−
+=
+;
+;
+.
+
+Rys. 213. Wyważanie statyczne (częściowe) układu korbowo-wodzikowego ABC: a) schemat
+
+mechanizmu, b) masowe modele członów ruchomych układu, c) układ ABC z przeciwagą E
+
+[STRONA 222]
+Na przedłużeniu korby (1) umieścimy przeciwwagę  E  o masie  mE  i założymy
+ruch korby ze stałą prędkością kątową  ω1 = const.  Przy tych założeniach na ruchome
+masy  mB,  mC,  mE  działają siły bezwładności
+
+P
+m
+a
+B
+B
+B
+= −
+⋅
+,
+
+P
+m
+a
+C
+C
+C
+= −
+⋅
+,
+(174)
+
+P
+m
+a
+E
+E
+E
+= −
+⋅
+
+po podstawieniu odpowiednich wzorów na przyspieszenia:
+
+P
+m
+l
+B
+B
+= −
+⋅
+⋅
+1
+1
+2
+ω ,
+
+P
+m
+l
+C
+C
+=
+⋅
+⋅
++
++
+1
+1
+2
+2
+ω
+α
+λ
+α
+(cos
+cos
+),
+K
+(175)
+
+P
+m
+e
+E
+E
+= −
+⋅⋅ω1
+
+2.
+
+Rzutując te siły na osie układu współrzędnych otrzymamy
+
+m
+l
+m
+l
+m
+e
+B
+C
+E
+⋅
+⋅
++
+⋅
+⋅
++
++
+=
+⋅⋅
+1
+1
+2
+1
+1
+2
+1
+2
+2
+ω
+α
+ω
+α
+λ
+α
+ω
+α
+cos
+(cos
+cos
+)
+cos
+,
+K
+
+m
+l
+m
+e
+B
+E
+⋅
+⋅
+=
+⋅⋅
+1
+1
+2
+1
+2
+ω
+α
+ω
+α
+sin
+sin
+.
+
+(176)
+
+Jak widać z układu równań (176), obydwa równania nie mogą być spełnione jed-
+nocześnie (uwaga na składniki podkreślone). Oznacza to, że siła bezwładności jednej
+przeciwwagi  E  nie może zrównoważyć wyższych harmonicznych siły bezwładności
+masy  mC  w ruchu posuwisto-zwrotnym. Przy zastosowaniu tylko jednej przeciwwagi
+(na korbie) zawsze pozostają w czasie ruchu niezrównoważone siły bezwładności wyż-
+szego rzędu mas wodzika o ruchu posuwisto-zwrotnym, mające kierunek osiowy
+
+m
+l
+C ⋅
++
+1
+1
+2
+2
+λω
+α
+cos
+K
+
+Ze względu na małą wartość  λ  =  l1/l2  można na ogół takie niezrównoważenie
+dopuścić, zwłaszcza wtedy, gdy chodzi o siły wyższego niż drugiego rzędu – ich
+wartości są proporcjonalne do potęg  λ.
+
+Zachowując w równaniach (176) tylko siły pierwszego rzędu otrzymamy
+
+(mB + mC)l1 ω1
+
+2 cos α  =  mE·e ω1
+2 cos α ,
+(177)
+mB· l1 ω1
+
+2 sin α  =  mE·e ω1
+2 sin α .
+
+Z równań (177) widać, że i przy tych uproszczeniach możliwe jest tylko częściowe
+zrównoważenie sił pierwszego rzędu.
+
+Przeanalizujemy trzy przypadki:
+
+[STRONA 223]
+Rys. 214. Przykłady wyciszania dynamicznych oddziaływań w parze A: a) całkowite, b) częściowe
+
+1. Masę przeciwwagi można przyjąć tak, by w każdej chwili ruchu było spełnione
+drugie równanie układu (177). Oznacza to wyważenie tylko mas obrotowych. Dla
+tego przypadku
+
+mB· l1  =  mE' · e,
+czyli
+(178)
+
+m
+m l
+
+e
+E
+B
+'
+,
+=
+1
+
+W czasie ruchu pozostaje wtedy niezrównoważona zmienna siła bezwładności PC
+(rzędu pierwszego) mas w ruchu posuwisto-zwrotnym mająca kierunek osi cylindra
+(osi x):
+
+P
+m
+l
+C
+C
+'
+cos
+.
+=
+⋅
+⋅
+1
+1
+2
+ω
+α
+(179)
+
+2. Masę  mE  przeciwwagi  E  można dobrać tak, by w każdej fazie ruchu było
+spełnione pierwsze równanie układu (176). Oznacza to wtedy, że
+
+(mB + mC) l1  =  mE" e,
+czyli
+
+m
+m
+m
+l
+
+e
+E
+B
+C
+"
+(
+)
+.
+=
++
+1
+(180)
+
+W czasie ruchu pozostanie jednak wtedy niezrównoważona zmienna siła bezwład-
+ności o kierunku poprzecznym (osi y) i wartości
+
+P
+m l
+By
+C
+"
+sin
+.
+= −
+1
+1
+2
+ω
+α
+
+3. Masę  mE  przeciwwagi  E  można dobrać tak, by zrównoważyć częściowo masy
+uczestniczące w ruchu obrotowym i częściowo masy w ruchu posuwisto-zwrotnym.
+Masę  mE  można wtedy wyznaczyć, zakładając pożądany stosunek niewyważonych
+sił o kierunkach poprzecznym i podłużnym.
+
+[STRONA 224]
+Na zakończenie należy również wspomnieć o możliwości wyzerowania dynamicz-
+nych sił oddziaływania w głównym łożysku A (całkowicie lub częściowo) w wyniku
+osadzenia na jednym wale kilku identycznych układów. Przykłady takich rozwiązań
+przedstawiono na rys. 214.
+
+ 14.3. Wyważanie mas obrotowych
+
+Ciało wirujące dokoła jednej ze swych głównych osi bezwładności obciąża pod-
+trzymujące go łożyska tylko siłami oddziaływania statycznego. Tak się zwykle pro-
+jektuje wszelkie elementy typu wirnikowego. Praktycznie jednak taki przypadek jest
+nieosiągalny (niejednorodność materiału, obróbka, montaż) i zwykle w łożyskach wir-
+ników pojawiają się (poza statycznymi) dodatkowe oddziaływania dynamiczne. Aby
+ocenić skalę zjawiska, podamy następujący przykład.
+
+Wirnik o masie  m  =  10 kg  obraca się ze stałą prędkością  ω  =  1000 s–1
+
+(n = 9500 obr/min). W rzeczywistym wykonaniu środek ciężkości  S  tego wirnika jest
+przesunięty względem osi obrotu o wartość  x = 0,1 mm.  Wirnik taki obciaża wtedy
+siła bezwładności  Pb
+
+Pb  =  x ω2 m  =  0,0001· 10002· 10  =  1000 N.
+
+Zwróćmy uwagę na ten wynik. Przy tak małej niedokładności (0,1 mm) siła bez-
+władności jest dziesięciokrotnie większa od siły ciężkości  (Pb/G = 10). Zauważmy
+również, ze siła  Pb,  a więc również i wywoływane tą siłą oddziaływania w łożyskach
+podtrzymujących wirnik są siłami wirującymi.
+
+Rys. 215. Człon obrotowy niewyważony
+
+[STRONA 225]
+W ogólnym przypadku, oprócz siły bezwładności  Pb,  przyłożonej w środku cięż-
+kości, element wirujący obciąża również moment sił bezwładności  Mb.  Obydwa te
+obciążenia wywołują w łożyskach wirnika oddziaływania dynamiczne.
+
+Nasuwa się pytanie: jakie warunki muszą być spełnione by wartości tych oddziały-
+wań były minimalne?
+
+Chcąc ująć rzecz ogólnie, rozpatrzmy człon sztywny pozostający w ruchu obroto-
+wym wokół osi z układu współrzędnych x, y, z (rys. 215) z prędkościa kątową ω i
+przyspieszeniem kątowym ε. Jak można wykazać [1], [2], [12], [13], składowe Pb
+oraz Mb można wyrazić
+
+Pbx  =  m (ω2 ·xS – ε ·yS),
+
+Pby  =  m (ω2 ·yS – ε ·xS),
+(181)
+
+Pbz  =  0.
+
+oraz
+
+Mx  =  ω2 ·Jyz – ε ·Jxz,
+
+My  =  – ω2 ·Jxz – ε ·Jyz,
+(182)
+
+Mz  =   – ε,
+
+gdzie: xS, yS – współrzędne środka S mas wirujących,
+
+Jxz, Jyz – momenty dewiacyjne względem odpowiednich osi,
+Jz
+– moment bezwładności członu względem osi z.
+Po uwzględnieniu (181)  Pb  mozna wyrazić w postaci wzoru
+
+P
+P
+P
+r m
+b
+bx
+by
+S
+=
++
+=
++
+2
+2
+4
+2
+ω
+ε .
+
+Z ostatniego wzoru wynika, że dla wszystkich ω i ε zachodzi
+
+Pb  =  0
+(183)
+
+tylko wtedy, gdy
+
+rS  =  0.
+(184)
+
+Człon wirujący będzie wyważony całkowicie, jeżeli ponadto składowe Mx i My
+momentu sił bezwładności (Mb) bedą równe zeru. (Składowa Mz jest równoważona
+momentami sił zewnętrznych – napędowych – i nie wywołuje oddziaływań dynamicz-
+nych w łożyskach podporowych A i B). Tak więc dla uniknięcia oddziaływań dyna-
+micznych musi zaistnieć również warunek
+
+Mx  =  0,
+(185)
+
+My  =  0.
+
+Warunek ten będzie spełniony dla wszystkich ω i ε, gdy
+
+[STRONA 226]
+Jxz  =  0,
+
+Jyz  =  0,
+(186)
+
+tzn. gdy jedna z głównych osi bezwładności (a) pokryje się z osią obrotu z.
+
+Aby to uzyskać, należy w rozpatrywanym wirniku dokonać odpowiedniej korekty
+rozkładu mas (przez dodawanie lub odejmowanie bądź przemieszczanie). Zabieg taki
+nazywa się powszechnie wyważaniem, przy czym rozróżniamy:
+
+a) wyważanie statyczne, gdy prowadzi do spełnienia warunku (183),
+b) wyważanie dynamiczne, gdy ma na celu spełnieni warunków (183) i (185)
+jednocześnie.
+
+14.3.1. Wyważanie statyczne członów obrotowych (wirników)
+Omawiany zabieg, mający na celu spełnienie warunku  Pb = 0,  oznacza innymi
+słowy sprowadzenie środka ciężkości wirnika do jego osi obrotu. Jest to zabieg sto-
+sunkowo prosty. Można w tym celu ustawić czopy wirnika na gładkich poziomych
+prowadnicach lub rolkach (rys. 216a). Wirnik obróci się wtedy tak, by środek ciężkości
+wirnika zajął położenie najniższe. W rzeczywistości, wskutek istnienia tarcia, będzie
+to cały obszar położeń równowagi. Jego granice można wyznaczyć ustawiając dwu-
+krotnie wirnik tak, by obracał się raz w jedną raz w drugą stronę. Dokładną masę
+korekcyjną należy umieścić nad osią wirnika. Jej ilość dobiera się na drodze kolej-
+nych prób lub poprzez pomiar stopnia niewyważenia na specjalnych urządzeniach.
+
+Rys. 216. Wyważanie statyczne wirnika: a) wykrywanie niewyważenia, b) wyważanie masą mk
+
+[STRONA 227]
+Rys. 217. Wyważanie dynamiczne wirnika: a) interpretacja zjawiska niewyważenia,
+
+b) rozkład mas niewyważenia mi oraz mas wyważających mki
+
+Wirnik wyważony statycznie pozostaje w równowadze w każdym położeniu. Oczywi-
+ście wynik taki uzyska się wtedy, gdy przyłożona masa korekcyjna spełni warunek
+
+mk · rk  =  m · x.
+(187)
+
+Jak wynika z warunku (187), masa korekcyjna mk może być przykładana na do-
+wolnie zakładanym promieniu  rk  i w zasadzie w dowolnej płaszczyźnie  π . Ze
+zrozumiałych powodów zaleca się jednak przyjmować płaszczyznę korekcji tak by
+z = 0  (rys. 216b).
+
+Wyważanie statyczne może być zalecane i wystarczające tylko w przypadku tarcz
+lub kół, w których można przyjąć, że praktycznie masa rozłożona jest w jednej pła-
+szczyźnie. I w tych jednak przypadkach należy się liczyć z możliwością wystąpienia
+określonego momentu sił bezwładności przy obrocie wirnika.
+
+14.3.2. Wyważanie dynamiczne członów obrotowych sztywnych
+Rozważmy ogólny przypadek wirnika osadzonego obrotowo w łożyskach A i B
+(rys. 217a), w których obydwa warunki (183) i (185) nie są spełnione. Występuje
+wtedy, gdy środek  S  masy tego wirnika nie leży na osi obrotu i główna oś bezwład-
+ności a nie pokrywa się z osią obrotu. Do poglądowego przedstawienia problemu
+podzielmy wirnik płaszczyzną π na dwie części i przez  SI  i  SII  oznaczmy ich środki
+mas. Rozpatrzmy problem wyważenia tych mas. Jak wynika z analizy warunków (181)
+
+[STRONA 228]
+Rys. 218. Przykład zasady działania wyważarki dynamicznej
+
+i (182), efekt wyważenia można uzyskać dokładając (lub odejmując) co najmniej dwie
+masy. Niech będą to masy korekcyjne m1 i m2 przyłożone w płaszczyznach π1 i π2
+prostopadłych do osi obrotu, na promieniach r1 i r2 (rys. 217a). Jeżeli wprowadzić
+układ współrzędnych jak na rys. 217b, to zgodnie z (184) i (186) – poszukiwane masy
+korekcyjne m1 i m2 powinny spełniać równania:
+
+mI rI  +  m2 r2 cos α2  +  m1 r1 cos α1  +  mII rII cos αII  =  0,
+
+m2 r2 sin α2  +  m1 r1 sin α1  +  mII rII sin αII  =  0,
+
+zI mI rI  +  z2 m2 r2 cos α2  +  z1 m1 r1 cos α1  +  zII mII rII cos αII  =  0,
+
+(188)
+
+z2 m2 r2 sin α2  +  z1 m1 r1 sin α1  +  zII mII rII sin αII  =  0.
+
+Podany układ równań umożliwia obliczenie czterech niewiadomych. Zakładając
+np. promienie r1 i r2, można wyznaczyć pozostałe parametry mas korekcyjnych, a
+więc  m1,  m2,  α1  i  α2.  Przykładowo dla  z1 = zI,  z2 = zII  z układu równań (188)
+otrzymalibyśmy:
+
+α1   = π,
+
+α2  =  αI – π,
+
+m1 r1  =  mI rI ,
+
+(189)
+
+m2 r2  =  mII rII .
+
+Jak wynika z tego przykładu, problem wyważania dynamicznego byłby względnie
+łatwy, gdyby znany był stan niewyważenia, tzn. wartości mas mI i mII oraz miejsce ich
+położenia. W praktyce są to wielkości nie znane, bo zwykle niezamierzone. Problem
+sprowadza się więc do ich określenia. Dokonuje się tego doświadczalnie z zastosowa-
+niem specjalnych urządzeń, zwanych wyważarkami dynamicznymi. Urządzenia te
+umożliwiają przede wszystkim wyznaczenie w przyjętych płaszczyznach tzw. pła-
+szczyznach niewyważenia
+
+[STRONA 229]
+łożyskach  A  i  B  osadzony jest wyważany
+wirnik tak, by jedna z wybranych pła-
+szczyzn wyważenia przechodziła przez oś
+O  obrotu ramy. Jeżeli wirnik zostanie
+wprawiony w ruch obrotowy siły bezwład-
+ności mas niewyważonych spowodują wy-
+chylenie sie ramy R wokół przegubu  O.
+Wychylanie się ramy z położenia równo-
+wagi, przy ustawieniu wirnika jak na rys.
+218, będzie wywoływane tylko przez siły
+bezwładności niewyważenia przypadające-
+go na płaszczyznę korekcji  π1. O wartości
+tego niewyważenia można wnosić z ampli-
+tudy drgań mierzonej, np. czujnikiem  M.
+Amplituda  A  jest proporcjonalna do siły
+wynuszającej  Pb  =  P1
+
+A1  =  k · P1,
+(191)
+
+gdzie: k  – współczynnik proporcjonalno-
+
+ści, wartość charakterystyczna
+(lecz nie znana) dla całego ze-
+społu rama–wirnik,
+P1 – siła bezwładności niewyważe-
+
+nia odniesionego do płaszczy-
+zny π1.
+W celu wyznaczenia współczynnika k
+przeprowadzamy następujące rozumowanie
+i zabiegi. Zmierzona maksymalna wartość
+amplitudy A1 (określona przy prędkości re-
+zonansowej) pojawiła się w wyniku dzia-
+łania siły  P1  (rys. 219a). Siła  P1  nie jest
+znana, bo nie jest znana masa niewyważe-
+nia m1 i parametry jej położenia  r1  i  α.
+
+Rys. 219. Siły bezwładności w kolejnych
+
+fazach wyważania dynamicznego
+
+µi
+
+i
+i
+m r
+
+m
+=
+⋅
+(190)
+
+będącego miarą przesunięcia masy  mi  członu odniesionego do rozpatrywanej pła-
+szczyzny. Jednocześnie urządzenie to określa miejsce, gdzie należy masę korekcyjna
+przyłożyć lub odjąć.
+
+Poniżej prześledzimy zasadę działania przykładowego rozwiązania wyważarki dy-
+namicznej (rys. 218). Istotnym elementem wyważarki dynamicznej jest rama  R  osa-
+dzona obrotowo w podstawie i podparta w drugim końcu sprężyście. Na ramie w
+
+[STRONA 230]
+W tej sytuacji zamocujemy w dowolnym miejscu, np. w punkcie K (rys. 219b),
+dowolną (lecz znaną) masę próbną mp na promieniu rp. Po ponownym uruchomieniu
+wirnika na czujniku  M  odczytamy maksymalną amplitudę  A2, która jest proporcjo-
+nalna do wypadkowej siły bezwładności obu mas  m1 i mp
+
+A2  =  k· r2,
+
+gdzie
+
+R
+P
+PpK
+2
+1
+=
++
+.
+
+Ten sam pomiar powtórzymy mocując tę samą masę próbną mp po przeciwnej
+stronie wirnika w punkcie L (rys. 219c). Otrzymamy wtedy
+
+A3  =  k · r3,
+
+gdzie
+
+R
+P
+PpL
+3
+1
+=
++
+.
+
+Siły P P
+P
+R
+R
+pK
+pL
+1
+2
+3
+,
+,
+,
+i
+ tworzą plan sił przedstawiony na rys. 220a, amplitudy
+A1, A2, A3 zaś i nie znana Ap, przypadająca na masę próbną mp, tworzą podobny plan
+przedstawiony na rys. 220b.
+
+Z planu tego można określić nie znaną dotychczas  Ap,  wykorzystując np. twier-
+dzenie o przekątnych równoległoboku
+
+2
+2
+2
+1
+2
+2
+2
+3
+2
+A
+A
+A
+A
+p +
+=
++
+,
+
+czyli
+
+A
+A
+A
+A
+p =
++
+−
+2
+2
+3
+2
+1
+2
+2
+2
+,
+(192)
+
+jednocześnie:
+
+Ap  =  k · Pp,
+
+a więc
+
+k
+A
+
+P
+
+p
+
+p
+=
+.
+(193)
+
+Korzystając teraz z wzorów (193) i (191) otrzymamy
+
+P
+A
+
+k
+
+A
+A P
+
+p
+
+p
+1
+1
+1
+=
+=
+,
+
+[STRONA 231]
+Rys. 220. Rysunek pomocniczy do wyznaczania miejsca masy korekcyjnej na elemencie wyważanym
+
+czyli
+
+P
+m r
+A
+A m r
+
+p
+
+p
+p
+1
+1 1
+1
+=
+=
+.
+(194)
+
+W ten sposób można wyznaczyć nieznane dotychczas niewyważenie  P1  w płasz-
+czyźnie π1. Można również określić miejsce masy niewyważonej. Z Δ x, y, z otrzyma-
+my
+
+α =
++
+−
+arccosA1
+
+2
+2
+2
+2
+
+1
+2
+
+A
+A
+
+A A
+
+p
+
+p
+
+.
+(195)
+
+Po wyważeniu wirnika w płaszczyźnie (1) odwracamy wirnik osadzając go tak w
+ramie wyważarki, by płaszczyzny π1 i π2 zamieniły się miejscami i zabiegi te powta-
+rzamy.
+
+Na zakończenie należy podkreślić, że opisaną tu wyważarkę trzeba traktować jako
+przykład dydaktyczny. Współczesne rozwiązania charakteryzują się często pełną elek-
+tronizacją i automatyzacją. Obsługa tych urządzeń sprowadza się zwykle do założenia
+elementu wyważanego, uruchomienia, a następnie odczytu wartości i miejsca przyło-
+żenia masy korekcyjnej. W produkcji seryjnej, np. podczas wyważania wirników sil-
+ników elektrycznych małej mocy, w pełni zautomatyzowana maszyna dokonuje wszy-
+stkich czynności związanych z wyważaniem. Dokonuje również korekty rozkładu masy,
+zwykle nie poprzez dokładanie, lecz usuwanie nadmiaru masy. Dzieje się to za pomo-
+cą nawiercania, frezowania lub szlifowania specjalnie w tym celu już konstrukcyjnie
+przewidzianych miejsc.
+
+Analizowane zagadnienia wyważania dotyczyły przede wszystkim elementów sztyw-
+nych. Jak wiadomo, nie zawsze można takie upraszczające założenia przyjąć. Uwzględ-
+nienie podatności wyważanych elementów ogromnie komplikuje jednak cały problem.
+Nawiązano do tych spraw w rozdz. 15.4.

@@ -1,0 +1,2068 @@
+[STRONA 35]
+II. KINEMATYKA
+
+Kinematyka obejmuje zagadnienia związane z badaniem ruchu mechanizmów, przy
+założeniu, że człony mechanizmów są sztywne i nie uwzględnia się ani wpływu ich
+mas, ani działających sił. Przedmiotem rozważań są więc:
+
+– położenia członów,
+– trajektorie punktów,
+– prędkości liniowe i kątowe,
+– przyspieszenia liniowe i kątowe.
+Do określenia tych parametrów można korzystać z różnorakich metod, np.:
+– graficznych,
+– analitycznych,
+– numerycznych,
+– kombinowanych.
+O wyborze metody decydują: rodzaj badanego problemu, potrzeby dotyczące szyb-
+kości otrzymanych wyników i ich dokładności.
+
+Rozwój współczesnych środków obliczeniowych (komputery, kalkulatory progra-
+mowane) nobilituje przede wszystkim metody analityczne i numeryczne, w obecnej
+dobie jednak stosowane są wciąż jeszcze i metody graficzne.
+
+[STRONA 36]
+3. Metody graficzne
+
+Metody graficzne, dziś już klasyczne, umożliwiają w pewnych przypadkach okreś-
+lenie parametrów ruchu mechanizmów w sposób prosty i bardzo poglądowy. Mają
+niezaprzeczalny aspekt dydaktyczny, łatwiej też z ich pomocą wyjaśnić pewne poję-
+cia kinematyczne. Znajomość metod graficznych ułatwia zwykle dokonanie zapisu
+analitycznego. Stanowią one cenne uzupełnienie pozostałych metod przez to również,
+że umożliwiają sprawdzenie poprawności wyników uzyskanych na innej drodze. Pod-
+stawową wadą metod graficznych jest to, że uzyskane wyniki dotyczą zwykle jednego
+położenia mechanizmu i charakteryzują się określoną dokładnością.
+
+3.1. Podziałki
+
+Stosując graficzne metody analizy kinematycznej przedstawiamy występujące wiel-
+kości, np. przemieszczenie, czas, prędkość, przyspieszenie, w postaci odcinka linii
+prostej. Aby to przedstawienie było jednoznaczne, wprowadza się pojęcie podziałki.
+
+Podziałką będziemy nazywać stosunek wartości wielkości rzeczywistej do warto-
+ści wielkości rysunkowej
+
+Podziałka =  wielkość wartości rzeczywistej
+
+wielkość wartości rysunkowej
+
+Określenie to zapiszemy w postaci
+
+κ x
+
+x
+x
+= ( ) .
+(14)
+
+Podziałkom należy przypisać wymiar zależny zarówno od wymiaru wielkości rze-
+czywistej, jak i wymiaru wielkości rysunkowej. Zazwyczaj wymiarami czasu t, prze-
+mieszczenia l, prędkości v,..., będą odpowiednio sekunda, metr, metr na sekundę, ...
+Wielkość rysunkowa jest przedstawiana najczęsciej w milimetrach. Przy takich zało-
+żeniach będzie
+
+κ t
+
+t
+t
+=
+⎡
+⎣⎢
+
+⎤
+⎦⎥
+( )
+,
+s
+mm
+
+κ l
+
+l
+l
+=
+⎡
+⎣⎢
+
+⎤
+⎦⎥
+( )
+,
+m
+mm
+
+[STRONA 37]
+κ v
+
+v
+v
+=
+⋅
+⎡
+⎣⎢
+
+⎤
+⎦⎥
+( )
+.
+m
+s mm
+
+Podziałki można przyjmować dowolnie, należy tylko pamiętać o tym, że wartość
+podziałki ma istotny wpływ na dokładność uzyskanego wyniku. Oczywiście im mniejsza
+wartość podziałki κ, tym większa dokładność odczytu.
+
+3.2. Położenia i trajektorie
+
+Określanie położeń członów w poszczególnych fazach ruchu mechanizmu oraz
+trajektorii (torów), jakie zakreślają pewne charakterystyczne punkty związane z czło-
+nami ruchomymi, należy do najprostszych zadań analizy kinematycznej. Czynności
+takie, niezbędne np. w fazie projektowania układów ruchliwych, przy korzystaniu z
+metod graficznych są zwykle elementarne.
+
+3.2.1. Położenia
+Jak zaznaczono w podrozdziale 2.2, każdy mechanizm można rozłożyć na grupy
+członów, z których każda po przyłączeniu wolnymi półparami do podstawy tworzy
+układ sztywny. Taki podział mechanizmu umożliwia badanie jego paramterów po-
+przez analizę poszczególnych grup. Jest to pewne udogodnienie, gdyż pozwala zarów-
+no na uogólnienie metod badania, jak również ograniczenie rodzajów omawianych
+mechanizmów. Jednymi z prostszych (według klasyfikacji strukturalnej) są mechaniz-
+my II klasy, najelementarniejszymi zaś grupami są grupy II klasy, tzn. grupy składają-
+ce się z dwóch członów typu  N2  oraz trzech par I klasy postaci obrotowej lub postę-
+powej.
+
+Rozważmy na początek przypadek dwuczłonu  ABC  (rys. 38a). Załóżmy, że po
+pewnym czasie Δt punkty A i C przyjmą położenia  A1  i  C1  (rys. 38b). Wtedy punkt
+B -- przejdzie w położenie  B1,  które znajdziemy na przecięciu łuków  k'B  i  k"B
+zakreślonych z  A1  i  C1  promieniami równymi długości  AB  i  CB.
+
+Rys. 38. Konstrukcja nowego położenia członów grupy II klasy z parami obrotowymi
+
+[STRONA 38]
+Rys. 39. Konstrukcja nowego położenia członów grupy II klasy z zewnętrzną parą postępową
+
+Rys. 40. Konstrukcja nowego położenia członów II klasy z wewnętrzną parą postępową
+
+Rys. 41. Konstrukcja nowego położenia członów grupy II klasy z zewnętrzną i wewnętrzną
+
+parą postępową
+
+[STRONA 39]
+Rys. 43. Konstrukcja nowego położenia członów grupy III klasy
+
+Rys. 42. Konstrukcja nowego położenia członów grupy II klasy z zewnętrznymi parami postępowymi
+
+Jeżeli para zewnętrzna dwuczłonu  ABC  jest parą postępową (rys. 39a), to po
+okreśłonym czasie  Δt  znane jest nowe położenie  A1  punktu  A  oraz nowe położenie
+c1  prowadnicy  c.  Nowe położenie członu (1) i (2) znajdziemy określając położenie
+B1  punktu  B  na przecięciu łuku  k'B  i prostej  k"B  (rys. 39b).
+
+Podobnie, równie elementarnie, można określać nowe położenia pozostałych grup
+i ich możliwych odmian. Dla ćwiczenia proponujemy prześledzić samodzielnie kon-
+strukcje nowych położeń członów kolejnych odmian dwuczłonu (rys. 40–42) oraz
+grupy III klasy z parami obrotowymi (rys. 43).
+
+Korzystając z omówionej metody rozwiązywania poszczególnych grup można już
+bez trudu określać nowe położenia wszystkich członów mechanizmów. Przykłady wyz-
+
+[STRONA 40]
+Rys. 44. Przykład konstrukcji nowego położenia mechanizmu
+
+Rys. 45. Przykład konstrukcji nowego położenia mechanizmu (wytrząsacza do słomy)
+
+z grupą III klasy
+
+naczania nowych położeń mechanizmów płaskich napędu listwy nożowej kosiarki i
+układu wytrząsacza słomy w kombajnie przedstawiono na rys. 44 i 45.
+
+3.2.2. Trajektorie
+Trajektorią lub torem punktu nazywamy miejsce geometryczne jego kolejnych
+położeń w przyjętym układzie odniesienia. Trajektorię można wyznaczyć metodą ge-
+ometryczną, określając kolejne położenia członu, do którego rozpatrywany punkt na-
+leży (rys. 46), lub metodą wzornikową (rys. 47). Jeżeli na wykreślonej drodze punktu
+M  nanieść kolejne jego położenia wyznaczające odcinki drogi przebyte w jednako-
+wych odstępach czasu, to otrzymamy tzw. tor ocechowany (rys. 48). Wykreślanie
+
+[STRONA 41]
+jego jest ułatwione, gdy, jak to zwykle bywa, człon napędzający pozostaje w ruchu
+obrotowym jednostajnym. W mechanizmie z rysunku 48 tak jest, i wtedy jednako-
+wym przedziałom czasu można przyporządkować takie same drogi kątowe korby  AB
+lub odcinka toru punktu  B.
+
+Znajomość kształtu trajektorii niektórych punktów mechanizmu jest czasem niez-
+będna do określania kolejnych położeń mechanizmu (rys. 45). Często kształt wykreś-
+lanej trajektorii decyduje o istocie działania całego mechanizmu (rys. 88, 89). Tor
+ocechowany może być wykorzystany do określania parametrów ruchu rozpatrywane-
+
+Rys. 46. Wykreślanie trajektorii kM metodą geometryczną
+
+Rys. 47. Wykreślanie trajektorii kM przy wykorzystaniu wzornika
+
+[STRONA 42]
+go punktu, np. prędkości i przyspieszenia. Mamy tu na myśli np. metodę toru ocecho-
+wanego lub metodę wykresów czasowych (patrz p. 3.3.5.).
+
+3.3. Prędkości i przyspieszenia
+
+3.3.1. Środki obrotu
+Rozpatrzmy dwa człony k oraz l realizujące względem siebie ruch względny płaski
+(rys. 49.). Załóżmy, że z tymi członami są związane sztywno odpowiednie płaszczy-
+zny  πl  i  πk . Na płaszczyznach tych zawsze można zanleźć takie dwa punkty  Sl  oraz
+Sk,  które pokrywają się ze sobą i mają identyczne prędkości liniowe  (vSl = vSk).
+
+Oznacza to, że względna prędkość tych punktów jest równa zeru  (vSkSl = 0) . Punkt
+oznaczony dalej symbolem  Skl , będziemy nazywać środkiem obrotu członu k wzglę-
+dem l. Jeżeli we wzajemnym płaskim ruchu względnym będzie się znajdować  n  czło-
+nów, to liczba i środków obrotu wyrazi się zależnością
+
+Rys. 49. Ilustracja chwilowego środka obrotu członów k i l
+
+Rys. 48. Przykład toru ocechowanego
+
+[STRONA 43]
+i
+n
+n n
+= ⎛
+
+⎝⎜⎞
+
+⎠⎟=
+−
+⋅
+2
+1
+1 2
+(
+) .
+(15)
+
+W liczbie tej mogą wystąpić tzw. środki obrotu stałe, trwałe i chwilowe. Pojęcia
+te wyjaśnimy na przykładzie czworoboku przegubowego (rys. 50). W układzie tym
+człony (1), (2), (3) wykonują ruchy względem siebie oraz względem podstawy (4).
+Liczba i możliwych środków obrotu wynosi tu
+
+i = ⎛
+
+⎝⎜⎞
+
+⎠⎟=
+⋅
+⋅
+=
+4
+
+2
+3 4
+1 2
+6
+
+Wypiszmy je w sposób uporządkowany:
+
+S12
+S13
+S14
+S23
+S24
+S34
+Wśród nich środki obrotu  S14 i S34  należą do stałych,  S12 i S23  zaś do trwałych
+środków obrotu. Chwilowymi środkami obrotu są  S13  oraz  S24.
+
+W układach kinematycznych położenie stałych i trwałych środków obrotu jest za-
+dane przez położenie odpowiednich par kinematycznych. Chwilowe środki obrotu moż-
+na wyznaczyć korzystając z tego, że leżą na liniach prostopadłych do prędkości względ-
+nych punktów jednego względem drugiego rozpatrywanego członu, lub z twierdzenia
+o trzech środkach obrotu. Mówi ono, że
+
+przy 3 członach  k, l, m,  będących względem siebie w ruchu płaskim, środki
+obrotu  Skl,  Skm,  Slm  leżą na jednej prostej.
+Przydatność tego twierdzenia można prześledzić na przykładzie rozpatrywanego
+czworoboku z rys. 50. Na jednej linii prostej leżą tu odpowiednie środki obrotu  S12,
+S23  i  S13  członów (1), (2), (3), a także następne kombinacje. Zauważmy przy tym, że
+istnieje pewna regularność dotycząca samych indeksów. Przejawia się ona w tym, że
+
+Rys. 50. Środki obrotu członów czworoboku przegubowego
+
+[STRONA 44]
+indeks dowolnego środka obrotu można zestawić z nie powtarzających się znaków
+pozostałych środków. Fakt, że w każdym środku obrotu przecina się ze sobą kilka
+linii (co najmniej 2) można wykorzystać do ich znalezienia. W środku  S13  przecinają
+się linie  b (S23, S12, S13)  oraz  d (S34, S14, S13),  co można odnotować skrótowo
+
+S12 — S23
+S13
+
+S14 — S34
+Podobnie, w poszukiwanym środku  S24,  przecinają się proste  a  i  c,  czyli
+
+S14 — S12
+S24
+
+S34 — S23
+W przypadku określania chwilowych środków obrotu w mechanizmach wieloczło-
+nowych, pewne kłopoty może sprawiać ustalenie właściwej kolejności określania środ-
+ków. Można wtedy skorzystać z metody opartej na przedstawieniu mechanizmu
+w postaci grafu struktury [14]. Metodę tę wyjaśnimy na przykładzie. W mechanizmie
+sześcioczłonowym (rys. 51a) należy określić położenia wszystkich środków obrotu.
+Ze wzoru (15) wynika, że jest ich 15. Wypiszmy je w sposób uporządkowany, obwo-
+dząc kółkiem te, które są wyznaczone przez pary I klasy
+
+S12
+S13
+S14
+S15
+S16
+S23
+S24
+S25
+S26
+S34
+S35
+S36
+S45
+S46
+S56
+
+Rys. 51. Ilustracja metody wyznaczania środków obrotu członów układu w mechanizmach złożonych
+
+[STRONA 45]
+Położenie pozostałych nie oznaczonych (chwilowych) środków obrotu należy okreś-
+lić. W tym celu narysujmy pomocniczo graf struktury tego mechanizmu (rys. 51b), na
+którym punkty zaczernione oznaczają człony, łączące zaś je linie pary kinematyczne,
+rozumiane również jako środki obrotu. Jak się wykazuje [14], można bez trudu zna-
+leźć te środki obrotu, których symbol graficzny (odcinek) dzieli już istniejący czwo-
+robok, wyznaczony przez znane środki obrotu, na dwa trójkąty. W naszym przypadku
+znane już środki obrotu wyznaczają dwa czworoboki  1 2 3 4 1  i  1 4 5 6 1  (rys. 51b).
+Każdy z nich można podzielić na dwa trójkąty, łącząc w nich punkty 1–3, 2–4, 1–5
+i 4–6. Określmy dla przykładu  S24.
+
+Sposób najprostszy podpowiadają dwa trójkąty  1 2 4  oraz  2 3 4,  czyli
+
+S23 — S34
+S24
+
+S12 — S14
+
+Inaczej środek chwilowy  S24  znajdziemy na przecięciu linii  a,  przechodzącej
+prze środki  S23  i  S34,  oraz linii  b,  przechodzącej przez  S12  i  S14.  Podobnie można
+wyznaczyć pozostałe chwilowe środki obrotu.
+
+Należy tu przypomnieć, że znajomość położeń chwilowych środków obrotu uła-
+twia okreżlanie kierunków prędkości, przełożeń itd.
+
+3.3.2. Związki podstawowe analizy kinematycznej
+Człony mechanizmów płaskich realizują ruchy: postępowe, obrotowe i płaskie zło-
+żone. Przypomnijmy podstawowe związki i zależności dotyczące prędkości i przy-
+spieszeń liniowych i kątowych dla tych wymienionych ruchów.
+
+Ruch postępowy
+Człon jest w ruchu postępowym wtedy, gdy dowolny odcinek  BC,  związany
+z tym członem, zachowuje we wszystkich fazach ruchu położenie równoległe. Ruch
+taki realizuje suwak po prowadnicy prosto-
+liniowej, ale też np. łącznik 3 równoległo-
+boku przegubowego (rys. 52).
+
+Tory wszystkich punktów związanych z
+członem będącym w ruchu postępowym są
+jednakowe (rys. 53a), prędkości  vi  zaś i
+przyspieszenia  ai  w tym samym położe-
+niu identyczne (rys. 53b i c). Kierunki pręd-
+kości są styczne do torów, kierunki przy-
+spieszeń zależą natomiast od kształtu toru i
+parametrów ruchu. Jest więc
+
+Rys. 52. Przykład mechanizmu z członem (3)
+
+ w ruchu postępowym
+
+vB = vc = vi,    ω = 0,
+(16)
+
+aB = aC = ai,    ε = 0.
+(17)
+
+[STRONA 46]
+Ruch obrotowy
+Ruch obrotowy członu  BC  (rys. 54a) wokół środka obrotu  O  charakteryzuje się
+tym, że wszystkie punkty tego członu zakreślają tory kołowe koncentryczne. Jak wia-
+domo
+
+vi = ω ri   lub   v
+r
+i
+i
+=
+×
+ω
+,
+(18)
+
+przy czym: ri – promień obrotu punktu
+
+ ω – prędkość kątowa członu   BC.
+
+Rys. 54. Człon w ruchu obrotowym: a) rozkład prędkości, b) rozkład przyspieszeń
+
+Rys. 53. Tory, prędkości i przyspieszenia punktów członu BC w ruchu postępowym
+
+[STRONA 47]
+Wektory  vi  prędkości liniowej punktów członu są styczne do torów tych punktów,
+czyli prostopadłe do promieni obrotu. Wektory te są widziane ze środka obrotu  O
+pod tym samym kątem
+
+αB = αC = αi.
+
+Na przyspieszenie  ai  punktów  I  w ruchu obrotowym składają się:
+przyspieszenie normalne
+
+a
+r
+n
+
+i
+i =
+⋅
+ω 2
+   lub
+(
+)
+a
+r
+n
+
+i
+i =
+×
+×
+ω
+ω
+
+oraz przyspieszenie styczne
+
+a
+r
+t
+
+i
+i =
+⋅
+ε
+ lub   a
+r
+t
+
+i
+i =
+×
+ε
+.
+
+Jak wynika z zapisu wektorowego, składowa  ai
+
+n  ma kierunek promienia obrotu i
+zwrot do środka obrotu  O, składowa  ai
+
+t  natomiast kierunek prostopadły do promie-
+nia obrotu i zwrot zgodny z przyspieszeniem kątowym  ε  (rys. 54b).
+
+Całkowite przyspieszenie ai wyraża się sumą wektorową
+
+a
+a
+a
+i
+i
+i
+n
+t
+=
++
+(19)
+
+lub algebraicznie
+
+a
+a
+a
+r
+i
+
+n
+t
+i
+i
+i
+=
++
+=
++
+(
+)
+(
+)
+.
+2
+2
+4
+2
+ω
+ε
+(19a)
+
+Przy stałej prędkości kątowej członu  (ω = const,  ε = 0)  przyspieszenie całkowite
+ai  jest równe przyspieszeniu normalnemu.
+
+Ruch złożony płaski
+1. Jeżeli dowolny odcinek  BC  (rys. 55) związany na sztywno z członem zajmuje
+w kolejnych fazach ruchu w stosunku do siebie położenie nierównoległe, to mówimy
+o ruchu płaskim złożonym.
+
+Rys. 55. Człon BC w ruchu płaskim złożonym
+
+Rys. 56. Interpretacja ruchu złożonego
+członu BC za pomocą chwilowego środka obrotu
+
+[STRONA 48]
+Rys. 57. Ruch złożony płaski członu BC jako
+
+ suma ruchu postępowego i obrotowego
+
+Rys. 58. Człon BC w ruchu złożonym płaskim
+
+i jego chwilowy środek przyspieszeń
+
+Ruch ten można interpretować jako ruch obrotowy wokół chwilowego środka obrotu
+S leżącego na przecięciu prostopadłych do prędkości liniowych punktów związanych
+z członem (rys. 56). Wynika z tego, że prędkości dowolnych punktów członu będące-
+go w tym ruchu widać z bieguna  S  pod tym samym kątem  α,  natomiast
+
+ω =
+=
+=
+v
+SC
+
+v
+SB
+
+v
+SI
+
+C
+B
+I
+(20)
+
+jest prędkością kątową tego członu. Spostrzeżenie to można zastosować do wyznacze-
+nia prędkości dowolnego punktu  I  członu przy danych prędkościach dwóch innych
+punktów lub prędkości jednego punktu i danym położeniu chwilowego środka obrotu  S.
+
+Ruch złożony członu interpretuje się również jako wynik ruchu postępowego
+i obrotowego jednocześnie (rys. 57). W interpretacji tej relację między prędkościami
+dwóch punktów, np.  B  i  C  zapiszemy w postaci
+
+v
+v
+v
+C
+B
+CB
+=
++
+   lub   v
+v
+v
+B
+C
+BC
+=
++
+.
+(21)
+
+Wektor  v
+v
+CB
+BC
+= −
+  reprezentuje tu prędkość względną punktu  C  względem
+B.  Prędkość względna  vCB  ma kierunek prostopadły do promienia  BC  i pozostaje
+z prędkością kątową tego członu w relacji
+
+vCB  =  ωCB lCB .
+
+Przez analogię do chwilowego środka obrotu  S  można operować pojęciem chwi-
+lowego środka przyspieszeń  P,  tj. takiego punktu związanego z rozpatrywanym czło-
+nem, którego przyspieszenie jest równe zeru   (ap = 0), rys. 58.
+
+[STRONA 49]
+Położenie punktu  P  jest zazwyczaj różne od położenia środka obrotu  S.  Wektory
+
+przyspieszeń np. a
+a
+B
+C
+i
+ (rys. 58), tworząc z odcinakmi  PB  i  PC  jednakowe kąty
+φ, są widoczne z punktu P pod tym samym kątem ψ.
+
+W niektórych wypadkach dogodniej jest, rozpatrując przyspieszenie poszczegól-
+nych punktów członu w ruchu złożonym, interpretować ten ruch jako sumę ruchu
+postępowego i obrotowego (rys. 59). Między przyspieszeniami dowolnych dwóch punk-
+tów, np.  B i C,  tego członu zachodzi związek
+
+a
+a
+a
+C
+B
+CB
+=
++
+,
+(22)
+
+w którym
+
+ a
+a
+a
+CB
+CB
+
+n
+
+CB
+
+t
+=
++
+.
+Składowa normalna przyspieszenia względnego
+
+a
+l
+v
+
+l
+CB
+
+n
+
+CB
+
+CB
+
+CB
+=
+⋅
+=
+ω 2
+
+2
+,
+
+ma kierunek  CB  i zwrot od  C  do  B,  składowa zaś styczna przyspieszenia względ-
+nego
+
+a
+l
+CB
+
+t
+
+CB
+=
+×
+ε
+
+jest wektorem o kierunku prostopadłym do  CB  i zwrocie zgodnym z przyspiesze-
+niem kątowym.
+
+Jest więc
+
+a
+a
+a
+a
+C
+B
+CB
+
+n
+
+CB
+
+t
+=
++
++
+.
+(23)
+
+Rys. 60. Graficzny obraz związków między
+
+prędkościami wybranych punktów B i C
+
+należących do różnych członów
+
+Rys. 59. Interpretacja przyspieszenia względnego
+
+ aCB członu BC w ruchu złożonym płaskim
+
+[STRONA 50]
+Związek ten pozwala na graficzne lub grafoanalityczne określenie przyspieszenia
+dowolnego punktu, jeżeli znane jest np. przyspieszenie innego punktu oraz  ω,  ε
+i odległość tych punktów.
+
+Rozważmy z kolei przypadek ruchu suwaka (2) (rys. 60) współpracującego z ru-
+chomą prowadnicą (1). Przez  B  oznaczono punkt związany z członem (1), przez  C
+natomiast punkt pokrywający sie z punktem  B,  lecz należący do członu (2). w wyni-
+ku ruchu członu (1) związany z nim punkt  B  ma prędkość  vB,  punkt  C  natomiast
+przemieszca się dodatkowo względem członu (1) z prędkością  vCB.  Wynikową pręd-
+kość punktu  C  rozpatrywaną w układzie odniesienia można wyrazić
+
+v
+v
+v
+C
+B
+CB
+=
++
+,
+
+gdzie vCB – prędkość względna punktu  C  względem  B.
+
+Kierunek tej prędkości określa oczywiście aktualne położenie prowadnicy.
+Przyspieszenie punktu  C  (rys. 61) można wyrazić równaniem wektorowym
+
+a
+a
+a
+C
+B
+CB
+=
++
+,
+(24)
+
+w którym  aCB  jest względnym przyspieszeniem składającym się z przyspieszeń:
+normalnego, stycznego i Coriolisa,
+
+a
+a
+a
+a
+CB
+CB
+
+n
+
+CB
+
+t
+
+CB
+
+c
+=
++
++
+,
+(25)
+
+Składowe przyspieszenia względnego są okreslone następująco
+
+a
+v
+CB
+
+n
+CB
+=
+
+2
+
+ρ
+,
+
+gdzie ρ  – promień krzywizny prowadnicy dla miejsca współpracy z suwakiem (w
+
+punkcie  B).
+
+Przyspieszenie to występuje tylko przy
+prowadnicach krzywoliniowych. w przy-
+padku stosowania prowadnicy prostolinio-
+wej  (ρ = ∞)  jest więc
+
+a
+v
+CB
+
+n
+CB
+=
+∞
+
+2
+ =  0.
+
+Kierunek tego wektora pokrywa się z
+kierunkiem promienia ρ, skierowany zaś
+jest do środka krzywizny. Składowa stycz-
+na przyspieszenia ma kierunek równoległy
+do prędkości względnej  vCB,  moduł zaś
+określa zależność
+
+Rys. 61. Składowe przyspieszenia względnego
+
+wybranych punktów B i C należących
+
+do członów (1) i (2)
+
+[STRONA 51]
+a
+v
+
+t
+CB
+
+t
+CB
+= d
+
+d
+.
+
+Kierunek i zwrot przyspieszenia Coriolisa wynikają z zapisu wektorowego
+
+a
+v
+CB
+
+c
+
+CB
+=
+×
+2ω
+,
+
+można je ustalić również obracając wektor prędkości względnej vCB o 90°, zgodnie
+z prędkością kątową unoszenia. Ostatecznie więc
+
+a
+a
+a
+a
+a
+C
+B
+CB
+
+n
+
+CB
+
+t
+
+CB
+
+c
+=
++
++
++
+.
+(26)
+
+Podstawowe związki, które przytoczono, mogą być stosowane w różnych meto-
+dach określania parametrów ruchu członów mechanizmów i związanych z nimi punk-
+tów.
+
+3.3.3. Metoda toru ocechowanego
+Niech będzie dana trajektoria ki punktu I (rys. 62a), należącego do członu mecha-
+nizmu. Trajektorię tę ocechowano tak, że przemieszczenia po jej fragmentach  p i q,
+pomiędzy punktami  K – 1,  K oraz K,  K + 1,  odpowiadają równym przedziałom
+czasowym Δt. Po zastąpieniu rzeczywistych przemieszczeń  p i q  odpowiednio we-
+ktorami  a i b  (rys. 62b), średnią prędkość punktu  I  w położeniu  K  można wyrazić
+zależnością
+
+v
+v
+v
+K
+
+a
+b
+≅
++
+2
+,
+
+Rys. 62. Wyznaczanie prędkości i przyspieszeń metodą toru ocechowanego
+
+[STRONA 52]
+czyli
+
+v
+a
+b
+t
+K ≅
++
+2∆
+(27)
+
+lub
+
+v
+c
+
+t
+K ≅2∆,
+(27a)
+
+Po uwzględnieniu podziałki przemieszczeń κl uzyskano
+
+v
+(c)
+
+t
+K
+
+l
+≅
+κ
+2∆.
+(28)
+
+Średnie przyspieszenie punktu I w położeniu K można wyrazić wzorem
+
+a
+v
+v
+t
+K
+
+b
+a
+≅
+−
+∆
+,
+
+co prowadzi do
+
+a
+b
+a
+
+t
+K ≅
+−
+
+∆2
+(29)
+
+lub
+
+a
+d
+
+t
+K ≅
+
+∆2 .
+
+Po uwzględnieniu podziałki przemieszczeń
+
+a
+(d)
+
+t
+K
+
+l
+2
+≅
+κ
+∆
+
+,
+(30)
+
+Jak wiadomo, mechanizmy charakteryzują się cyklicznością ruchu, to znaczy po
+pewnym okresie T powtarza się położenie, prędkość oraz przyspieszenie. Załóżmy, że
+liczba okresów T wynosi n w czasie jednej minuty. Cechowanie toru przeprowadzono
+w ten sposób, że okres T podzielono na m równych przedziałów Δt. Jest więc
+
+T  =  mΔt   oraz   T
+n
+= 60.
+
+Ostatecznie więc, ze wzoru (28) i (30)
+
+v
+(c)
+m n
+K
+
+l
+≅
+⋅
+⋅
+κ
+
+120
+,
+(31)
+
+a
+(d)
+m
+n
+K
+
+l
+≅
+⋅
+⋅
+κ
+2
+2
+
+3600
+.
+(32)
+
+[STRONA 53]
+Rys. 63. Plan prędkości: a) człon BCM w ruchu złożonym płaskim, b) plan prędkości członu BCM
+
+Dla porządku należy odnotować, że wraz ze wzrostem m przedziałów wzrasta do-
+kładność uzyskanych wyników. Jednak wraz ze wzrostem liczby przedziałów m ro-
+śnie wpływ błędów rysunkowych. Zalecane jest [11] następujące przyjęcie liczby
+przedziałów:
+
+m = 18 – jeżeli wyznaczona trajektoria mieści się w formacie  A6,
+m = 24 – jeżeli wyznaczona trajektoria mieści się w formacie  A4.
+Orientacyjne błędy w wyznaczeniu prędkości wynoszą wtedy 6–4%, a w wypadku
+przyspieszeń 12–8%. W liczbach tych nie jest zawarty błąd związany z dokładnością
+wyznaczenia punktów toru ocechowanego.
+
+3.3.4. Metoda planów
+Niech będzie dany człon  BCM  w ruchu złożonym płaskim (rys. 63a) i niech  vB,
+vC, vM będą prędkościami punktów  B,  C  i  M  tego członu. Jeżeli wektory prędkości
+narysować w dowolnej podziałce κv, rozpoczynając z dowolnego punktu πv, to końce
+ich, oznaczone odpowiednimi symbolami  b,  c  i  m,  wyznaczą pewną figurę  bcm
+(rys. 63b). Figura taka, jako miejsce geometryczne końców wektorów prędkości punk-
+tów tego samego członu, nosi nazwę planu prędkości członu, a punkt πv bieguna
+planu prędkości. Posługując się odpowiednimi związkami między prędkościami punk-
+tów  B,  C  i  M,  np.
+
+v
+v
+v
+C
+B
+CB
+=
++
+,
+
+v
+v
+v
+M
+B
+MB
+=
++
+,
+
+v
+v
+v
+M
+C
+MC
+=
++
+
+[STRONA 54]
+[UWAGA: Strona 54 (str. 53 w pliku PDF) jest osadzonym skanem/obrazem bez warstwy tekstowej.]
+
+[STRONA 55]
+(rys. 64a) odłożione w tej samej podziałce z jednego bieguna πa tworzą końcami  b,  c
+i  m  figurę  bcm  (rys. 64b). Przez analogię do planu prędkości, figurę taką będziemy
+nazywać planem przyspieszeń członu. Plan  bcm  jest podobny do członu  BCM
+i obrócony względem niego o kąt (180 – φ), zgodnie z przyspieszeniem kątowym  ε,
+przy czym
+
+ϕ
+ε
+ω
+= arctg
+.
+2
+
+Odcinki łączące odpowiednie końce wektorów określają przyspieszenie względne
+poszczególnych punktów, np.
+
+mc
+aMC
+
+a
+=
+κ
+,
+
+gdzie  κa  [m/s2·mm] jest podziałką planu przyspieszeń.
+
+Na ogół przyspieszenie względne całkowite jest sumą wektorową składowej nor-
+malnej i stycznej, co przykładowo pokazano dla przyspieszenia aMC
+
+a
+a
+a
+MC
+MC
+
+n
+
+MC
+
+t
+=
++
+
+lub
+
+cm
+cn
+nm
+=
++
+.
+
+Wektor  aMC
+
+n
+ ma kierunek  MC,  zwrot od  M  do  C,  a moduł
+
+a
+v
+
+l
+NC
+
+n
+MC
+
+MC
+=
+
+2
+.
+
+Przyspieszenie względne styczne a
+l
+MC
+
+t
+
+MC
+= ε
+  ma kierunek prostopadły do  MC.
+Plany przyspieszeń kolejnych członów mechanizmu wykreślone z jednego bieguna πa
+tworzą plan przyspieszeń mechanizmu, za którego pomocą można określać dowolne
+przyspieszenia liniowe i kątowe.
+
+W dalszym ciągu przedstawiono sposoby wyznaczania prędkości i przyspieszeń
+dla wybranych grup Assura.
+
+Grupa dwuczłonowa drugiej klasy z trzema parami obrotowymi
+Grupę tę pokazano schematycznie na rysunku 65a. Załóżmy, że w wyniku wstęp-
+nych obliczeń kinematycznych określono:
+
+– prędkość  vA  oraz przyspieszenie  aA  punktu  A,
+– prędkość  vC  oraz przyspieszenie  aC  punktu  C.
+Analizując ruch punktu  B  napiszemy:
+– dla członu  AB
+
+v
+v
+v
+B
+A
+BA
+=
++
+,
+
+[STRONA 56]
+– dla członu  BC
+
+v
+v
+v
+B
+C
+BC
+=
++
+,
+
+tak więc
+
+v
+v
+v
+v
+v
+B
+A
+BA
+C
+BC
+=
++
+=
++
+.
+(33)
+
+W zależności (33) znane są wektory prędkości punktów  A  oraz  C,  co zaznaczono
+przez ich trzykrotne podkreślenie. Kierunki prędkości względnych są prostopadłe do
+odpowiednich członów (rys. 65a), co zaznaczono przez jednokrotne podkreślenie  vBA
+i  vBC  w rozpatrywanej zależności. Równanie to rozwiążemy graficznie. Wykreślając
+z bieguna  πv  wektory vA oraz  vC ,  a następnie odpowiednio kierunki prędkości
+względnych, wyznaczymy prędkość  vB  punktu  B  (rys. 65b).
+
+Rys. 65. Plan prędkości i przyspieszeń grupy II klasy
+
+[STRONA 57]
+Podobnie, aby wyznaczyć przyspieszenie  aB  punktu  B  napiszemy
+– dla członu  AB
+
+a
+a
+a
+a
+B
+A
+BA
+
+n
+
+BA
+
+t
+=
++
++
+,
+
+– dla członu BC
+
+a
+a
+a
+a
+B
+C
+BC
+
+n
+
+BC
+
+t
+=
++
++
+,
+
+tak więc
+
+a
+a
+a
+a
+a
+a
+a
+B
+A
+BA
+
+n
+
+BA
+
+t
+
+C
+BC
+
+n
+
+BC
+
+t
+=
++
++
+=
++
++
+.
+(34)
+
+W równaniu (34) znane są wektory  aA  oraz  aC,  moduły składowych normalnych
+wektorów zaś przyspieszeń względnych obliczymy odpowiednio
+
+a
+v
+
+l
+a
+v
+
+l
+BA
+
+n
+BA
+
+BA
+
+BC
+
+n
+BC
+
+BC
+=
+=
+
+2
+2
+;
+.
+(35)
+
+Wektory te mają kierunki odpowiednich członów, zwroty zaś odpowiednio od punk-
+tu  B  do punktów  A  i  C.  Kierunki składowych stycznych wektorów przyspieszeń
+względnych są prostopadłe do odpowiednich członów (rys. 65a). Tak więc znane co
+do modułu, kierunku i zwrotu wektory przyspieszeń podkreślono w zależności (34)
+trzema kreskami, wektory zaś znane co do kierunku – jedną kreską. Zależność (34)
+rozwiążemy graficznie następująco:
+
+Z dowolnie przyjętego bieguna  πa  wykreślimy wektory  aC  oraz  aA.  Dodając
+odpowiednio wektory przyspieszeń normalnych względnych, a następnie wykreślając
+kierunki przyspieszeń stycznych wyznaczymy punkt b, stanowiący koniec wektora  aB
+przyspieszenia punktu  B  (rys. 65c).
+
+Grupa czteroczłonowa trzeciej klasy z parami obrotowymi
+Analizę kinematyczną grup tego typu (rys. 66) prowadzi się korzystajac z tzw.
+punktów Assura. Punktem Assura będziemy nazywać punkty  R,  S  lub  T  członu
+trójwęzłowego  ABC  pokrywające się z punktem przecięcia odpowiednich kierunków
+jego dwóch członów dwuwęzłowych (rys. 66a). Jeżeli znane są prędkości i przyspie-
+szenia punktów  D,  E  i  F,  to kolejnośc operacji zmierzających do określenia
+prędkości i przyspieszenia punktów  A,  B  i  C  może być następująca:
+
+– dla punktu  R  napiszemy
+
+v
+v
+v
+v
+v
+v
+R
+A
+RA
+D
+AD
+RA
+=
++
+=
++
++
+(
+),
+
+oraz
+(36)
+
+v
+v
+v
+v
+v
+v
+R
+B
+RB
+E
+BE
+RD
+=
++
+=
++
++
+(
+).
+
+[STRONA 58]
+Wektory prędkości ruchu względnego  vAD  i  vRA  oraz  vBE  i  vRB  mają jednakowe
+kierunki, można je więc zastąpić odpoweidnio jednym wektorem, a zatem zależności
+(36) można zastąpić przez równania:
+
+v
+v
+v
+R
+D
+RD
+=
++
+
+oraz
+(37)
+
+v
+v
+v
+R
+E
+RE
+=
++
+.
+
+w równaniach tych prędkości  vD  i  vE  są zadane, natomiast  vRD  oraz  vRD  znane co
+do kierunku. Odkładając od przyjętego bieguna  πv  wektory  vD  i  vE  oraz przeprowa-
+dzając przez ich końce  d  i  e,  prostopadłe do  RD  oraz  RE,  wyznaczymy w ich
+punkcie przecięcia  r  koniec wektora  vR  (rys. 66b). Prędkość punktu  C  wyznaczy-
+my z zależności
+
+v
+v
+v
+C
+F
+CF
+=
++
+
+oraz
+(38)
+
+v
+v
+v
+C
+R
+CR
+=
++
+.
+
+Graficzne wyznaczenie prędkości punktu  C  pokazano również na rys. 66b. Ko-
+rzystając np. z zasady podobieństwa planu prędkości członu do członu można następ-
+nie wyznaczyć prędkośc punktów  A  oraz  B.
+
+Tym samym punktem  R  można określić przyspieszenie punktów  A,  B  i  C
+członu trójwęzłowego (rys. 67a). Najpierw wyznaczymy przyspieszenie aR korzystając z
+równań
+
+a
+a
+a
+a
+a
+a
+a
+a
+a
+R
+A
+RA
+
+n
+
+RA
+
+t
+
+D
+AD
+
+n
+
+AD
+
+t
+
+RA
+
+n
+
+RA
+
+t
+=
++
++
+=
++
++
++
++
+
+oraz
+(39)
+
+a
+a
+a
+a
+a
+a
+a
+a
+a
+R
+B
+RB
+
+n
+
+RB
+
+t
+
+E
+BE
+
+n
+
+BE
+
+t
+
+RB
+
+n
+
+RB
+
+t
+=
++
++
+=
++
++
++
++
+
+w których przyspieszenie normalne
+
+a
+v
+
+l
+a
+v
+
+l
+RA
+
+n
+RA
+
+RA
+
+AD
+
+n
+AD
+
+AD
+=
+=
+
+2
+2
+;
+,
+
+a
+v
+
+l
+a
+v
+
+l
+RB
+
+n
+RB
+
+RB
+
+BE
+
+n
+BE
+
+BE
+=
+=
+
+2
+2
+;
+,
+
+obliczamy korzystając z planu prędkości.
+
+[STRONA 59]
+Rys. 66. Przykład grupy III klasy i jej plan prędkości
+
+[STRONA 60]
+Rys. 67. Przykład grupy III klasy i jej plan przyspieszeń
+
+[STRONA 61]
+Rówanie (39) można przedstawić w postaci
+
+a
+a
+a
+a
+a
+a
+R
+D
+AD
+
+n
+
+RA
+
+n
+
+AD
+
+t
+
+RA
+
+t
+=
++
++
++
++
+,
+
+a
+a
+a
+a
+a
+a
+R
+E
+BE
+
+n
+
+RB
+
+n
+
+BE
+
+t
+
+RB
+
+t
+=
++
++
++
++
+
+lub, po wprowadzeniu, dla uproszczenia, odpowiednich symboli sum wektorów rów-
+noległych,
+
+a
+a
+a
+a
+R
+D
+RD
+
+n
+
+RD
+
+t
+=
++
++
+,
+
+a
+a
+a
+a
+R
+E
+RE
+
+n
+
+RE
+
+t
+=
++
++
+,
+
+(40)
+
+Graficzne rozwiązanie równań (40) przedstawiono na rysunku 67b. Przyspieszenie
+punktu  C  wyznaczymy z równań
+
+a
+a
+a
+a
+C
+R
+CR
+
+n
+
+CR
+
+t
+=
++
++
+
+oraz
+(41)
+
+a
+a
+a
+a
+C
+F
+CF
+
+n
+
+CF
+
+t
+=
++
++
+,
+
+w których
+
+a
+v
+
+l
+a
+v
+
+l
+CR
+
+n
+CR
+
+CR
+
+CF
+
+n
+CF
+
+CF
+=
+=
+
+2
+2
+;
+.
+
+Rozwiązując równanie (41) graficznie, a następnie korzystając np. z podobieństwa
+planu przyspieszeń członu do członu, możemy wyznaczyć przyspieszenie punktów  A
+i  B.
+
+Dysponując ogólną metodą rozwiązywania poszczególnych grup można przy ich
+zastosowaniu analizować praktycznie wszystkie mechanizmy dźwigniowe. Należy
+w tym celu dokonać w badanym mechanizmie analizy strukturalnej i wydzielenia
+odpowiednich grup. Idee tę zilustrowano przykładem.
+
+Niech będzie dany mechanizm  DABCMN (rys. 68a), w którym należy określić
+prędkość  vN  przy zadanej prędkości kątowej  ω2  korby  DA.  Zauważmy, że przy
+tych założeniach jest to mechanizm II klasy i można w nim wyróżnić dwie grupy II
+klasy, tzn. grupę 34  (ABC)  i grupę 56  (MNP)  (rys. 68b). Grupy te należy rozwiązy-
+wać w tej kolejności, stosując omówiony wzór dla grupy II klasy (rys. 65).
+
+Załóżmy z kolei, że dla tego samego układu należy określić ω4 przy zadanej pręd-
+kości  v6  członu (6) (rys. 69a). Tym razem, wychodząc od członu czynnego (6),
+
+[STRONA 62]
+Rys. 68. Założenia do analizy kinematycznej mechanizmu: a) schemat mechanizmu II klasy,
+
+b) składowe grupy Assura
+
+można wyróżnić tylko jedną grupę III klasy (rys. 69b). Rozwiązując tę grupę według
+omówionego wzoru (rys. 66) znajdziemy  vc,  a więc również  ω4.
+
+3.5.5. Metoda wykresów kinematycznych
+Wykresy kinematyczne są graficznym przedstawieniem zależności funkcyjnej dro-
+gi, prędkości liniowej i przyspieszenia liniowego lub kąta obrotu, prędkości kątowej i
+przyspieszenia kątowego członu od określonego parametru. W takim przedstawieniu
+ruchu punktu lub członu mechanizmu parametrem może być czas lub dowolna inna
+współrzędna uogólniona, np. droga wybranego punktu lub kąt obrotu członu czynnego.
+
+Podczas sporządzania wykresów kinematycznych pewne przebiegi (np. s  =  s(t))
+należy poddać operacji różniczkowania (np. v  =  ds/dt) lub całkowania (np. v
+a t
+= ∫d ).
+Czasem dogodnie jest operacje te przeprowadzać graficznie, korzystając z odpowie-
+dnich metod, które przedstawiono dalej.
+
+Różniczkowanie graficzne metodą stycznych
+Dla zadanej krzywej przemieszczeń  s(t)  (rys. 70a) należy znaleźć przebieg zmian
+prędkości  v(t)  w funkcji czasu. Załóżmy na początku, że zadany wykres s(t) i szuka-
+ny  v(t)  będą miały wspólną podziałkę czasu  κt [s/mm], co umożliwi usytuowanie
+układów współrzędnych jak na rys. 70.
+
+Na krzywej  s(t)  przyjmijmy dowolne punkty 1s, 2s, ..., np. odpowiadające jedna-
+kowym odcinkom czasu  Δt  i do krzywej w tych punktach poprowadźmy styczne.
+
+[STRONA 63]
+Przez punkt  Hv,  przyjęty dowolnie na ujemnej osi czasu układu (v, t), poprowadźmy
+proste równoległe do stycznych, które na osi  v  odetną odcinki proporcjonalne do
+prędkości w chwilach odpowiadających punktom  1s, 2s, ... Konstrukcja przedstawio-
+na na rys. 70b prowadzi do punktów 1v, 2v, ..., a tym samym do szukanej krzywej v(t).
+
+Aby ustalić podziałkę  κv  wykresu  v(t)  przypomnijmy, że dla dowolnego punktu  I
+
+v
+s
+
+t
+
+s
+
+t
+i
+
+i
+s
+
+t
+
+i
+s
+
+t
+
+i
+=
+=
+=
+d
+
+d
+
+d
+
+d
+κ
+κ
+
+κ
+κ
+α
+( )
+
+( )
+tg
+.
+
+Ponieważ z drugiej strony
+
+tg αi
+
+i
+
+v
+
+v
+e
+= ( ) ,
+
+otrzymamy więc
+
+v
+v
+e
+i
+
+s
+
+t
+
+i
+
+v
+= κ
+
+κ
+
+( ) .
+
+Rys. 69. Założenia do analizy kinematycznej mechanizmu: a) schemat mechanizmu III klasy,
+
+b) składowe grupy Assura
+
+[STRONA 64]
+Rys. 70. Przykład graficznej metody różniczkowania funcji: a) krzywa s(t),
+
+b) rezultat różniczkowania v(t)
+
+Porównując tę zależność ze znaną ogólną zależnością
+
+vi  =  (vi) κv,
+
+otrzymamy podziałkę prędkości
+
+κ
+κ
+κ
+v
+
+s
+
+t
+ve
+=
+⋅
+.
+(42)
+
+Podobnie, różniczkując wykres, np.  v(t),  dla uzyskania przebiegu  a(t),  otrzyma-
+my podziałkę
+
+κ
+κ
+κ
+a
+
+v
+
+t
+ae
+=
+⋅
+.
+
+[STRONA 65]
+Należy zwrócić uwagę, że o ile jednokrotne różniczkowanie jest operacją stosun-
+kowo dokładną, o tyle dwukrotne powtarzanie tej operacji może prowadzić do istot-
+nych błędów.
+
+Całkowanie graficzne metodą stycznych
+Jest to operacja odwrotna do różniczkowania graficznego. Umożliwia ona np. zna-
+lezienie przebiegu przemieszczeń  s(t)  na podstawie wykresu prędkości  v(t)  (rys.
+71). Omówimy ją na takim właśnie przykładzie.
+Daną krzywą  v(t)  (rys. 71a) podzielimy dowolnie punktami 1v, 2v, ..., a rzędne
+tych punktów przeniesiemy na oś prędkości v. Tak otrzymane punkty łączymy z do-
+wolnie przyjętym na ujemnej osi czasu biegunem  Hv.  Otrzymamy w ten sposób
+kierunki stycznych do krzywej przemieszczeń  s(t)  w odpowiednich punktach 1s,
+2s,... Styczne do krzywej o tych kierunkach tworzą w układzie  (s, t)  linię łamaną  1s,
+L12, L23, ...,  (rys. 71b), która jednoznacznie określa szukaną krzywą  s(t).  Do wykre-
+ślenia tej linii, poza kierunkami stycznych jest niezbędny punkt początkowy 1s oraz
+punkty L12, L23, ...
+
+Rys. 71. Przykład graficznej metody całkowania funkcji: a) krzywa v(t), b) rezultat całkowania s(t)
+
+[STRONA 66]
+Pierwszy z nich, określający jednocześnie stałą całkowania, ustala się na podsta-
+wie warunków brzegowych. W celu określenia pozostałych  L12, L23, ...  korzystamy
+z następujących konstrukcji. Poszczególne przedziały czasowe  12, 23, ... dzielimy
+liniami  l12, l23, ...  tak, aby utworzone figury, na rysunku jednakowo zakreskowane,
+miały takie same pola. Linia  l12  na przecięciu ze styczną wyprowadzoną z  1s  daje
+L12 – początek następnej stycznej  L12–L23.  Określanie położeń kolejnych punktów
+2s, 3s, ... na stycznych oraz sposób wykreślania samej krzywej s(t) nie wymaga bliż-
+szych wyjaśnień.
+
+Podziałkę  κs  otrzymanego wykresu  s(t),  korzystając ze wspomnianej już od-
+wrotności operacji całkowania do różniczkowania, zapiszemy na podstawie (42)
+
+κs  =  κv · κt · ev .
+(43)
+
+Omówione metody graficznego różniczkowania i całkowania umożliwiają otrzy-
+mywanie różnych, w zależności od potrzeby, charakterystyk ruchu punktów lub czło-
+nów mechanizmów. Charakterystyki takie są przedstawiane zwykle w funkcji czasu
+
+Rys. 72. Analiza ruchu punktu M metodą wykresów kinematycznych
+
+[STRONA 67]
+Rys. 73. Tor ocechowany, hodograf prędkości i przyspieszeń punktu M
+
+lub parametru zależnego od czasu w sposób liniowy, np. kąta obrotu korby o stałej
+prędkości kątowej.
+
+Załóżmy, że interesuje nas pełna charakterystyka ruchu punktu  M  (rys. 72), nalę-
+żącego do członu pewnego mechanizmu. Załóżmy dalej, że posługując się metodą
+przedstawioną w podrozdz. 3.2. otrzymano tor ocechowany  kM  punktu  M.  Następ-
+nie, po przyjęciu układu współrzędnych xy, zrzutowano na jego osie tor ocechowany i
+otrzymano wykresy przemieszczeń  sx(t)  oraz  sy(t).  Po zróżniczkowaniu oddzielnie
+obu wykresów, otrzymano odpowiednio  vx(t)  i  vy(t)  oraz  ax(t)  i  ay(t).  Rzeczywiste
+wartości prędkości i przyspieszeń w poszczególnych punktach drogi otrzymujemy su-
+mując geometrycznie odpowiednie składowe. Na rysunku 72 przedstawiono sumowa-
+nie dla:  v
+v
+v
+x
+y
+6
+6
+6
+=
++
+. Należy pamiętać, że dogodnie jest wektorowe rezultaty ana-
+lizy zestawić w tzw. hodografy prędkości i przyspieszeń (rys. 73), otrzymane przez
+wykreślenie wektorów ze wspólnych biegunów  πv  i  πa.  Interesujące właściwości
+tych hodografów (wektor przyspieszenia ai ma kierunek stycznej do krzywej  kv  w
+punkcie  i, moduł jego równa się chwilowej prędkości poruszania się po kv końca
+wektora  vi) pozwalają nie tylko na sprawdzenie poprawności wyników, ale również
+umożliwiają określenie interesujących nas parametrów inną metodą.

@@ -1,0 +1,173 @@
+[STRONA 79]
+5. Metody numeryczne
+
+Na ogół poznane metody graficzne i analityczne są przydatne do analizy stosunko-
+wo prostych mechanizmów. Ograniczeniem stosowania metod graficznych jest ich
+dokładność, a często i przejrzystość konstrukcji geometrycznych. W przypadku me-
+tod analitycznych uzyskanie rozwiązań w zamkniętej postaci jest często żmudne i
+pracochłonne. w takich przypadkach można sięgać po zwykle niezawodne (zwłaszca
+przy korzystaniu z techniki komputerowej) metody numeryczne.
+
+W praktyce stosuje się metody numeryczne najczęściej do korygowania wyników
+otrzymanych innym sposobem i traktowanych jako pierwsze przybliżenia, albo do
+zastępowania wybranych fragmentów obliczeń. Metod numerycznych jest bardzo wiele,
+tu ograniczymy się jedynie do przytoczenia jednej z nich: metody przyrostów skoń-
+czonych.
+
+5.1. Metoda przyrostów skończonych
+
+Metodę przyrostów skończonych przedstawimy na przykładzie badania ruchu punktu
+M po torze kM (rys. 79). Interesuje nas prędkość vi i przyspieszenie ai ruchu tego
+punktu. Do dyspozycji mamy kolejne położenia tego punktu oznaczone indeksami ...
+i – 2, i – 1, i , i + 1, i + 2, ... zajmowane przez niego w równych odstępach czasu Dt.
+Przybliżone wartości składowych prędkości wzdłuż osi x i y w położeniu i można
+wyznaczyć z zależności [12]
+
+v
+x
+x
+t
+xi
+
+i
+x
+=
+−
++
+−
+1
+1
+2∆
+,
+
+(74)
+
+v
+y
+y
+t
+yi
+
+i
+i
+=
+−
++
+−
+1
+1
+2∆
+.
+
+przy czym oczywiście
+
+v
+v
+v
+v
+
+v
+i
+ix
+iy
+
+yi
+
+xi
+=
++
+=
+2
+2 ,
+arctg
+α
+
+Podobnie przyspieszenie w położeniu i określają wzory
+
+[STRONA 80]
+a
+x
+x
+x
+t
+xi
+
+i
+i
+i
+=
+−
++
++
+−
+1
+1
+2
+2
+∆
+
+,
+
+a
+y
+y
+y
+t
+yi
+
+i
+i
+i
+=
+−
++
++
+−
+1
+1
+2
+2
+∆
+
+,
+
+(75)
+
+przy czym
+
+a
+a
+a
+i
+xi
+yi
+=
++
+2
+2 ,   β = arctg
+a
+
+a
+
+yi
+
+xi
+
+.
+
+Należy podkreślić, że wyniki uzyskane tą metodą są z założenia przybliżone, przy
+czym przybliżenie to zależy dodatkowo od dokładności określenia przyrostów Dxi,
+Dyi oraz wartości przedziału czasu Dt. Metoda ta może być z powodzeniem stosowana
+do okreslania prędkości i przyspieszenia w przypadku, gdy przyrosty położeń są okre-
+ślone dokładnie, np. z zależności anlitycznej – funkcji położenia. Można w ten sposób
+określać również parametry ruchu w przypadku danych o położeniu, uzyskanych z
+pomiaru. Konieczność taka występuje np. przy ocenie parametrów ruchu popychacza
+w rzeczywistym mechanizmie krzywkowym, gdzie geometria profilu krzywki nie jest
+bliżej znana. Należy pamiętać, że w takich przypadkach, w wyniku nieodzownych
+błędów pomiarowych, należy liczyć się również z dużą niedokładnością wyników
+obliczeń, zwłaszcza przy określaniu przyspieszeń. Zachodzi wtedy potrzeba stosowa-
+nia odpowiednich metod statystycznych, które do określania przyspieszeń w danym
+położeniu mechanizmu stosują dane z pomiaru w kilku sąsiednich położeniach. Od-
+powiednia metoda numeryczna nazywa się rachunkiem wyrównawczym [12].
+
+Rys. 79. Ilustracja do metody przyrostów skończonych

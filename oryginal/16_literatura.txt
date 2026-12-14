@@ -1,0 +1,34 @@
+[STRONA 246]
+LITERATURA
+
+[1] ADAMCZYK E., JUCHA J., MILLER S., Teoria mechanizmów i maszyn, Wro-
+
+cław, PWr., 1980.
+[2] ARTOBOLEWSKI J. J., Teoria mechanizmov i mašin, Moskva 1967.
+[3] DZIOGLU B., Getrieblehre, Fr Vieweg, Sohn. Braunschweig 1965.
+[4] LEVITSKIJ N.J., Teoria mechanizmov i mašin, Moskva, Nauka, 1979.
+[5] KOŻEWNIKOW S., Teoria mechanizmów i maszyn, Warszawa, Wyd. MON,
+
+1956.
+[6] MILLER S., Zarys teorii mechanizmów i maszyn, Wrocław, PWr., 1974.
+[7] MILLER S., Układy kinematyczne (podstawy projektowania), Warszawa, WNT,
+
+1988.
+[8] MINKOV K., Robotika (skrypt Uniwersytetu sofijskiego), Sofia, 1986.
+[9] MORECKI A., ODERFELD J., Teoria maszyn i mechanizmów, Warszawa, PWN,
+
+1987
+[10] NOWIŃSKI W.L., Komputerowy system dialogowy przeznaczony do rozwiązy-
+
+wania zagadnień TMM. Rozprawa doktorska 1987 (Bibl. Nauk. Politechniki Łódz-
+kiej).
+[11] ODERFELD J., Wstęp do mechanicznej teorii maszyn, Warszawa, WNT, 1962.
+[12] OLĘDZKI A., Podstawy teorii maszyn i mechanizmów, Warszawa, WNT, 1987.
+[13] PARSZEWSKI Z., Teoria maszyn i mechanizmów, Warszawa, WNT, 1974.
+[14] PYLAK K., BARTNIK R., Zbiór zadań z TMM, Wydawnictwa Uczelniane Poli-
+
+techniki Lubelskiej 1986.
+[15] SZALA W., Zasady stabilizacji zmiennych obciążeń momentowych w maszynach
+
+ceramicznych. Praca doktorska. Politechnika Wrocławska 1976.
+[16] VOLMER J., Getriebtechnik, VEB, Verlag Technik 1969

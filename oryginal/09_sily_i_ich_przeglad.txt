@@ -1,0 +1,466 @@
+[STRONA 136]
+9. Siły i ich przegląd
+
+Siły działające na człony układów mechanicznych można podzięlić na siły czynne
+(napędowe) i siły bierne (oporu).
+
+Pierwsze z nich charakteryzują się tym, że ich wektory tworzą z wektorami pręd-
+kości punktów przyłożenia sił kąty ostre. Siły te podtrzymują ruch układu mechanicz-
+nego. Opory, którymi nazywamy siły tworzące z odpowiednimi wektorami prędkości
+kąty rozwarte, przeciwstawiają się ruchom. Wśród nich należy rozróżnić tzw. opory
+użyteczne, czyli te, których pokonanie jest związane z wykonywaniem pracy celowej
+i użytecznej oraz opory szkodliwe, do których należy zaliczyć przede wszystkim siły
+tarcia w parach kinematycznych, opory ośrodka itp. Siły obciążające poszczególne
+człony dzieli się dalej na zewnętrzne i wewnętrzne. Do sił zewnętrznych zaliczamy
+te, których źródło leży poza rozpatrywanym członem, np. siły ciężkości, siły techno-
+logiczne itp. Do sił wewnętrznych zaliczamy siły występujące między członami me-
+chanizmu lub w rozpatrywanej części mechanizmu, np. w przekroju poprzecznym
+członu.
+
+Odmienna naturę mają siły bezwładności, będące źródłem tzw. obciążeń dyna-
+micznych. Ze względu na szczególne znaczenie, jakie odgrywają te siły we współcze-
+snej technice, omówiono je bardziej szczegółowo.
+
+9.1. Siły bezwładności i ich redukcja
+
+Na elementarną masę dmi (rys. 140a) w ruchu, scharakteryzowanym przyspiesze-
+niem ai, działa siła bezwładności
+
+d
+d
+.
+P
+m a
+bi
+i
+i
+= −
+⋅
+
+Na człon o masie rozłożonej w sposób ciągły działa więc pewnego rodzaju ciągłe
+pole sił elementarnych. Taki rzeczywisty stan obciążenia należy uwzględnić przy okre-
+śleniu wynikających stąd naprężeń wewnętrznych. Do pewnych jednak celów, np. do
+wyznaczania sił roboczych i oddziaływania w parach kinematycznych, można i dogo-
+dnie jest zastąpić takie obciążenie ciągłe umownymi siłami skupionymi. W ogólnym
+przypadku efekt działania wszystkich elementarnych sił bezwładności dla członu bę-
+dącego w ruchu złożonym można przedstawić w postaci jednej siły  Pb  przyłożonej
+w środku masy  S  członu oraz pary sił  Mb  (rys. 140b). Siła
+
+P
+m a
+b
+S
+= −
+⋅
+.
+(100)
+
+[STRONA 137]
+gdzie:
+m – masa członu,
+aS – przyspieszenie środka masy członu.
+Jak wynika z zapisu wektorowego, siła  Pb  ma kierunek przyspieszenia  aS  i zwrot
+przeciwny do zwrotu przyspieszenia, moduł zaś równy  m aS.
+
+Moment sił bezwładności  Mb  względem środka masy
+
+M
+J
+b
+S
+= −
+⋅ε.
+(101)
+
+gdzie:
+JS – masowy moment bezwładności członu względem osi prostopadłej do pła-
+      szczyzny ruchu i przechodzącej przez środek masy,
+ε – przyspieszenie kątowe członu.
+Ogólnie
+
+J
+m
+S
+
+m
+= ∫ρ2d
+(102)
+
+lub
+
+J
+mi
+S
+s
+=
+2,
+
+gdzie
+is – promień bezwładności.
+Jeżeli moment  Mb  zastąpić parą sił  Pb  taką, by jej ramię  h  było równe
+
+h
+M
+
+P
+
+b
+
+b
+=
+* ,
+
+siły zaś tworzące tę parę (rys. 141a) będą spełniać warunek
+
+P
+P
+m a
+b
+b
+S
+*
+,
+=
+= −
+⋅
+
+Rys. 140. Redukcja sił bezwładności: a) pole elementarnych sił bezwładności,
+
+b) układ zastępczy pola sił
+
+[STRONA 138]
+to siły  Pb  i  Pb
+
+*  jako równe sobie i przeciwnie skierowane, wzajemnie się równowa-
+żą. Wtedy druga siła  Pb
+
+*  pary, jako jedyna siła reprezentuje efekt działania wszyst-
+kich elementarnych sił bezwładności (rys. 141b).
+
+Szczególnymi przypadkami ruchów płaskich są ruchy postępowe i obrotowe.
+Upraszcza się wtedy zagadnienie sił bezwładności towarzyszących takim ruchom.
+
+1. Człon w ruchu postępowym (rys. 142). Z założenia  ε  =  0,  a więc  Mb  =  0,  co
+oznacza, że siły bezwładności działające na taki człon redukują się do jednej siły
+
+P
+m a
+b
+S
+= −
+⋅
+.
+
+przechodzącej przez środek masy.
+
+2. Człon w ruchu obrotowym niejednostajnym wokół środka ciężkości S (rys. 143).
+W związku z tym
+
+Rys. 142. Człon w ruchu postępowym.
+
+Pb – wypadkowa sił bezwładności
+
+Rys. 143. Człon Bc w ruchu obrotowym wokół
+
+środka ciężkości. Efektem działania
+
+sił bezwładności moment sił Mb
+
+Rys. 141. Układ zastępczy reprezentujący siły bezwładności: a) siła wypadkowa Pb i para sił Pb
+
+*,
+b) siła wypadkowa Pb
+
+* przesunięta względem S na odległość h
+
+[STRONA 139]
+as  = 0,  a więc  Pb  =  0.
+
+Wynikiem działania elementarnych sił bezwładności jest tylko moment bezwład-
+ności
+
+M
+J
+b
+S
+= −
+⋅ε.
+
+3. Człon w ruchu obrotowym niejednostajnym wokół osi nie przechodzącej prze
+środek ciężkości (rys. 144a). W tym przypadku
+
+P
+m a
+b
+S
+= −
+⋅
+ i  M
+J
+b
+S
+= −
+⋅ε.
+
+Zastępując moment odpowiednio dobraną parą sił Pb
+
+*, równą Pb, można moment
+i siłę zredukować do jednej siły  Pb
+
+*,  której linia działania przechodzi prze punkt W,
+zwany punktem wahnień lub uderzeń (rys. 144b). Punkt ten można traktować tak,
+jak gdyby w nim była skupiona masa całego członu, odległość zaś  BW  jako długość
+zredukowaną wahadła fizycznego otrzymanego przez podwieszenie członu  BC  w
+punkcie  B. Odległość  BW,  zawsze większą od  BS,  można określić
+
+BW  =  BS + SW  =  ρ + e,
+(103)
+
+przy czym
+
+SW
+e
+h
+J
+m a
+
+m i
+
+m a
+
+i
+i
+S
+
+s
+
+s
+
+s
+
+t
+
+s
+s
+=
+=
+=
+⋅
+⋅
+⋅
+=
+⋅
+
+⋅
+
+=
+⋅
+=
+sin
+sin
+,
+α
+
+ε
+
+α
+
+ε
+ε
+ρ ε
+ρ
+
+2
+2
+2
+
+czyli
+
+e
+is
+=
+
+2
+
+ρ ,
+(104)
+
+Rys. 144. Człon BC w ruchu obrotowym. Redukcja sił bezwładności
+
+[STRONA 140]
+Rys. 146. Metoda mas zastępczych: a) człon rzeczywisty, b) model dynamiczny
+
+z naniesionymi siłami bezwładności
+
+Na podstawie tych ustaleń można przyporządkować każdemu członowi układu ki-
+nematycznego siłę bezwładnośći lub moment sił bezwładności, jeżeli tylko znana jest
+masa członu, jej rozkład oraz ruch. Zilustrowano to na przykładzie układu kinema-
+tycznego przedstawionego na rys. 145, gdzi każdemu członowi przyporządkowano
+zredukowaną siłę bezwładności.
+
+Rozwiązanie takie poprzedza zwykle określenie samych przyspieszeń, czego do-
+konujemy np. metodą planu przyspieszeń, oraz ustalenie masowych momentów bez-
+władności. Te ostatnie można obliczyć analitycznie za pomocą wzoru (102), przy
+członach łatwych do opisania, lub zawsze wyznaczyć doświadczalnie, posługując się
+jedną ze znanych metod: wahadła fizycznego, zawieszenia jedno- lub trzynitkowego.
+
+9.1.1. Metoda mas zastępczych
+W niektórych przypadkach korzystniejszy może się okazać inny sposób wyznacza-
+nia sił bezwładności, polegający na uprzednim zastąpieniu członu (rys. 146a) jego
+modelem złożonym z kilku mas skupionych (rys. 146b).
+
+Rys. 145. Przykład mechanizmu dźwigniowego obciążonego układem zredukowanych sił bezwładności
+
+[STRONA 141]
+Gdy znamy przyspieszenia  ai  poszczególnych punktów masowych, nietrudno przy-
+porządkować im siły bezwładności  Pbi  (rys. 146b), a redukując je przez kolejne
+sumowanie (np. za pomocą wieloboku sznurowego) otrzymujemy wypadkową  Pb
+tych sił oraz jej linię działania.
+
+Model członu zastosowany do określania wypadkowej sił bezwładności musi być
+dynamicznie równoważny członowi, tzn. mieć:
+
+– tę samą masę całkowitą,
+– tak samo położony środek ciężkości,
+– identyczny moment bezwładnośći względem środka ciężkości.
+Warunki te można zapisać za pomocą następujących równań:
+
+m
+m
+i =
+∑
+,
+
+m x
+m x
+i i
+s
+=
+⋅
+∑
+,
+
+m y
+m y
+i
+i
+s
+=
+⋅
+∑
+,
+
+(105)
+
+m x
+y
+J
+m x
+y
+i
+i
+i
+s
+s
+s
+(
+)
+(
+),
+2
+2
+2
+2
++
+=
++
++
+∑
+
+w których:
+mi
+– masa zastępcza umieszczona w i-tym punkcie,
+xi, yi – współrzędne i-tych mas zastępczych w układzie współrzędnych
+
+prostokątnych xOy (rys. 146),
+xs, ys – współrzędne środka ciężkości,
+m
+– masa członu rzeczywistego,
+Js
+– masowy moment bezwładności członu rzeczywistego względem
+
+środka masy członu.
+Każdą masę zastępczą można opisać trzema parametrami  mi,  xi  i  yi.  Mamy więc
+łączną liczbę  3n  parametrów, z których 4 (liczba równań) można obliczyć. Można
+więc założyć  p  parametrów, przy czym musi być spełniony warunek
+
+p  =  3n – 4,
+
+z którego wynika, że n ≥ 2.
+
+Zwróćmy uwagę, że już przy  n = 4  można narzucić położenia wszystkich czterech
+mas zastępczych, np. w tych punktach, których przyspieszenia znamy lub dogodnie
+można je określić.
+
+Stosunkowo łatwo rozwiązuje się układ równań (105), jeżeli jedna z mas zastep-
+czych przyjąc w środku masy S, a tam z kolei umieścić początek układu współrzęd-
+nych. W takim przypadku, np. dla łącznika  BC  (rys. 147), mamy
+
+mB + mS + mC  =  m,
+
+– mB·b + mC· c  =  0,
+
+ mB·b2 + mC· c2  =  JS .
+
+[STRONA 142]
+Rys. 148. Redukcja mas: a) układ rzeczywisty, b) model dynamiczny złożony
+
+z członów nieważkich i mas skupionych
+
+Po rozwiązaniu
+
+m
+J
+b l
+m
+J
+c l
+m
+m
+J
+b c
+B
+
+S
+
+C
+
+S
+
+S
+
+S
+=
+⋅
+=
+⋅
+=
+−
+⋅
+,
+,
+.
+
+Masy skupione dogodnie jest umieścić w środkach par obrotowych, co znacznie
+upraszcza określanie przyspieszeń.
+
+W ten sposób można zastąpić przykładowy mechanizm korbowodzikowy (rys. 148a)
+dogodnym układem mas skupionych (rys. 148b). Człony (2) i (3) zastąpiono układami
+trzech mas skupionych (w przegubach i środkach ciężkości) co oznacza, że
+
+mB  = mB2 + mB3   i   mC  =  mC3 + mC4 .
+
+Taki układ modelowy (rys. 148b) jest równoważny dynamicznie układowi fizycz-
+nemu (rys. 148a).
+
+Rys. 147. Człon dwuwęzłowy BC i jego trójmasowy model dynamiczny

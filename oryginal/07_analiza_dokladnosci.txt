@@ -1,0 +1,395 @@
+[STRONA 128]
+7. Analiza dokładności
+
+Przy określaniu parametrów kinematycznych zakładano dotychczas, że człony roz-
+patrywanego układu są sztywne, a ich geometria znana. W rzeczywistości, podatność
+obciążonych siłami członów, a także niedokładne ich wykonanie, sprawia, że geome-
+tria członów tylko w przybliżeniu odpowiada założeniom projektanta. Oznacza to, że
+rzeczywiste położenie członów i związanych z nimi punktów odbiegają od położeń
+nominalnych. Fakt ten prowadzi w dalszym ciągu do wniosku, że również rozpatrwa-
+ne tory, prędkości i przyspieszenia, określone przy założeniu wymiarów nominal-
+nych, należy traktować jako wielkości przybliżone. Oczywiście, rozpatrywane zmia-
+ny mogą dotyczyć modułów tych wielkości, kierunków, a nawet ich zwrotów. Należy
+zasygnalizować już w tym miejscu, że to samo dotyczy również obciążeń statycznych
+i dynamicznych.
+
+W świetle podanych spostrzeżeń pojawia się potrzeba ilościowego opisu rozpatry-
+wanych zmian. Najistotniejszą, bo decydującą o zmianie pozostałych parametrów,
+jest zmiana położenia układu. Przeanalizujemy ją bliżej, uwzględniając tylko niedo-
+kładności wykonania. Przede wszystkim wprowadzimy kilka podstawowych pojęć:
+
+Błędem będziemy nazywać różnice wartości wielkości rzeczywistej i nominalnej.
+Błędy mogą dotyczyć wymiarów liniowych i kątowych, a ponadto ustawienia, zwich-
+rowania, owalu, mimośrodu itp. W dalszym ciągu będziemy się zajmować przede
+wszystkim błędami wymiarów liniowych i kątowych.
+
+Jeżeli przez  xrz  oznaczymy wymiar rzeczywisty, przez  xn  zaś wymiar nominalny,
+to błąd  Δx  wymiaru  x  wyrazimy
+
+Δx  =  xrz – xn.
+
+Błędy nazywa się również odchyłkami. Przy całej serii mierzonych elementów, np.
+członów  AB (rys. 134), wykonanych na ten sam wymiar nominalny x, błędy (odchył-
+ki) rozłożą się w określonym pasmie. Szerokość tego pasma, czyli tzw. tolerancję T
+określa maksymalny błąd dodatni – odchyłka górna G oraz maksymalny błąd ujemny
+– odchyłka dolna F. Zachodzi relacja
+
+T  =  G – F.
+(91)
+
+Błędy lub tolerancje wymiarów opisujących geometrię członów będziemy nazy-
+wać dalej błędami lub tolerancjami wymiarowymi. Błędy te powodują, jak już po-
+wiedziano, zmianę kształtu członu rzeczywistego w stosunku do kształtu nominalne-
+go. Fakt ten można prześledzić na przykładzie trójwęzłowego członu  ABC  (rys. 135).
+
+[STRONA 129]
+Załóżmy, że wykonano całą serię tych elementów, opisanych wymiarami  x1,  x2,  x3,
+przy określonych tolerancjach  Tx1,  Tx2,  Tx3 (rys. 135a). W normalnych warunkach
+każdy element  ABC  będzie inny. Każdy będzie charakteryzował się innymi błędami
+Δx1,  Δx2,  Δx3.  Zestawmy w myśli wszystkie te elementy rzeczywiste tak, by punkty
+Ai pokryły się ze sobą w punkcie O i kierunki  AiBi  pokrywały się z kierunkiem l.
+Wtedy wszystkie punkty  B  będą leżały na odcinku  L  (o długości  Tx1), punkty  Ci
+natomiast w polu  P  opisanym tolerancjami  Tx2  i  Tx3  (rys. 135b).
+
+Nietrudno zauważyć, że rzeczywiste kształty takiego członu ABC, wykonanego
+przy tych samych tolerancjach wykonawczych, będą różne dla różnych sposobów jego
+zwymiarowania. Można to prześledzić na kolejnych przykładach przedstawionych na
+rys. 136. W tym świetle dobór odpowiedniego sposobu zwymiarowania nabiera szcze-
+gólnego znaczenia.
+
+Wracając do układów kinematycznych, złożonych z takich rzeczywistych czło-
+nów, zwrócimy jeszcze raz uwagę na to, że zmiany ich kształtów powodują zmianę
+położeń tych członów (w układzie) w stosunku do położeń nominalnych. Jeżeli poło-
+
+Rys. 134. Ilustracja pojęcia błędu, odchyłki i tolerancji
+
+Rys. 135. Człon trójwęzłowy: a) sposób zwymiarowania, b) rozrzut położeń punktów węzłowych
+
+[STRONA 130]
+żenie jakiegoś rozpatrywanego członu lub punktu jest opisane wymiarami będącymi
+funkcją innych wymiarów wykonawczych, to wymiarowi temu, zwanemu dalej wy-
+miarem wynikowym, można przypisać błąd lub tolerancję wynikową.
+
+Rozpatrzmy przykładowo popularny układ napędowy  ABC (rys. 137a). Jeżeli  x1,
+x2  i  x3  przyjąć za wymiary wykonawcze, to interesujący nas kąt  ψ, określający
+położenie ramienia  BC,  jako funkcja wymiarów  x1,  x2  i  x3 będzie wymiarem
+wynikowym, błąd  Δψ  i  Tψ  zaś odpowiednio błędem i tolerancją wynikową.
+
+W projektowaniu układów kinematycznych wyłaniają się dwa zagadnienia inży-
+nierskie dotyczące:
+
+a) określenia przewidywanych tolerancji wynikowych przy zadanych tolerancjach
+wykonawczych,
+
+b) doboru tolerancji wykonawczych, zapewniających założoną z góry tolerancję
+wynikową.
+
+7.1. Określanie błędu i tolerancji wynikowej
+
+Rozpatrywany w analizie dokładności układ kinematyczny dogodnie jest zastąpić
+ciągiem jego wymiarów wykonawczych oraz zamykającym wymiarem wynikowym.
+Taki ciąg wymiarów będziemy nazywać łańcuchem wymiarowym. Przykładowy łań-
+cuch wymiarowy, dla układu z rys. 137a, przedstawiono na rys. 137b.
+
+W naszych rozważaniach ogólnych oznaczamy dalej wymiary wykonawcze przez
+xi,  wymiar wynikowy zaś przez  b.  Przy takich oznaczeniach napiszemy
+
+b  =  f(xi).
+(92)
+
+Znalezienie błędu  Δb  wymiaru wynikowego b przy zadanych wymiarach  xi,
+błędach wykonawczych  Δxi  oraz znanej postaci funkcji  f  jest formalnie proste
+
+Rys. 136. Przykłady kolejnych sposobów zwymmiarowania i rozrzuty położeń punktów węzłowych
+
+członów trójwęzłowych
+
+[STRONA 131]
+Rys. 137. Układ napędowy ABC: a) schemat kinematyczny zwymiarowany, b) łańcuch wymiarowy
+
+b  =   f(xi) + f(xi + Δxi).
+(93)
+
+W praktyce, korzystanie z wzoru (93) prowadzi jednak do bardzo pracochłonnych
+i kłopotliwych rachunków. Z tych względów w teorii dokładności rozwija się funkcję
+(92) w szereg Taylora i przyjmuje do obliczeń tylko wyraz liniowy szeregu. Godząc
+się z pewnym przybliżeniem, otrzymujemy
+
+∆
+∆
+b
+w
+x
+i
+i
+i
+
+i n
+=
+
+=
+
+=
+∑
+
+1
+(94)
+
+gdzie
+
+w
+b
+x
+i
+
+i
+= ∂
+
+∂
+.
+(95)
+
+Wielkość  wi  nosi nazwę współczynnika wpływu i będzie przedmiotem rozważań
+w kolejnym rozdziale.
+
+Z zależności (94) można korzystać wówczas, gdy znane są błędy  Δxi,  a więc gdy
+rozpatrujemy układ rzeczywisty. W fazie projektowania należy założyć losowy roz-
+kład tych błędów zarówno co do modułu, jak i znaku. Rachunek prawdopodobieństwa
+i statystyka prowadzą wtedy do związku
+
+(
+)
+∆
+∆
+b
+w
+x
+i
+i
+i
+
+i n
+*
+.
+=
+⋅
+=
+
+=
+∑
+
+1
+
+2
+(96)
+
+Często dogodniej jest rozpatrywać nie błędy, lecz tolerancje. W tym celu można
+stosować analogiczne związki
+
+T
+w T
+b
+i
+xi
+i
+
+i n
+=
+
+=
+
+=
+∑
+
+1
+;
+(97)
+
+[STRONA 132]
+oraz
+
+(
+)
+T
+w T
+b
+i
+xi
+i
+
+i n
+*
+.
+=
+⋅
+=
+
+=
+∑
+
+1
+
+2
+(98)
+
+Zależność (94) będziemy stosować we wszystkich przypadkach, w których należy
+oczekiwać losowych rozkładów błędów, zależność (97) zaś przy ich najbardziej nie-
+korzystnym rozkładzie. Inaczej wystąpienie tolerancji większej od  Tb
+
+*  jest praktycz-
+nie niemożliwe, a większej od  Tb  zupełnie niemożliwe. Zależnością (97) należy się
+posługiwać wyjątkowo, gdyż skrajna ostrożność jest uzasadniona ze względów tech-
+nicznych i ekonomicznych.
+
+7.2. Określanie współczynników wpływu
+
+Współczynnik wpływu można określić przez bezpośrednie różniczkowanie funkcji
+wymiarowej (92), co na ogół prowadzi do bardzo pracochłonnych rachunków. Z tego
+względu, w praktyce przyjęły się dogodniejsze graficzne metody określania współ-
+czynników wpływu.
+
+Spośród wielu metod określenia współczynników ωi, dotychczas najszersze zasto-
+sowanie znalazła metoda opracowana przez N.G. Brujewicza. Polega ona na prostej
+interpretacji kinematycznej. Dzieląc licznik i mianownik zależności (95) przez  ∂τ
+otrzymamy
+
+w
+b
+x
+i
+
+i
+= ∂
+∂τ
+∂
+∂τ
+/
+
+/
+.
+
+Jeżeli przedział czasu  ∂τ  będzie dążył do zera, to w granicy otrzymamy
+
+w
+v
+v
+i
+
+b
+
+xi
+=
+.
+(99)
+
+Ze wzoru tego wynika, że współczynnik wpływu wi można interpretować jako
+stosunek prędkości zmiany wymiaru wynikowego do odpowiedniej prędkości zmiany
+i-tego wymiaru wykonawczego, przy założeniu niezmienności pozostałych wymia-
+rów. Wprowadzając, zgodnie z wzorem (99), zmienne wymiary wykonawcze, otrzy-
+mamy pewne układy kinematyczne – tzw. mechanizmy pomocnicze – o ruchliwości
+jeden. Otrzyma się więc tyle mechanizmów pomocniczych, ile uwzględniono w anali-
+zie błędów wykonawczych.
+
+W położeniu układu kinematycznego, w którym ma być przeprowadzona analiza
+dokładności, należy najpierw układ unieruchomić (nałożyć liczbę więzów odpowia-
+dającą ruchliwości teoretycznej), a dopiero potem wprowadzać mechanizmy pomoc-
+nicze według N.G. Brujewicza. Sposób korzystania z metody omówiono na przykła-
+dzie.
+
+[STRONA 133]
+Niech będzie dany układ kinematyczny przedstawiony na rys. 138. Wymiar  b,
+określający położenie punktu  E,  jest funkcją wymiarów wykonawczych  x1, x2, x3
+oraz wartości kąta  φ.  Jest więc wymiarem wynikowym. Określmy współczynniki
+wpływu wymiarów  x1, x2, x3. W tym celu sporządzamy schematy mechanizmów za-
+stępczych (rys. 139a) oraz kreślimy plany prędkości dla tych mechanizmów zastęp-
+czych (rys. 139b). Zauważmy, że we wszystkich przypadkach mechanizmy pomocni-
+cze zapewniają możliwość zmiany tylko wymiaru badanego przy niezmiennych war-
+tościach wymiarów pozstałych. Zakładając np. jednostkową wartość prędkości tych
+zmian, można w ten sposób określić wpływ zmiany poszczególnych wymiarów na
+zmianę wymiaru wynikowego  b.  Otrzymujemy więc
+
+w
+v
+
+v
+w
+v
+
+v
+w
+v
+
+v
+
+E
+E
+E
+1
+1
+
+1
+2
+2
+
+2
+3
+3
+
+3
+1
+=
+=
+=
+=
+;
+;
+.
+
+Gdy znane są wartości współczynników wpływu, można określić spodziewaną to-
+lerancję  Tb  wymiaru wynikowego przy zadanych tolerancjach  Ti  wymiarów  xi.
+Zgodnie z wzorem (98), otrzymamy
+
+(
+)
+(
+)
+(
+)
+T
+w T
+w T
+w T
+b
+x
+x
+x
+*
+.
+=
++
++
+1
+1
+2
+2
+2
+2
+3
+3
+2
+
+Rys. 138. Schemat kinematyczny mechanizmu z naniesionymi wymiarami wykonawczymi (xi)
+
+oraz wymiarem wynikowym (b)
+
+[STRONA 134]
+Wynik analizy dokłądności układu kinematycznego jest związany z określonym
+położeniem członu czynnego. Oznacza to, że przy stałych błędach wymiarów wyko-
+nawczych, w cyklu pracy układu kinematycznego będzie się zmieniać błąd wyniko-
+wy, ponieważ zmieniają się współczynniki wpływu. W pewnych położeniach (zwykle
+bliskich położeniom martwym) wrażliwość układu na błędy wykonawcze członów
+jest szczególnie duża.
+
+Rys. 139. Ilustracja metody graficznej określania współczynnika wpływu: a) mechanizmy zastępcze
+
+układu z rys. 120, b) plany prędkości

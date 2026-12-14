@@ -1,0 +1,134 @@
+[STRONA 29]
+2. Klasyfikacja mechanizmów
+
+Bogactwo i różnorodność mechanizmów spotykanych w budowie maszyn stwarza
+potrzebę określonego ich uporządkowania i systematycznego uszeregowania lub wręcz
+pewnego podziału według określonych zasad i kryteriów. Właściwie opracowana kla-
+syfikacja mogłaby z jednej strony ułatwić i inspirować dobór mechanizmów do okreś-
+lonych zastosowań, z drugiej zaś umożliwić opracowanie w miarę ogólnych metod
+analizy kinematycznej i dynamicznej oraz ogólnych podstaw i metod syntezy nowych
+mechanizmów. Niestety, nie istnieje dotychczas taka w pełni zadowalająca klasyfika-
+cja, która byłaby jednocześnie naukowo uzasadniona,metodologicznie racjonalna
+i użyteczna w praktyce inżynierskiej. Licznie podejmowane od wielu lat prace w tym
+zakresie poszły w zasadzie w dwu odmiennych kierunkach, a ich wynikiem są różne
+wersje tzw. klasyfikacji funkcjonalnych i kolejne propozycje klasyfikacji strukturalnej.
+
+1. Klasyfikacja funkcjonalna otwiera historyczny już (rok 1875) podział mecha-
+nizmów zasugerowany przez Reuleaux. Istotę tego podziału, przewijającą się zresztą
+przez kolejne propozycje, można przedstawić na przykładzie jednej z ostatnich klasy-
+fikacji [2] (rys. 30). Klasyfikacja ta, jak zresztą inne tego typu, nie spełnia podstawo-
+wych kryteriów każdej klasyfikacji naukowej, a mianowicie:
+
+a) kryterium podziału według jednej zasady,
+b) kryterium wyłączności,
+c) kryterium zupełności.
+Nie rozwijając bliżej tych kryteriów, zwrócimy tylko uwagę, że pozostając przy tej
+klasyfikacji, mielibyśmy sporo kłopotu z zakwalifikowaniem ogromnej liczby mecha-
+nizmów bardziej złożonej. Taki podział mechanizmów nie sugeruje również odpowe-
+idniego podziału metod ich analizy.
+
+2. Klasyfikacja strukturalna. Niedoskonałym próbom klasyfikacji funkcjonalnych
+można przciwstawić klasyfikację, sugerującą możliwość podziału wszystkich mecha-
+nizmów według cech strukturalnych. Klasyfikacja ta została zapoczątkowana przez
+Assura (rok 1914), i była kolejno uzupełniana. Podstawowe jej zasady prześledzimy
+pobieżnie na przykładzie opracowania Artobolewskiego. Wszystkie mechanizmy dzieli
+się na rodziny (rys. 31), przy czym kryterium takiego podziału jest liczba ogólnych
+więzów nałożonych na człony mechanizmu. Istotę tego podziału wyjaśniają przykła-
+dy mechanizmów reprezentujących poszczególne rodziny (rys. 32). Do rodziny 0.
+należą więc wszystkie mechanizmy przestrzenne, na które nie nałożono żadnych ogra-
+niczeń (rys. 32a). Rodzinę 1. tworzą mechanizmy, których człony nie mogą korzystać
+z jednego (tego samego) stopnia swobody. Na przykład w mechanizmie z rys. 32b
+
+[STRONA 30]
+Rys. 30. Przykład klasyfikacji funkcjonalnej
+
+Rys. 31. Ilustracja klasyfikacji strukturalnej
+
+żaden z członów nie może wykonywać
+obrotu wokół osi prostopadłej do płaszczy-
+zny rysunku. Do rodziny 3. należą między
+innymi mechanizmy płaskie (rys. 32d),
+gdyż członom takich mechanizmów ode-
+brano generalnie 3 stopnie swobody itd.
+
+W ramach każdej rodziny dzieli się me-
+chanizmy na klasy, przy czym o klasie me-
+chanizmu decyduje najwyższa klasa gru-
+py. Pojęciem grupy określa się łańcuch ki-
+nematyczny, w którym ruchowe połącze-
+nie wolnych członów z podstawą zamienia
+go w układ sztywny. Oznacza to, że dla
+grup, zwanych dalej grupami Assura, obo-
+wiązuje równanie strukturalne w postaci
+
+[STRONA 31]
+3k – 2p1 – p2  =  0
+(12)
+
+lub w razie uwzględnienia istnienia tylko par I klasy
+
+3k  =  2p1,
+(13)
+
+gdzie: k  – liczba członów grupy,
+
+p1 – liczba par kinematycznych I klasy.
+
+Rys. 32. Przykłady mechanizmów z podziałem na rodziny
+
+Rys. 33. Przykład grupy Assura: a) grupa ABC, b) grupa przyłączona do podstawy
+
+ jest układem sztywnym
+
+[STRONA 32]
+Rys. 34. Dwuczłonowa grupa Assura: a) schemat strukturalny, b) schematy kinematyczne
+
+Na podstawie warunku (13) można określać formy strukturalne grup Assura kolej-
+nych klas. Najprostszą grupę, tzw. grupę II klasy, charakteryzują liczby  k = 2,  p1 = 3.
+Schemat strukturalny tej grupy przedstawiono na rys. 33a, przy czym parę  B  będzie-
+my nazywać parą wewnętrzną, pary A i C zaś parami zewnętrznymi. Nietrudno spraw-
+dzić, że po podłączeniu tego dwuczłonu parami zewnętrznymi do podstawy (rys. 33b)
+otrzymamy układ sztywny. Schemat strukturalny omawianej grupy  II klasy obejmuje
+całą rodzinę grup kolejnej postaci. Otrzymamy je przypisując parom I klasy  A, B, C
+(rys. 34a) postacie par obrotowych lub postępowych (rys. 34b).
+
+[STRONA 33]
+Rys. 35. Przykład czteroczłonowej grupy Assura: a) schemat strukturalny, b) schematy kinematyczne
+
+Rys. 36. Przykład podziału mechanizmu na grupy Assura: a) schemat kruszarki, b) człon czynny,
+
+c) grupa dwuczłonowa
+
+[STRONA 34]
+Kolejne liczby k = 4, p1 = 6, spełniające warunek (13), odnoszą się do grupy III
+klasy (rys. 35a). Rzeczywiste postacie tej grupy (rys. 35b) otrzymamy rozpatrując
+wszystkie możliwe kombinacje par obrotowych i postępowych. Omówione najprost-
+sze grupy II i III klasy (rys. 34 i 35) można wyróżnić i wydzielić z ogromnej większo-
+ści spotykanych w praktyce mechanizmów dźwigniowych.
+
+Na rysunku 36a przedstawiono schemat opartego na czworoboku mechanizmu kru-
+szarki do skał. Po wydzieleniu członu czynnego (2), stanowiącego tzw. mechanizm
+I klasy, pozostały dwuczłon (3–4) jest typową grupą II klasy pierwszej postaci (rys.
+34b). Z tego powodu mechanizm ten zaliczymy do II klasy.
+Mechanizm nożyc do cięcia blachy, przedstawiony na rysunku 37a, jest mechaniz-
+mem III klasy. Decyduje o tym grupa III klasy (człony (4), (3), (5), (6)) (rys. 37c),
+jaka pozostaje po wydzieleniu członu czynnego (2) (rys. 37b).
+
+Ogólnie należy stwierdzić, że taka możliwość dokonania podziału każdego mecha-
+nizmu dźwigniowego na człon lub człony czynne (napędzające) oraz grupy Assura
+określonych klas ma istotne znaczenie. Stwarza szansę uogólnienia metod analizy i
+syntezy strukturalnej, kinematycznej i dynamicznej. Jednocześnie jednak trzeba uprze-
+dzić Czytelnika, że problem ten nie jest do końca rozwiązany. Zaproponowana klasy-
+fikacja strukturalna dotyczy tylko mechanizmów dźwigniowych, a jej zasady budzą
+wciąż wiele wątpliwości merytorycznych.
+
+3. Mechanizmy w pewnych przypadkach można również podzielić na dwie grupy:
+a) z parami niższymi,
+b) z parami wyższymi.
+Do grupy pierwszej (a) należą popularne mechanizmy dźwigniowe, typowymi zaś
+przedstawicielami drugiej grupy (b) są mechanizmy krzywkowe i zębate. Do takiego
+podziału odwołamy się przy omawianiu metod analizy kinematycznej.
+
+Rys. 37. Przykład podziału mechanizmu na grupy Assura: a) schemat nożyc do blachy,
+
+b) człon czynny, c) grupa czteroczłonowa

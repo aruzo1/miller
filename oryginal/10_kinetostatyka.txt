@@ -1,0 +1,1285 @@
+[STRONA 143]
+Rys. 149. Siły odziaływania w parach kinematycznych: a) w parze obrotowej,
+
+b) w parze postępowej, c) w parze wyższej
+
+10. Kinetostatyka
+
+W każdym układzie kinematycznym w jego ruchomych połączeniach zachodzi od-
+działywanie członów na siebie. Siłę oddziaływania tworzących parę członów k i l
+oznaczać będziemy przez  Pkl (oddziaływanie członu k na l) lub przez Plk (oddziały-
+wanie członu l na k), przy czym (rys. 149)
+
+P
+P
+kl
+lk
+= −
+.
+
+Wyznaczanie tych sił należy do podstawowych zadań w procesie projektowania.
+Niezbędna jest też znajomość tzw. siły równoważącej  Fr  lub momentów równowa-
+żących  Mr.  Przez pojęcia te rozumiemy siły (lub momenty sił) przyłożone do wybra-
+nych członów układu kinematycznego, utrzymujące układ w równowadze. Jeżeli np.
+na człony układu działają obciążenia zewnętrzne  M2,  Pb,  G3  (rys. 150) i efekt ich
+działania udaje się zrównoważyć jedną siłą  Fr,  to taką siłę nazywamy właśnie siłą
+równoważącą. Wyznaczanie zarówno sił oddziaływania, jak i sił równoważących można
+dokonywać w układach pozostających w spoczynku znanymi z mechaniki metodami
+statyki.
+
+Mechanizmy (układy członów ruchomych) odróżnia od układów nieruchmych to,
+że na ich człony działają dodatkowo siły bezwładności. Jeżeli jednak wypadkowe
+tych sił, które potrafimy określić (p. 9.1) potraktować jako siły zewnętrzne działające
+na człony obok innych sił zewnętrznych, nie zmieni to obciążenia samych par kine-
+
+[STRONA 144]
+matycznych. Oznacza to, ze w ten sposób ruchome układy (mechanizmy) można spro-
+wadzić do układów statycznych i rozwiązywać metodami statyki. Metoda taka nosi
+miano kinetostatyki.
+
+Stosując metodę kinetostatyki do określania sił oddziaływania w parach sił i mo-
+mentów równoważących, dogodnie jest, złożony zwykle układ obciażeń rzeczywi-
+stych zastąpić najprostszym układem równoważnym. Można to osiągnąć przez reduk-
+cję wszystkich sił i momentów zewnętrznych (np. oporów użytecznych, szkodliwych
+sił ciężkości itp.) oraz wypadkowych sił bezwładności działających na poszczególne
+człony jedną tylko siłą lub siłą i momentem sił. Istotę takiego zabiegu zilustrowano na
+rys. 151, przy czym na rys. 151a mamy człon obciążony układem sił rzeczywistych,
+na rys. 151b natomiast ten sam człon obciążony jedną siłą wypadkową    W
+G
+S
+Pb
+=
++
++
+.
+
+Rys. 150. Ilustracja pojęcia siły równoważącej
+
+Rys. 151. Ilustracja redukcji sił działających na człon ABC: a) człon z układem sił zewnętrznych,
+
+ b) człon z siłą wypadkową W
+
+10.1. Grupy statycznie wyznaczalne
+
+Określając siły oddziaływania i siły równoważące w układach kinematycznych,
+dogodnie jest badany układ podzialić na takie najprostsze elementy, które po wyo-
+drębnieniu z całego mechanizmu, rozpatrywane w równowadze – umożliwiają okre-
+ślenie sił oddziaływania w kolejnych parach kinematycznych. Elementy takie, zwane
+grupami statycznie wyznaczalnymi, muszą mieć określoną budowę strukturalną.
+
+[STRONA 145]
+W celu wyjaśnienia struktury grup statycznie wyznaczalnych, dających mozliwość
+określenia za pomocą metod statycznych niewiadomych sił oddziaływania w parach
+kinematycznych, konieczne jest ustalenie zależności między liczbą członów i par ki-
+nematycznych, przy której siły niewiadome mogą być określone za pomocą równań
+statycznych.
+
+Zależność tę można ustalić przez dokładną analizę sił oddziaływania w parach
+kinematycznych. Jeżeli pominąć zjawisko tarcia, to w parze obrotowej (I kl.) linia
+działania wypadkowej oddziaływania wzajemnego dwóch członów l i k przechodzi
+przez środek pary oraz P
+P
+kl
+lk
+= −
+  (rys. 149a). Nie są znane moduł i kierunek siły.
+Można powiedzieć inaczej, że para obrotowa I klasy dostarcza dwie niewiadome. W
+parze I klasy postępowj (rys. 149b) wypadkowa  ( P
+P
+kl
+lk
+= −
+)  oddziaływania wza-
+jemnego ma kierunek prostopadły do prowadnicy, nie są znane natomiast punkt przy-
+łożenia i moduł. A więc dostarcza ona także dwie niewiadome. W parze wyższej II
+klasy (rys. 149c) siła oddziaływania jest określona co do kierunku (normalny do wspól-
+nej stycznej) i punktu przyłożenia (punkt styku), niewiadomą jest zaś tylko moduł.
+
+Jeżeli w układzie mechanicznym płaskim występuje  p1  par I klasy i  p2  par II
+klasy, to łączna liczba parametrów, jaką należy określić przy wyznaczaniu sił oddzia-
+ływania, wyniesie  2p1 + p2.  Z drugiej strony, dla każdego członu w łańcuchu płaskim
+można napisać 3 równania równowagi – suma rzutów na dwie osie prostopadłe oraz
+suma momentów względem dowolnego punktu równa się zeru. Oznacza to, że dla n
+członów liczba równań, a więc liczba parametrów, które można obliczyć, wynosi 3n.
+Można więc napisać
+
+3n  =  2p1 + p2.
+(106)
+
+Według zależności (106) można sprawdzić, czy wydzielona z mechanizmu grupa
+członów jest statycznie wyznaczalna. Należy przy tym nadmienić, że w wydzielonej
+z mechanizmu grupie statycznie wyznaczalnej muszą być znane wszystkie obciążenia
+zewnętrzne.
+
+Jeżeli z układu mechanicznego wydzielimy możliwe grupy statycznie wyznaczal-
+ne, spełniające warunek (106), to pozostaną tylko człony czynne. Oznacza to, że ana-
+lizę kinetostatyczną mechanizmów można sprowadzić do analizy grup statycznie wyz-
+naczalnych i członu czynnego, co sugeruje z kolei możliwość opracowania ogólnych
+metod rozwiązywania wszystkich mechanizmów płaskich.
+
+10.1.1 Analiza sił w grupach statycznie wyznaczalnych
+Wychodząc z zależności (106), można kolejnym liczbom n członów przyporząd-
+kować liczby  p1 i p2  par występujących w grupie. Zestawione w tabeli 8 przykłado-
+we wyniki takich operacji wskazują na dużą różnorodność grup nawet przy małych
+liczbach n. Najprostszą odmianę grupy stanowi pojedynczy człon dwuwęzłowy (we-
+rsja 1.1.1) lub trójwęzłowy (wersja 1.0.3). Stosunkowo proste grupy tworzą także
+tzw. dwuczłony, z których do najczęściej spotykanych należy wersja 2.3.0. Po wpro-
+wadzeniu w miejsce par kinetycznych I kl i II kl. różnych postaci, otrzymamy różne
+
+[STRONA 146]
+Tabela 8
+
+Rys. 152. Postacie najprostszej grupy statycznie wyznaczalnej
+
+Rys. 153. Postacie dwuczłonowej grupy statycznie wyznaczalnej
+
+postacie wersji grup statycznie wyznaczalnych. Postacie grup wersji 1.1.1 przedsta-
+wiono na rys. 152, natomiast wersji 2.3.0 na rys. 153.
+
+Każda z postaci, nawet tej samej wersji, wymaga nieco odmiennego toku postępo-
+wania, co można prześledzić na kilku przykładach rozwiązanych metodami grafoana-
+litycznymi.
+
+Wersja 1.1.1 postać C
+Niech w badanym mechanizmie będzie grupa jednoczłonowa (rys. 154a) obciążo-
+na zredukowaną siłą zewnętrzną  P1  i momentem zredukowanym  M1.  Należy okre-
+ślić siły oddziaływania  Px1  członu x na 1 w parze  A  i  Py1  członu y na 1 w parze B.
+Wiadomo, że w parze obrotowej  A  wypadkowa siła oddziaływania przechodzi przez
+środek pary. W parze wyższej  B  siła oddziaływania przechodzi przez punkt styku i
+jest prostopadła do stycznej w punkcie styku. Znany jest wiec kierunek i punkt przy-
+łożenia siły oddziaływania  Py1.  Zapisując równania momentów względem punktu A
+można obliczyć siłę  Py1.  Będzie
+
+Py1·hy – P1·h1 + M1  =  0,
+
+[STRONA 147]
+a więc
+
+P
+P h
+M
+h
+y
+
+y
+1
+1
+1
+1
+=
+⋅
+−
+.
+
+Siłę oddziaływania  Px1  znajdziemy na podstawie np. warunku, że suma wszyst-
+kich sił zewnętrznych działających na człon 1 w równowadze równa się zeru, czyli
+
+P
+P
+P
+x
+y
+1
+1
+1
+0
++
++
+=
+.
+
+Ostatnie równanie można rozpisać w postaci dwóch równań analitycznych lub roz-
+wiązać graficznie (rys. 154b).
+
+Wersja 1.1.1 postać B
+W ogólnym przypadku, gdy człon (1), stanowiący grupę tej wersji, jest obciążony
+wypadkową siłą  P1  i wypadkowym momentem  M1  (rys. 155), siły oddziaływania
+Px1  w parze postępowej  A  i  Py1  w parze wyższej  B  można określić np. na
+podstawie następujących równań:
+
+P
+P
+P
+y
+x
+1
+1
+1
+0
++
++
+=
+.
+
+–Px1·h1 + M1  =  0.
+
+Pierwsze z równań, przy znanych kierunkach szukanych sił  Px1  i  Py1,  można
+rozwiązać graficznie (rys. 155b), z drugiego zaś, wyrażającego sumę momentów sił
+zewnętrznych względem specjalnie dobranego punktu  S, mozna obliczyć h1. Należy
+zwrócić uwagę, że linia działania siły  Px1  może przebiegać poza miejscem styku
+wchodzących w połączenie członów. Jest to możliwe dlatego, ponieważ  Px1  jest
+wypadkową dwóch sił działających w rzeczywistych lub umownych punktach  A'  i A"
+(rys. 156).
+
+Rys. 154. Rozwiązanie grupy statycznie wyznaczalnej (wersja 1.1.1.C):
+
+a) człon 1 obciążony siłami zewnętrznymi, b) wielobok sił
+
+[STRONA 148]
+Wersja 2.3.0 postać  A
+Wydzielając z badanego mechanizmu grupę tego typu (rys. 157a) zastąpimy, jak w
+poprzednich przypadkach, więzy nakładane przez człony  x  i  y  siłami oddziaływania
+Px1  i  Py2.  Te nie znane siły rozłożymy na dwie ich składowe: normalne (wzdłuż osi
+członów) i styczne (prostopadłe do pierwszych).
+
+Tak dobrane kierunki składowych pozwalają określić składowe styczne  Px1
+
+t  i  Px2
+
+t .
+wystarczy w tym celu ułożyć dla każdego członu oddzielnie równanie momentów sił
+względem wspólnego przegubu  B. Mamy wtedy dla członu (1)
+
+–Px1
+
+t ·AB + P1·h1 + M1  =  0,
+
+a więc
+
+−
+=
+⋅
++
+P
+P h
+M
+AB
+x
+
+t
+1
+1
+1
+1 ,
+
+Rys. 155. Rozwiązanie grupy statycznie wyznaczalnej (wersja 1.1.1 B):
+
+a) człon (1) z obciążenien zewnętrznym, b) wielobok sił
+
+Rys. 156. Wypadkowa sił oddziaływania w parze postępowej: a) para postępowa z członem (1)
+
+obciążonym momentem M, b) wielobok sił
+
+[STRONA 149]
+dla członu (2)
+
+Py2
+
+t ·BC + P2·h2 + M2  =  0,
+
+a więc
+
+P
+P h
+M
+BC
+y
+
+t
+
+2
+2
+2
+2
+=
+⋅
++
+.
+
+W równaniach momentów nie wystąpiły siły składowe  Px1
+
+n  i  Py2
+
+n,  gdyż ich ramio-
+na działania są równe zeru. Składowe te można określić, rozpatrując z kolei równowa-
+gę sił całej grupy
+
+P
+P
+P
+P
+P
+P
+x
+
+n
+
+x
+
+t
+
+y
+
+t
+
+y
+
+n
+1
+1
+1
+2
+2
+2
+0
++
++
++
++
++
+=
+.
+
+Równanie to, w którym występują tylko dwie niewiadome  Px1
+
+n ,  Py2
+
+n  i to znane co
+do kierunku, można rozwiązać graficznie (rys. 157b). W tym celu prowadzimy znany
+kierunek  n1 // AB  i z dowolnego punktu  N1  rozpoczynamy sumowanie kolejnych sił
+
+P
+P P i P
+x
+
+t
+
+y
+
+t
+1
+1
+2
+2
+,
+,
+.  Z końca  N2  ostatniego wektora poprowadzony kierunek  n2 // CB
+przetnie się z n1 w punkcie N, wyznaczając szukane P
+N N
+y
+
+n
+2
+2
+=
+  i  P
+N N
+x
+
+n
+
+1
+1
+=
+. W
+ten sposób określone P
+P
+P
+x
+x
+
+n
+
+x
+
+t
+1
+1
+1
+=
++
+  i  P
+P
+P
+y
+y
+
+n
+
+y
+
+t
+2
+2
+2
+=
++
+,  tworzą wraz z siłami P1
+i P2 wielobok sił wyznaczający również P
+P
+12
+21
+=
+  (rys. 157c). Jest bowiem
+
+P
+P
+P
+P
+P
+P
+x
+y
+1
+1
+21
+2
+2
+12
+0
+0
++
++
+=
++
++
+=
+i
+
+Rys. 157. Rozwiązania dwuczłonowej grupy statycznie wyznaczalnej z parametrami obrotowymi
+
+(wersja 2.3.0.A): a) dwuczłon ABC z obciążeniem zewnętrznym, b i c) wieloboki sił
+
+[STRONA 150]
+Wersja 2.3.0 postać  B
+Tak jak w poprzednim przypadku i tu przy obciążeniu dwuczłonu  ABC  jak na
+rys. 158a, należy określić  Px1,  Py2  i  P12.  Jak już wiadomo, kierunek wypadkowej
+Px1  siły oddziaływania w parze postępowej jest znany. Siłę oddziaływania Py2 rozło-
+żymy na normalną  Py2
+
+n  wzdłuż prostej  CB  i styczną  Py2
+
+t  do niej prostopadłą,
+Korzystając z równania momentów względem punktu  B  obliczymy składową  Py2
+
+t .
+Będzie
+
+Py2
+
+t · CB – M2 – P2·h2  =  0,
+
+czyli
+
+P
+P h
+M
+CB
+y
+
+t
+
+2
+2
+2
+2
+=
+⋅
++
+.
+
+Z warunku równowagi sił
+
+P
+P
+P
+P
+P
+y
+
+n
+
+y
+
+t
+
+x
+2
+2
+2
+1
+1
+0
++
++
++
++
+=
+
+można określić graficznie siły  Py2
+
+n   i  Px1  (rys. 158b).
+Ramię  hx1  siły  Px1  można znaleźć z równania momentów sił przyłożonych do
+członu (1) względem np. punktu  B
+
+Px1· hx1 – P1· h1 – M1  =  0,
+
+skąd
+
+h
+P h
+M
+P
+x
+
+x
+1
+1
+1
+1
+
+1
+=
+⋅
++
+.
+
+Rys. 158. Rozwiązanie dwuczłonowej grupy statycznie wyznaczalnej (wersja 2.3.0.C):
+
+ a) dwuczłon ABC z obciążeniem zewnętrznym, b) wielobok sił
+
+[STRONA 151]
+Tabela 9
+
+[STRONA 152]
+Pozostałą siłę  P12  =  –P21  oddziaływania członów w punkcie B można wyznaczyć
+z warunku równowagi np. członu (1)
+
+P
+P
+P
+x
+1
+1
+21
+0
++
++
+=
+.
+
+Wersja  2.3.0, postacie A, B, C, D i E (człony obciążone tylko siłami)
+Jeżeli momenty i siły działające na człony zredukować do sił, tok postępowania
+przy określaniu sił oddziaływania w parach kinematycznych grup statycznie wyzna-
+czalnych wersji 2.3.0 nie zmieni się. Przy takim założeniu rozwiązanie tych grup
+zestawiono w tabeli 9. Wersja  2.3.0.F  nie występuje w mechanizmach 3 rodziny
+i została tutaj pominięta.
+
+Wersja  4.6.0  postać A
+W płaskich mechanizmach dźwigniowych (z parami niższymi) dość często można
+spotkać właśnie tę grupę wersji  4.6.0,  postaci  A – z parami obrotowymi.
+
+Rys. 159. Rozwiązanie grupy statycznie wyznaczalnej (wersja 4.6.0): a) grupa
+
+z obciążeniami zewnętrznymi, b) wielobok sił
+
+[STRONA 153]
+Wydzielając grupę tego typu (rys. 159a) z badanego mechanizmu zastąpimy, jak
+w poprzednich przypadkach, więzy nakładane przez człony  x, y, z, siłami oddziały-
+wania  Px3, Py5 i Pz6. Te nie znane siły rozłożymy na dwie składowe normalne (wzdłuż
+osi członów) i styczne (prostopadłe do pierwszych).
+
+Tak dobrane kierunki składowych pozwalają określić składowe styczne  P
+P
+P
+x
+
+t
+
+y
+
+t
+
+z
+
+t
+3
+5
+6
+,
+,
+.
+Wystarczy w tym celu ułożyć dla każdego członu oddzielnie równanie momentów
+względem przegubów  C, D i F. Mamy wtedy dla członu (3)
+
+Px3
+
+t ·BC – P3·h3  =  0,
+
+a więc
+
+p
+P
+h
+BC
+x
+
+t
+
+3
+3
+3
+=
+⋅
+,
+
+dla członu (5)
+
+Py5
+
+t ·ED – P5·h5   =  0,
+
+a więc
+
+p
+P
+h
+ED
+y
+
+t
+
+5
+5
+5
+=
+⋅
+,
+
+dla członu (6)
+
+Pz6
+
+t ·GF – P6·h6  =  0,
+
+a więc
+
+p
+P
+h
+GF
+z
+
+t
+
+6
+6
+6
+=
+⋅
+.
+
+Jedną z trzech sił normalnych wyznaczymy, korzystając powtórnie z sumy mo-
+mentów. W tym celu należy poszukać takiego punktu, dla którego ramiona dwóch sił
+normalnych będą równe zeru. Takim punktem jest jeden z trzech punktów Assura dla
+grupy III klasy, np. punkt R. Dla równania sumy momentów względem punktu R
+otrzymamy
+
+P
+BR
+P h
+P h
+P h
+P
+ER
+P h
+P
+h
+P
+h
+x
+
+t
+
+R
+R
+y
+
+t
+
+R
+z
+
+t
+
+z
+
+n
+3
+3
+3
+4
+4
+5
+5
+5
+6
+6
+6
+1
+6
+2
+0
+⋅
+−
+⋅
+−
+⋅
++
+⋅
+−
+⋅
+−
+⋅
++
+⋅
++
+⋅
+=
+,
+
+a więc
+
+P
+P
+BR
+P h
+P h
+P h
+h
+
+P
+ER
+P h
+P
+h
+
+h
+z
+
+n
+x
+
+t
+
+R
+R
+y
+
+t
+
+R
+z
+
+t
+
+6
+3
+3
+3
+4
+4
+5
+5
+
+2
+
+5
+6
+6
+6
+1
+
+2
+= −
+⋅
++
+⋅
++
+⋅
+−
+⋅
++ −
+⋅
++
+⋅
+−
+⋅
+.
+
+Składowe Px
+
+n
+3 i Py
+n
+5 można określić rozpatrując równowagę sił całej grupy, a więc
+
+P
+P
+P
+P
+P
+P
+P
+P
+P
+P
+x
+
+n
+
+x
+
+t
+
+z
+
+t
+
+z
+
+n
+
+y
+
+t
+
+y
+
+n
+3
+3
+3
+4
+6
+6
+6
+5
+5
+5
+0
++
++
++
++
++
++
++
++
++
+=
+.
+
+[STRONA 154]
+Równanie to, w którym występują tylko dwie niewiadome  Px3
+
+n  i  Py5
+
+n,  i to znane co
+do kierunku, można rozwiązać graficznie (rys. 159b). Pozostałe siły oddziaływannia
+można obliczyć z równowagi członów:
+
+dla członu (3)
+P
+P
+P
+x3
+3
+43
+0
++
++
+=
+,
+
+dla członu (5)
+P
+P
+P
+y5
+5
+45
+0
++
++
+=
+,
+
+dla członu (6)
+P
+P
+P
+z6
+6
+46
+0
++
++
+=
+.
+
+Oczywiście, dla członu (4) musi być
+
+P
+P
+P
+P
+34
+4
+54
+64
+0
++
++
++
+=
+.
+
+Poprzestając na omówieniu tych przypadków wyrażamy przekonanie, że przykła-
+dy te powinny ułatwić stworzenie stosownej metody rozwiązywania kolejnych wersji
+i postaci grup statycznie wyznaczalnych.
+
+10.2. Równowaga członu czynnego
+
+Jak to wykazano w podrozdziale 10.1, grupy statycznie wyznaczalne charakteryzu-
+ją się tym, że przyłączone parami wolnymi do podstawy tworzą układ sztywny. Ru-
+chliwość ich W = 0, a zatem wydzielone z mechanizmu nie zmieniają ruchliwości
+pozostałej części układu mechanicznego. Wydzielając takie grupy z układu aż do skutku,
+otrzymamy pozostałość w postaci jednego członu lub grupy członów napędzających.
+Najczęściej członem napędzającym jest człon osadzony obrotowo w podstawie z przy-
+łożonym napędem w postaci momentu czynnego Mc (rzadziej siły Pc) lub wchodzący
+z podstawą w parę postępową z napędem w postaci siły czynnej Pc. Poza tym człon
+napędzający może być obciążony jak każdy inny siłami zewnętrznymi, bezwładności,
+ciężkości i siłami oddziaływania innych członów. Najczęściej występujące rodzaje
+członów czynnych omówiono w kolejności.
+
+A. Człon obrotowo osadzony w podstawie z napędem przyłożonym w postaci mo-
+mentu Mc (rys. 160). Oznaczmy tradycyjnie podstawę przez (1), człon czynny przez
+(2), przez (3) natomiast człon mechanizmu, który tworzy połączenie ruchowe z czło-
+nem czynnym. Człon czynny (2) obciążony jest znaną siłą P32 w punkcie B, nie znaną
+siłą P12 w punkcie A oraz nie znanym momentem Mc. Dla określenia tego momentu
+dogodnie jest Mc zastąpić parą sił. Jeżeli człon (2) jest w równowadze, to jedna z sił
+tej pary musi w punkcie B równoważyć zewnętrzną siłę  P32,  czyli  P
+P
+32
+32
+= −
+.
+W ten sposób określona jest również i druga siła pary w punkcie  A (
+)
+P
+P
+21
+32
+= −
+ oraz
+ramię  h  pary.
+
+[STRONA 155]
+Rys. 160. Rozkład sił na członie czynnym obrotowym obciążonym momentem Mc
+
+Oczywiście
+
+Mc  =  P23·h
+
+oraz
+
+P
+P
+12
+21
+= −
+.
+
+Siła  P12  to siła oddziaływania podstawy na człon czynny w pukcie  A.
+B. Człon obrotowo osadzony w podstawie z napędem przyłożonym w postaci siły
+Pc (rys. 161). Przy znanej sile zewnętrznej  P32  należy określić rc oraz siły oddziały-
+wania w punkcie A. Siły te można określić zakładając równowagę członu (2). Otrzy-
+mamy
+
+Rys. 161. Rozkład sił na członie czynnym obrotowym obciążonym siłą Pc: a) człon czynny, b) plan sił
+
+[STRONA 156]
+Rys. 162. Rozkład sił na członie czynnym w ruchu postępowym a) człon czynny, b) plan sił
+
+P
+P
+P
+c
+12
+32
+0
++
++
+=
+.
+
+Korzystając ze znajomości kierunków pozostałych sił (linie tych trzech sił w rów-
+nowadze przecinają się w jednym punkcie) znajdziemy ich moduły z wieloboku sił
+(rys. 161b).
+
+C. Człon w ruchu postępowym względem podstawy z przyłożonym napędem w
+postaci siły  Pc  (rys. 162). Tu również nie znane dotychczas siły  Pc  i  P12  znajdzie-
+my z równowagi członu (2) (rys. 162b)
+
+P
+P
+P
+c
+32
+12
+0
++
++
+=
+
+ramię  h12  działania siły  P12  natomiast z równania momentów
+
+P12· h12 – Pc· hc  =  0
+lub graficznie korzystając z tego, że linie trzech sił w równowadze przecinają się w
+jednym punkcie.
+
+Potrafimy więc już analizować wydzielone z mechanizmu grupy statycznie wyzna-
+czalne oraz pozostały w wyniku podziału człon czynny przy podstawie. Zalecając taki
+tok postępowania prześledźmy go na prostym przykładzie (rys. 163).
+
+10.3. Wyznaczanie sił i momentów równoważących
+metodą energetyczną
+
+Stosując poznaną metodę kinetostatyki można, przez wyznaczenie sił oddziaływa-
+nia we wszystkich parach kinematycznych, określić również siły i momenty równo-
+ważące. W celu określenia tylko sił i momentów równoważących, wielkości niezbęd-
+
+[STRONA 157]
+Rys. 163. Podział mechanizmu na grupy statycznie wyznaczalne: a) mechanizm obciążony siłami,
+
+b) wydzielenie członu GH, c) wydzielenie grupy dwuczłonowej EFJ,
+
+d) wydzielenie grupy dwuczłonowej BCD
+
+[STRONA 158]
+nych np. do ustalenia mocy napędu, można skutecznie posłużyć się prostą metodą
+opartą na zasadzie prac przygotowanych.
+
+W myśl tej zasady, suma prac przygotowanych sił i momentów działających na
+człony układu mechanicznego w równowadze równa się zeru. Można to zapisać na-
+stępująco
+
+(
+cos
+)
+,
+P
+M
+i
+Si
+i
+i
+i
+⋅
+⋅
++
+⋅
+=
+∑
+∆
+∆
+α
+ϕ
+0
+(107)
+
+gdzie: Pi , Mi
+– siły i momenty sił,
+ΔSi , Δφi – przesunięcia przygotowane wyrażone drogą liniową S punktów przy-
+
+ łożenia sił lub drogą kątową  φ  obciążonych momentami członów.
+Po podzieleniu wyrażenia (107) przez  Δt  i przejściu do granicy otrzymamy
+
+(
+cos
+)
+,
+P v
+M
+i
+Si
+i
+i
+i
+⋅
+⋅
++
+⋅
+=
+∑
+α
+ω
+0
+(108)
+
+gdzie vSi, ωi – prędkość punktu przyłożenia siły, prędkość kątowa członu obciążone-
+
+go momentem sił.
+Z zależności (108) można określić jedną z sił, np. nie znaną siłę równoważącą lub
+jeden z momentów, przy czym można tego dokonać analitycznie lub graficznie. Pozos-
+tając przy drugim sposobie, rozpatrzmy dowolny człon BC (rys. 164a) obciążony siłą
+P  w punkcie  D  o znanej prędkości vD. Obierzmy dowolny punkt jako biegun  πv
+(rys. 164b), odłóżmy z niego obróconą o  π/2  prędkość  vD  i do końca tego wektora
+przenieśmy rozwijaną przez siłę P (ND = P· vD· cos αD) można wyrazić iloczynem
+P·h, w którym  h = vD cos αD  jest ramieniem siły względem bieguna  πv.  Chwilową
+moc siły  P  można więc przedstawić w postaci pewnego „momentu"
+
+P·vD cos αD  =  P·h.
+
+To samo można powiedzieć o mocach sił działających na wszystkie inne człony
+rozpatrywanego układu mechanicznego, a zatem
+
+Rys. 164. Ilustracja zasady dźwigni Żukowskiego: a) człon BC obciążony siłą P,
+
+b) obrócony plan prędkości obciążony siłą P
+
+[STRONA 159]
+Rys. 165. Ilustracja zasady dźwigni Żukowskiego: a) człon obciążony moentem M,
+
+b) obrócony plan prędkości obciążony momentem M
+
+(
+cos
+)
+(
+).
+P v
+P h
+i
+ki
+i
+i
+i
+⋅
+⋅
+=
+⋅
+∑
+∑
+α
+(109)
+
+„Moment" obciążający człon można, jak pokazano na rys. 165a, zastąpić parą sił
+i traktować je jako siły zewnętrzne. Siły takie przyłożone w odpowiednich punktach
+na planie predkości dają moment zastępczy  M*  =  F· bc,  ale ponieważ
+
+F
+M
+BC
+=
+
+więc
+
+M
+M
+bc
+BC
+
+*
+.
+= ±
+⋅
+(110)
+
+Można więc obciążenie członu momentem M zastąpić odpowiednio dobraną parą
+sił lub „momentem" zastępczym Mx. Znak (+) jest aktualny, gdy zwroty wektorów bc
+i BC są zgodne, znak (–), gdy zwroty są przeciwne.
+
+Spostrzeżenia te wykorzystujemy do określenia w prosty sposób sił i momentów
+równoważących w układach mechanicznych. W tym celu należy badanemu mechaniz-
+mowi przyporządkować odpowiedni obrócony w dowolnym kierunku i dowolnej
+podziałce wykreślony plan prędkości i w odpowiednich punktach obciążyć go siłami
+zewnętrznymi. Warunek równowagi układu mechanicznego obciążonego układem sił
+sprawdza się, jak to wynika z równania (109), do równowagi momentów tych sił
+liczonych względem bieguna πv, czyli równowagi obciążonego planu prędkości trak-
+
+[STRONA 160]
+towanego jako dźwignia sztywna obrotowa osadzona w biegunie. Dźwignia ta nosi
+nazwę dźwigni Żukowskiego. Sposób korzystania z niej zilustrowano na następują-
+cych przykładach:
+
+1. Dany jest mechanizm ABC (rys. 166a) obciążony w punkcie D łącznika znaną
+siłą  FD. Należy określić siłę S, która przyłożona do tłoka utrzyma mechanizm w
+równowadze.
+
+Zgodnie z opisaną metodą wykreślono, po założeniu dowolnej prędkości dowolne-
+go punktu (np. B) w dowolnym kierunku, obrócony plan prędkości (rys. 166b). W
+odpowiednich punktach (u nas w  d  i  c) przyłożono znaną siłę  FD i szukaną siłę  S.
+Równowaga dźwigni zachodzi, gdy:
+
+–S· hS + FD· hF  =  0,
+
+a zatem szukaną siłę równoważącą można obliczyć z zależnośći
+
+S
+F
+h
+
+h
+D
+
+F
+
+S
+=
+⋅
+.
+
+Wartość stosunku  hF/hS  można określić analitycznie lub, na podstawie rysunku
+166b, graficznie.
+2. W mechanizmie  ABCD  (rys. 167a) dana siła S siłownika równoważy moment
+bierny  M4.  Należy określić ten moment. Sporządzamy obrócony plan prędkości (rys.
+167b) i traktując go jako dźwignie sztywną obrotowo osadzoną w biegunie  πv,  obcią-
+żamy siłami  S  w punktach  e  i  f  oraz „momentem" zastępczym  M4
+
+*. Z równowagi
+takiej dźwgini wynika, że
+
+M4
+
+* + S· hE – S· hF  =  0,
+
+Rys. 166. Określanie siły równoważącej S metodą prac przygotowanych: a) schemat kinematyczny
+
+mechanizmu, b) dźwignia Żukowskiego
+
+[STRONA 161]
+czyli
+
+M4
+
+* = S(hF – hE) = S· h.
+
+Rzeczywisty moment M4 obliczymy z zależności (110). Otrzymamy
+
+M
+M
+DC
+
+dc
+4
+4
+=
+
+*
+,
+
+Rys. 167. Wyznaczanie momentu równoważącego M4 metodą energetyczną:
+
+a) schemat kinematyczny mechanizmu, b) dźwignia Żukowskiego
